@@ -1,13 +1,13 @@
 /* ============================================================
    海克斯出装助手 · 自动生成数据（请勿手动编辑）
-   生成时间：2026-12-07 14:01 UTC
-   数据来源：arammayhem.com（版本 26.23，更新于 2026-12-04）
+   生成时间：2026-12-08 14:49 UTC
+   数据来源：arammayhem.com（版本 26.23，更新于 2026-12-07）
    图标来源：Riot Games Data Dragon
    ============================================================ */
 
 const APP = {
   patch: "26.23",
-  updated: "2026-12-04",
+  updated: "2026-12-07",
   ddVersion: "16.10.1",
   total: 173,
   heroCount: 173,
@@ -197,409 +197,409 @@ const ROLES = ['全部', '战士', '坦克', '法师', '刺客', '射手', '辅�
 const TIERS = ['全部', 'S+', 'S', 'A', 'B'];
 
 const AUGMENTS = [
-  { name: "珠光护手", rarity: "prismatic", wr: 59.84, pr: 59.84, rank: 14 },
-  { name: "质变：棱彩阶", rarity: "gold", wr: 57.39, pr: 57.39, rank: 3 },
-  { name: "小蜜蜂！！！", rarity: "gold", wr: 55.4, pr: 55.4, rank: 2 },
-  { name: "循环往复", rarity: "gold", wr: 53.66, pr: 53.66, rank: 13 },
-  { name: "命运之武器", rarity: "gold", wr: 52.1, pr: 52.1, rank: 1 },
-  { name: "缩小引擎", rarity: "gold", wr: 49.46, pr: 49.46, rank: 9 },
-  { name: "大力", rarity: "silver", wr: 48.05, pr: 48.05, rank: 8 },
-  { name: "鼓声暴起", rarity: "gold", wr: 46.05, pr: 46.05, rank: 4 },
-  { name: "尤里卡", rarity: "prismatic", wr: 45.48, pr: 45.48, rank: 15 },
-  { name: "终极循环往复", rarity: "silver", wr: 43.13, pr: 43.13, rank: 86 },
-  { name: "牙仙子", rarity: "gold", wr: 40.93, pr: 40.93, rank: 16 },
-  { name: "纯粹主义者", rarity: "silver", wr: 40.18, pr: 40.18, rank: 56 },
-  { name: "大法师", rarity: "prismatic", wr: 39.82, pr: 39.82, rank: 78 },
-  { name: "虚幻武器", rarity: "gold", wr: 39.58, pr: 39.58, rank: 21 },
-  { name: "物理转魔法", rarity: "silver", wr: 37.59, pr: 37.59, rank: 49 },
-  { name: "屹立不倒", rarity: "gold", wr: 37.42, pr: 37.42, rank: 10 },
-  { name: "科学狂人", rarity: "prismatic", wr: 36.84, pr: 36.84, rank: 20 },
-  { name: "歌利亚巨人", rarity: "prismatic", wr: 36.27, pr: 36.27, rank: 17 },
-  { name: "术士果汁盒", rarity: "gold", wr: 35.99, pr: 35.99, rank: 22 },
-  { name: "无限循环往复", rarity: "prismatic", wr: 35.95, pr: 35.95, rank: 6 },
-  { name: "将他们放倒倒倒", rarity: "gold", wr: 34.46, pr: 34.46, rank: 19 },
-  { name: "渴血", rarity: "silver", wr: 34.01, pr: 34.01, rank: 39 },
-  { name: "坦克引擎", rarity: "gold", wr: 33.86, pr: 33.86, rank: 7 },
-  { name: "升级：无尽之刃", rarity: "gold", wr: 32.5, pr: 32.5, rank: 48 },
-  { name: "秘术冲拳", rarity: "prismatic", wr: 32.29, pr: 32.29, rank: 28 },
-  { name: "回归基本功", rarity: "prismatic", wr: 31.48, pr: 31.48, rank: 11 },
-  { name: "双生火焰", rarity: "silver", wr: 31.36, pr: 31.36, rank: 72 },
-  { name: "逃跑计划", rarity: "silver", wr: 31.3, pr: 31.3, rank: 23 },
-  { name: "奥术公理", rarity: "gold", wr: 30.77, pr: 30.77, rank: 128 },
-  { name: "升级：风暴狂涌", rarity: "gold", wr: 30.4, pr: 30.4, rank: 53 },
-  { name: "大师铸就", rarity: "silver", wr: 30.34, pr: 30.34, rank: 50 },
-  { name: "珠光手镯", rarity: "gold", wr: 30.2, pr: 30.2, rank: 45 },
-  { name: "灵魂虹吸", rarity: "gold", wr: 29.95, pr: 29.95, rank: 31 },
-  { name: "质变：混沌", rarity: "prismatic", wr: 29.9, pr: 29.9, rank: 61 },
-  { name: "狂热者", rarity: "silver", wr: 29.67, pr: 29.67, rank: 46 },
-  { name: "升级：收集者", rarity: "silver", wr: 29.45, pr: 29.45, rank: 77 },
-  { name: "巨人杀手", rarity: "prismatic", wr: 28.48, pr: 28.48, rank: 33 },
-  { name: "小丑学院", rarity: "prismatic", wr: 27.72, pr: 27.72, rank: 42 },
-  { name: "巫师式思考", rarity: "silver", wr: 27.53, pr: 27.53, rank: 80 },
-  { name: "灵巧", rarity: "silver", wr: 27.26, pr: 27.26, rank: 55 },
-  { name: "大腕", rarity: "prismatic", wr: 27.15, pr: 27.15, rank: 82 },
-  { name: "更万用的瞄准镜", rarity: "gold", wr: 26.91, pr: 26.91, rank: 71 },
-  { name: "史上最大雪球", rarity: "prismatic", wr: 26.68, pr: 26.68, rank: 91 },
-  { name: "有始有终", rarity: "gold", wr: 26.64, pr: 26.64, rank: 34 },
-  { name: "超凡邪恶", rarity: "gold", wr: 26.28, pr: 26.28, rank: 40 },
-  { name: "双刀流", rarity: "prismatic", wr: 25.96, pr: 25.96, rank: 35 },
-  { name: "易损", rarity: "gold", wr: 25.81, pr: 25.81, rank: 63 },
-  { name: "单曲红人", rarity: "gold", wr: 25.2, pr: 25.2, rank: 109 },
-  { name: "家园卫士", rarity: "silver", wr: 25.19, pr: 25.19, rank: 36 },
-  { name: "重量级打击手", rarity: "silver", wr: 24.98, pr: 24.98, rank: 27 },
-  { name: "面包和黄油", rarity: "gold", wr: 24.94, pr: 24.94, rank: 118 },
-  { name: "任务：钢化你心", rarity: "gold", wr: 24.64, pr: 24.64, rank: 18 },
-  { name: "超坚定风采", rarity: "gold", wr: 23.96, pr: 23.96, rank: 93 },
-  { name: "升级：死亡之舞", rarity: "silver", wr: 23.8, pr: 23.8, rank: 59 },
-  { name: "穿针引线", rarity: "gold", wr: 23.2, pr: 23.2, rank: 154 },
-  { name: "终极唤醒", rarity: "prismatic", wr: 22.9, pr: 22.9, rank: 147 },
-  { name: "老练狙神", rarity: "gold", wr: 22.78, pr: 22.78, rank: 100 },
-  { name: "深红钴蓝闪光", rarity: "gold", wr: 22.39, pr: 22.39, rank: 125 },
-  { name: "暗影疾奔", rarity: "silver", wr: 22.38, pr: 22.38, rank: 32 },
-  { name: "最终形态", rarity: "prismatic", wr: 22.0, pr: 22.0, rank: 88 },
-  { name: "炼狱导管", rarity: "prismatic", wr: 21.93, pr: 21.93, rank: 41 },
-  { name: "魔法飞弹", rarity: "gold", wr: 21.89, pr: 21.89, rank: 84 },
-  { name: "捐赠", rarity: "gold", wr: 21.83, pr: 21.83, rank: 58 },
-  { name: "练腿日", rarity: "silver", wr: 21.73, pr: 21.73, rank: 79 },
-  { name: "急速之追求", rarity: "gold", wr: 21.58, pr: 21.58, rank: 136 },
-  { name: "魔法转物理", rarity: "silver", wr: 21.33, pr: 21.33, rank: 57 },
-  { name: "终极刷新", rarity: "prismatic", wr: 21.2, pr: 21.2, rank: 192 },
-  { name: "泰坦的坚决", rarity: "prismatic", wr: 20.46, pr: 20.46, rank: 131 },
-  { name: "最万用的瞄准镜", rarity: "prismatic", wr: 20.17, pr: 20.17, rank: 106 },
-  { name: "潘朵拉的盒子", rarity: "prismatic", wr: 20.17, pr: 20.17, rank: 184 },
-  { name: "巫妖大脑", rarity: "silver", wr: 20.04, pr: 20.04, rank: 70 },
-  { name: "威能之追求", rarity: "gold", wr: 19.88, pr: 19.88, rank: 168 },
-  { name: "俯冲轰炸", rarity: "silver", wr: 19.84, pr: 19.84, rank: 137 },
-  { name: "任务：沃格勒特的巫师帽", rarity: "prismatic", wr: 19.64, pr: 19.64, rank: 38 },
-  { name: "万用瞄准镜", rarity: "silver", wr: 19.56, pr: 19.56, rank: 141 },
-  { name: "冰寒", rarity: "silver", wr: 19.54, pr: 19.54, rank: 121 },
-  { name: "暴击律动", rarity: "gold", wr: 19.35, pr: 19.35, rank: 119 },
-  { name: "升级：中娅", rarity: "silver", wr: 19.23, pr: 19.23, rank: 98 },
-  { name: "装甲冲击", rarity: "gold", wr: 18.72, pr: 18.72, rank: 26 },
-  { name: "侵蚀", rarity: "silver", wr: 18.56, pr: 18.56, rank: 83 },
-  { name: "星界躯体", rarity: "gold", wr: 18.42, pr: 18.42, rank: 74 },
-  { name: "面包和奶酪", rarity: "gold", wr: 18.4, pr: 18.4, rank: 145 },
-  { name: "杀戮时间到了", rarity: "gold", wr: 18.15, pr: 18.15, rank: 187 },
-  { name: "会心防御", rarity: "silver", wr: 18.04, pr: 18.04, rank: 54 },
-  { name: "神射法师", rarity: "gold", wr: 17.84, pr: 17.84, rank: 97 },
-  { name: "没法力，没问题", rarity: "silver", wr: 17.68, pr: 17.68, rank: 120 },
-  { name: "究极九头蛇", rarity: "prismatic", wr: 17.51, pr: 17.51, rank: 30 },
-  { name: "终极不可阻挡", rarity: "silver", wr: 17.21, pr: 17.21, rank: 197 },
-  { name: "孤勇者", rarity: "silver", wr: 17.07, pr: 17.07, rank: 107 },
-  { name: "坚不可破", rarity: "silver", wr: 16.92, pr: 16.92, rank: 105 },
-  { name: "全凭身法", rarity: "prismatic", wr: 16.92, pr: 16.92, rank: 158 },
-  { name: "贪欲束缚", rarity: "gold", wr: 16.9, pr: 16.9, rank: 94 },
-  { name: "罪恶快感！", rarity: "gold", wr: 16.76, pr: 16.76, rank: 146 },
-  { name: "无尽大杀四方", rarity: "gold", wr: 16.74, pr: 16.74, rank: 132 },
-  { name: "亮出你的剑", rarity: "prismatic", wr: 16.3, pr: 16.3, rank: 5 },
-  { name: "旋转至胜", rarity: "silver", wr: 15.76, pr: 15.76, rank: 75 },
-  { name: "由心及物", rarity: "silver", wr: 15.72, pr: 15.72, rank: 73 },
-  { name: "超负荷", rarity: "prismatic", wr: 15.66, pr: 15.66, rank: 171 },
-  { name: "吸元秘术", rarity: "gold", wr: 15.43, pr: 15.43, rank: 66 },
-  { name: "急急小子", rarity: "gold", wr: 15.41, pr: 15.41, rank: 108 },
-  { name: "扳机炼狱", rarity: "prismatic", wr: 15.31, pr: 15.31, rank: 183 },
-  { name: "面包和果酱", rarity: "gold", wr: 15.27, pr: 15.27, rank: 179 },
-  { name: "任务：海牛阿福的勇士", rarity: "prismatic", wr: 15.21, pr: 15.21, rank: 89 },
-  { name: "海克斯科技龙魂", rarity: "silver", wr: 14.88, pr: 14.88, rank: 150 },
-  { name: "王冠之重", rarity: "gold", wr: 14.65, pr: 14.65, rank: 115 },
-  { name: "罪恶快感", rarity: "gold", wr: 14.63, pr: 14.63, rank: 139 },
-  { name: "灵魂乐流", rarity: "silver", wr: 14.52, pr: 14.52, rank: 69 },
-  { name: "海洋龙魂", rarity: "silver", wr: 14.42, pr: 14.42, rank: 90 },
-  { name: "虹吸", rarity: "silver", wr: 14.38, pr: 14.38, rank: 127 },
-  { name: "台风", rarity: "silver", wr: 14.35, pr: 14.35, rank: 155 },
-  { name: "夜狩", rarity: "gold", wr: 13.6, pr: 13.6, rank: 195 },
-  { name: "飞升仪式", rarity: "prismatic", wr: 13.6, pr: 13.6, rank: 209 },
-  { name: "狙神飞星", rarity: "gold", wr: 13.58, pr: 13.58, rank: 95 },
-  { name: "炼狱龙魂", rarity: "silver", wr: 13.34, pr: 13.34, rank: 164 },
-  { name: "属性叠属性！", rarity: "gold", wr: 13.12, pr: 13.12, rank: 102 },
-  { name: "双发快射", rarity: "prismatic", wr: 13.02, pr: 13.02, rank: 182 },
-  { name: "秘术卫士", rarity: "silver", wr: 12.99, pr: 12.99, rank: 160 },
-  { name: "关键暴击", rarity: "gold", wr: 12.86, pr: 12.86, rank: 162 },
-  { name: "拯救", rarity: "gold", wr: 12.85, pr: 12.85, rank: 62 },
-  { name: "你摸不到", rarity: "prismatic", wr: 12.81, pr: 12.81, rank: 193 },
-  { name: "战争交响乐", rarity: "prismatic", wr: 12.8, pr: 12.8, rank: 133 },
-  { name: "弹跳蜜蜂", rarity: "prismatic", wr: 12.62, pr: 12.62, rank: 24 },
-  { name: "升级：献祭", rarity: "silver", wr: 12.59, pr: 12.59, rank: 43 },
-  { name: "扇巴掌", rarity: "silver", wr: 12.59, pr: 12.59, rank: 99 },
-  { name: "注魔", rarity: "silver", wr: 12.53, pr: 12.53, rank: 170 },
-  { name: "精怪魔法", rarity: "prismatic", wr: 12.24, pr: 12.24, rank: 205 },
-  { name: "升级：耀光", rarity: "gold", wr: 12.07, pr: 12.07, rank: 153 },
-  { name: "小小的额外帮助", rarity: "gold", wr: 12.05, pr: 12.05, rank: 151 },
-  { name: "高压锅", rarity: "gold", wr: 11.89, pr: 11.89, rank: 148 },
-  { name: "生机迸发", rarity: "gold", wr: 11.59, pr: 11.59, rank: 110 },
-  { name: "物法皆修", rarity: "prismatic", wr: 11.57, pr: 11.57, rank: 140 },
-  { name: "蓝色屏障", rarity: "silver", wr: 11.43, pr: 11.43, rank: 37 },
-  { name: "利刃华尔兹", rarity: "prismatic", wr: 11.42, pr: 11.42, rank: 163 },
-  { name: "踢踏舞", rarity: "prismatic", wr: 11.34, pr: 11.34, rank: 144 },
-  { name: "快中求稳", rarity: "silver", wr: 11.11, pr: 11.11, rank: 64 },
-  { name: "黎明使者的坚决", rarity: "gold", wr: 11.01, pr: 11.01, rank: 101 },
-  { name: "登峰造极境", rarity: "prismatic", wr: 11.01, pr: 11.01, rank: 225 },
-  { name: "溺水之赠礼", rarity: "silver", wr: 9.98, pr: 9.98, rank: 203 },
-  { name: "史莱姆时间", rarity: "silver", wr: 9.92, pr: 9.92, rank: 47 },
-  { name: "尖端发明家", rarity: "gold", wr: 9.91, pr: 9.91, rank: 185 },
-  { name: "火上浇油", rarity: "gold", wr: 9.73, pr: 9.73, rank: 186 },
-  { name: "溢流", rarity: "gold", wr: 9.58, pr: 9.58, rank: 123 },
-  { name: "死亡之环", rarity: "prismatic", wr: 9.55, pr: 9.55, rank: 68 },
-  { name: "巨像的勇气", rarity: "prismatic", wr: 9.5, pr: 9.5, rank: 130 },
-  { name: "咒语裂变", rarity: "prismatic", wr: 9.33, pr: 9.33, rank: 152 },
-  { name: "残忍", rarity: "prismatic", wr: 9.29, pr: 9.29, rank: 149 },
-  { name: "艾卡西亚的陷落", rarity: "prismatic", wr: 9.18, pr: 9.18, rank: 25 },
-  { name: "反冲", rarity: "gold", wr: 9.09, pr: 9.09, rank: 134 },
-  { name: "全能龙魂", rarity: "prismatic", wr: 9.03, pr: 9.03, rank: 85 },
-  { name: "下雪天", rarity: "silver", wr: 9.02, pr: 9.02, rank: 206 },
-  { name: "不祥契约", rarity: "prismatic", wr: 8.92, pr: 8.92, rank: 169 },
-  { name: "弹球", rarity: "gold", wr: 8.73, pr: 8.73, rank: 208 },
-  { name: "翻倍时间", rarity: "gold", wr: 8.6, pr: 8.6, rank: 156 },
-  { name: "超强大脑", rarity: "gold", wr: 8.53, pr: 8.53, rank: 113 },
-  { name: "缩小射线", rarity: "gold", wr: 8.53, pr: 8.53, rank: 216 },
-  { name: "火狐", rarity: "silver", wr: 8.48, pr: 8.48, rank: 161 },
-  { name: "回响施放", rarity: "prismatic", wr: 8.33, pr: 8.33, rank: 114 },
-  { name: "嗡嗡怪兽", rarity: "gold", wr: 8.24, pr: 8.24, rank: 212 },
-  { name: "杀意翻涌", rarity: "silver", wr: 8.21, pr: 8.21, rank: 166 },
-  { name: "伤不过三", rarity: "prismatic", wr: 8.08, pr: 8.08, rank: 178 },
-  { name: "远射天资", rarity: "silver", wr: 8.0, pr: 8.0, rank: 219 },
-  { name: "邦！", rarity: "gold", wr: 7.87, pr: 7.87, rank: 117 },
-  { name: "吞噬灵魂", rarity: "gold", wr: 7.63, pr: 7.63, rank: 67 },
-  { name: "保持坚定", rarity: "silver", wr: 7.59, pr: 7.59, rank: 87 },
-  { name: "属性叠属性叠属性！", rarity: "prismatic", wr: 7.54, pr: 7.54, rank: 142 },
-  { name: "属性！", rarity: "silver", wr: 7.53, pr: 7.53, rank: 172 },
-  { name: "神圣干预", rarity: "gold", wr: 7.48, pr: 7.48, rank: 198 },
-  { name: "神圣雪球", rarity: "prismatic", wr: 7.45, pr: 7.45, rank: 215 },
-  { name: "狂徒豪气", rarity: "gold", wr: 7.37, pr: 7.37, rank: 76 },
-  { name: "水果化", rarity: "silver", wr: 7.22, pr: 7.22, rank: 96 },
-  { name: "夺金", rarity: "prismatic", wr: 7.15, pr: 7.15, rank: 124 },
-  { name: "迷人蝴蝶", rarity: "gold", wr: 7.09, pr: 7.09, rank: 29 },
-  { name: "可靠武器", rarity: "silver", wr: 6.93, pr: 6.93, rank: 196 },
-  { name: "多重射击", rarity: "prismatic", wr: 6.89, pr: 6.89, rank: 221 },
-  { name: "吃过路兵", rarity: "prismatic", wr: 6.87, pr: 6.87, rank: 143 },
-  { name: "前进时间到", rarity: "silver", wr: 6.74, pr: 6.74, rank: 176 },
-  { name: "点亮他们！", rarity: "silver", wr: 6.7, pr: 6.7, rank: 180 },
-  { name: "唯快不破", rarity: "silver", wr: 6.56, pr: 6.56, rank: 112 },
-  { name: "双重防御", rarity: "silver", wr: 6.47, pr: 6.47, rank: 175 },
-  { name: "快步", rarity: "gold", wr: 6.42, pr: 6.42, rank: 214 },
-  { name: "黄铜爆音", rarity: "gold", wr: 6.29, pr: 6.29, rank: 223 },
-  { name: "叠角龙", rarity: "silver", wr: 6.28, pr: 6.28, rank: 44 },
-  { name: "连锁反应", rarity: "gold", wr: 6.05, pr: 6.05, rank: 218 },
-  { name: "豪猪", rarity: "gold", wr: 5.79, pr: 5.79, rank: 189 },
-  { name: "仆从大师", rarity: "gold", wr: 5.66, pr: 5.66, rank: 159 },
-  { name: "和我一起困在这里", rarity: "prismatic", wr: 5.63, pr: 5.63, rank: 201 },
-  { name: "别停止引导", rarity: "silver", wr: 5.56, pr: 5.56, rank: 122 },
-  { name: "濒死悟道", rarity: "prismatic", wr: 5.43, pr: 5.43, rank: 173 },
-  { name: "死之舞", rarity: "prismatic", wr: 5.2, pr: 5.2, rank: 199 },
-  { name: "自然即是治愈", rarity: "gold", wr: 5.19, pr: 5.19, rank: 202 },
-  { name: "三重射击", rarity: "prismatic", wr: 5.11, pr: 5.11, rank: 177 },
-  { name: "急救用具", rarity: "silver", wr: 5.08, pr: 5.08, rank: 81 },
-  { name: "针插垫", rarity: "prismatic", wr: 4.96, pr: 4.96, rank: 222 },
-  { name: "男爵之手", rarity: "prismatic", wr: 4.76, pr: 4.76, rank: 65 },
-  { name: "玻璃大炮", rarity: "prismatic", wr: 4.65, pr: 4.65, rank: 226 },
-  { name: "软弹啪叽抓", rarity: "prismatic", wr: 4.45, pr: 4.45, rank: 190 },
-  { name: "灵魄炸弹", rarity: "prismatic", wr: 4.36, pr: 4.36, rank: 60 },
-  { name: "鲨鱼诱饵", rarity: "gold", wr: 4.32, pr: 4.32, rank: 210 },
-  { name: "天音爆", rarity: "silver", wr: 4.17, pr: 4.17, rank: 111 },
-  { name: "不动如山", rarity: "gold", wr: 4.07, pr: 4.07, rank: 194 },
-  { name: "自适应防护", rarity: "silver", wr: 4.05, pr: 4.05, rank: 204 },
-  { name: "地形专家", rarity: "gold", wr: 3.93, pr: 3.93, rank: 126 },
+  { name: "珠光护手", rarity: "prismatic", wr: 59.9, pr: 59.9, rank: 12 },
+  { name: "质变：棱彩阶", rarity: "gold", wr: 57.3, pr: 57.3, rank: 3 },
+  { name: "小蜜蜂！！！", rarity: "gold", wr: 55.18, pr: 55.18, rank: 2 },
+  { name: "循环往复", rarity: "gold", wr: 53.6, pr: 53.6, rank: 13 },
+  { name: "命运之武器", rarity: "gold", wr: 52.13, pr: 52.13, rank: 1 },
+  { name: "缩小引擎", rarity: "gold", wr: 49.88, pr: 49.88, rank: 9 },
+  { name: "大力", rarity: "silver", wr: 48.13, pr: 48.13, rank: 8 },
+  { name: "鼓声暴起", rarity: "gold", wr: 46.25, pr: 46.25, rank: 4 },
+  { name: "尤里卡", rarity: "prismatic", wr: 45.69, pr: 45.69, rank: 14 },
+  { name: "终极循环往复", rarity: "silver", wr: 43.0, pr: 43.0, rank: 86 },
+  { name: "牙仙子", rarity: "gold", wr: 41.03, pr: 41.03, rank: 15 },
+  { name: "纯粹主义者", rarity: "silver", wr: 40.54, pr: 40.54, rank: 54 },
+  { name: "大法师", rarity: "prismatic", wr: 39.75, pr: 39.75, rank: 79 },
+  { name: "虚幻武器", rarity: "gold", wr: 39.63, pr: 39.63, rank: 21 },
+  { name: "物理转魔法", rarity: "silver", wr: 37.81, pr: 37.81, rank: 48 },
+  { name: "屹立不倒", rarity: "gold", wr: 37.45, pr: 37.45, rank: 10 },
+  { name: "科学狂人", rarity: "prismatic", wr: 37.32, pr: 37.32, rank: 20 },
+  { name: "歌利亚巨人", rarity: "prismatic", wr: 36.7, pr: 36.7, rank: 17 },
+  { name: "术士果汁盒", rarity: "gold", wr: 35.94, pr: 35.94, rank: 22 },
+  { name: "无限循环往复", rarity: "prismatic", wr: 35.9, pr: 35.9, rank: 6 },
+  { name: "坦克引擎", rarity: "gold", wr: 34.49, pr: 34.49, rank: 7 },
+  { name: "将他们放倒倒倒", rarity: "gold", wr: 34.26, pr: 34.26, rank: 19 },
+  { name: "渴血", rarity: "silver", wr: 34.03, pr: 34.03, rank: 40 },
+  { name: "升级：无尽之刃", rarity: "gold", wr: 32.35, pr: 32.35, rank: 49 },
+  { name: "秘术冲拳", rarity: "prismatic", wr: 32.19, pr: 32.19, rank: 28 },
+  { name: "回归基本功", rarity: "prismatic", wr: 31.81, pr: 31.81, rank: 11 },
+  { name: "双生火焰", rarity: "silver", wr: 31.39, pr: 31.39, rank: 72 },
+  { name: "逃跑计划", rarity: "silver", wr: 31.25, pr: 31.25, rank: 24 },
+  { name: "奥术公理", rarity: "gold", wr: 30.44, pr: 30.44, rank: 128 },
+  { name: "升级：风暴狂涌", rarity: "gold", wr: 30.41, pr: 30.41, rank: 57 },
+  { name: "珠光手镯", rarity: "gold", wr: 30.37, pr: 30.37, rank: 44 },
+  { name: "大师铸就", rarity: "silver", wr: 30.28, pr: 30.28, rank: 51 },
+  { name: "灵魂虹吸", rarity: "gold", wr: 29.86, pr: 29.86, rank: 31 },
+  { name: "狂热者", rarity: "silver", wr: 29.81, pr: 29.81, rank: 43 },
+  { name: "质变：混沌", rarity: "prismatic", wr: 29.75, pr: 29.75, rank: 63 },
+  { name: "升级：收集者", rarity: "silver", wr: 29.37, pr: 29.37, rank: 76 },
+  { name: "巨人杀手", rarity: "prismatic", wr: 28.38, pr: 28.38, rank: 35 },
+  { name: "小丑学院", rarity: "prismatic", wr: 27.59, pr: 27.59, rank: 45 },
+  { name: "巫师式思考", rarity: "silver", wr: 27.55, pr: 27.55, rank: 81 },
+  { name: "灵巧", rarity: "silver", wr: 27.22, pr: 27.22, rank: 53 },
+  { name: "大腕", rarity: "prismatic", wr: 27.19, pr: 27.19, rank: 80 },
+  { name: "更万用的瞄准镜", rarity: "gold", wr: 26.89, pr: 26.89, rank: 69 },
+  { name: "有始有终", rarity: "gold", wr: 26.61, pr: 26.61, rank: 33 },
+  { name: "史上最大雪球", rarity: "prismatic", wr: 26.45, pr: 26.45, rank: 91 },
+  { name: "超凡邪恶", rarity: "gold", wr: 26.2, pr: 26.2, rank: 38 },
+  { name: "双刀流", rarity: "prismatic", wr: 25.86, pr: 25.86, rank: 34 },
+  { name: "易损", rarity: "gold", wr: 25.81, pr: 25.81, rank: 64 },
+  { name: "家园卫士", rarity: "silver", wr: 25.41, pr: 25.41, rank: 37 },
+  { name: "重量级打击手", rarity: "silver", wr: 25.28, pr: 25.28, rank: 26 },
+  { name: "单曲红人", rarity: "gold", wr: 25.2, pr: 25.2, rank: 105 },
+  { name: "任务：钢化你心", rarity: "gold", wr: 25.02, pr: 25.02, rank: 18 },
+  { name: "面包和黄油", rarity: "gold", wr: 24.87, pr: 24.87, rank: 115 },
+  { name: "升级：死亡之舞", rarity: "silver", wr: 23.65, pr: 23.65, rank: 59 },
+  { name: "超坚定风采", rarity: "gold", wr: 23.63, pr: 23.63, rank: 94 },
+  { name: "穿针引线", rarity: "gold", wr: 23.17, pr: 23.17, rank: 154 },
+  { name: "老练狙神", rarity: "gold", wr: 22.83, pr: 22.83, rank: 103 },
+  { name: "终极唤醒", rarity: "prismatic", wr: 22.74, pr: 22.74, rank: 145 },
+  { name: "暗影疾奔", rarity: "silver", wr: 22.29, pr: 22.29, rank: 32 },
+  { name: "深红钴蓝闪光", rarity: "gold", wr: 22.15, pr: 22.15, rank: 125 },
+  { name: "炼狱导管", rarity: "prismatic", wr: 21.94, pr: 21.94, rank: 41 },
+  { name: "最终形态", rarity: "prismatic", wr: 21.93, pr: 21.93, rank: 88 },
+  { name: "魔法飞弹", rarity: "gold", wr: 21.86, pr: 21.86, rank: 84 },
+  { name: "捐赠", rarity: "gold", wr: 21.68, pr: 21.68, rank: 58 },
+  { name: "练腿日", rarity: "silver", wr: 21.62, pr: 21.62, rank: 77 },
+  { name: "魔法转物理", rarity: "silver", wr: 21.49, pr: 21.49, rank: 55 },
+  { name: "急速之追求", rarity: "gold", wr: 21.45, pr: 21.45, rank: 138 },
+  { name: "终极刷新", rarity: "prismatic", wr: 21.21, pr: 21.21, rank: 191 },
+  { name: "泰坦的坚决", rarity: "prismatic", wr: 20.97, pr: 20.97, rank: 129 },
+  { name: "巫妖大脑", rarity: "silver", wr: 20.25, pr: 20.25, rank: 68 },
+  { name: "最万用的瞄准镜", rarity: "prismatic", wr: 20.2, pr: 20.2, rank: 100 },
+  { name: "潘朵拉的盒子", rarity: "prismatic", wr: 20.11, pr: 20.11, rank: 186 },
+  { name: "威能之追求", rarity: "gold", wr: 19.83, pr: 19.83, rank: 167 },
+  { name: "俯冲轰炸", rarity: "silver", wr: 19.72, pr: 19.72, rank: 139 },
+  { name: "万用瞄准镜", rarity: "silver", wr: 19.59, pr: 19.59, rank: 137 },
+  { name: "任务：沃格勒特的巫师帽", rarity: "prismatic", wr: 19.55, pr: 19.55, rank: 39 },
+  { name: "冰寒", rarity: "silver", wr: 19.48, pr: 19.48, rank: 124 },
+  { name: "暴击律动", rarity: "gold", wr: 19.26, pr: 19.26, rank: 118 },
+  { name: "升级：中娅", rarity: "silver", wr: 19.1, pr: 19.1, rank: 101 },
+  { name: "侵蚀", rarity: "silver", wr: 18.77, pr: 18.77, rank: 82 },
+  { name: "装甲冲击", rarity: "gold", wr: 18.69, pr: 18.69, rank: 27 },
+  { name: "星界躯体", rarity: "gold", wr: 18.62, pr: 18.62, rank: 75 },
+  { name: "面包和奶酪", rarity: "gold", wr: 18.34, pr: 18.34, rank: 141 },
+  { name: "杀戮时间到了", rarity: "gold", wr: 18.13, pr: 18.13, rank: 188 },
+  { name: "会心防御", rarity: "silver", wr: 17.98, pr: 17.98, rank: 52 },
+  { name: "神射法师", rarity: "gold", wr: 17.8, pr: 17.8, rank: 95 },
+  { name: "没法力，没问题", rarity: "silver", wr: 17.47, pr: 17.47, rank: 116 },
+  { name: "究极九头蛇", rarity: "prismatic", wr: 17.32, pr: 17.32, rank: 30 },
+  { name: "终极不可阻挡", rarity: "silver", wr: 17.22, pr: 17.22, rank: 193 },
+  { name: "贪欲束缚", rarity: "gold", wr: 17.08, pr: 17.08, rank: 93 },
+  { name: "孤勇者", rarity: "silver", wr: 16.85, pr: 16.85, rank: 112 },
+  { name: "全凭身法", rarity: "prismatic", wr: 16.76, pr: 16.76, rank: 155 },
+  { name: "坚不可破", rarity: "silver", wr: 16.75, pr: 16.75, rank: 110 },
+  { name: "无尽大杀四方", rarity: "gold", wr: 16.67, pr: 16.67, rank: 133 },
+  { name: "罪恶快感！", rarity: "gold", wr: 16.51, pr: 16.51, rank: 146 },
+  { name: "亮出你的剑", rarity: "prismatic", wr: 16.42, pr: 16.42, rank: 5 },
+  { name: "旋转至胜", rarity: "silver", wr: 15.75, pr: 15.75, rank: 74 },
+  { name: "由心及物", rarity: "silver", wr: 15.69, pr: 15.69, rank: 73 },
+  { name: "吸元秘术", rarity: "gold", wr: 15.53, pr: 15.53, rank: 61 },
+  { name: "超负荷", rarity: "prismatic", wr: 15.46, pr: 15.46, rank: 176 },
+  { name: "急急小子", rarity: "gold", wr: 15.43, pr: 15.43, rank: 102 },
+  { name: "面包和果酱", rarity: "gold", wr: 15.22, pr: 15.22, rank: 181 },
+  { name: "扳机炼狱", rarity: "prismatic", wr: 15.17, pr: 15.17, rank: 184 },
+  { name: "任务：海牛阿福的勇士", rarity: "prismatic", wr: 15.04, pr: 15.04, rank: 89 },
+  { name: "王冠之重", rarity: "gold", wr: 15.03, pr: 15.03, rank: 114 },
+  { name: "海克斯科技龙魂", rarity: "silver", wr: 14.89, pr: 14.89, rank: 149 },
+  { name: "罪恶快感", rarity: "gold", wr: 14.53, pr: 14.53, rank: 134 },
+  { name: "灵魂乐流", rarity: "silver", wr: 14.5, pr: 14.5, rank: 67 },
+  { name: "虹吸", rarity: "silver", wr: 14.42, pr: 14.42, rank: 127 },
+  { name: "海洋龙魂", rarity: "silver", wr: 14.34, pr: 14.34, rank: 83 },
+  { name: "台风", rarity: "silver", wr: 14.24, pr: 14.24, rank: 160 },
+  { name: "狙神飞星", rarity: "gold", wr: 13.63, pr: 13.63, rank: 96 },
+  { name: "飞升仪式", rarity: "prismatic", wr: 13.48, pr: 13.48, rank: 211 },
+  { name: "夜狩", rarity: "gold", wr: 13.47, pr: 13.47, rank: 194 },
+  { name: "炼狱龙魂", rarity: "silver", wr: 13.23, pr: 13.23, rank: 165 },
+  { name: "属性叠属性！", rarity: "gold", wr: 13.06, pr: 13.06, rank: 104 },
+  { name: "拯救", rarity: "gold", wr: 13.04, pr: 13.04, rank: 62 },
+  { name: "双发快射", rarity: "prismatic", wr: 12.95, pr: 12.95, rank: 182 },
+  { name: "秘术卫士", rarity: "silver", wr: 12.82, pr: 12.82, rank: 162 },
+  { name: "升级：献祭", rarity: "silver", wr: 12.79, pr: 12.79, rank: 46 },
+  { name: "关键暴击", rarity: "gold", wr: 12.77, pr: 12.77, rank: 156 },
+  { name: "你摸不到", rarity: "prismatic", wr: 12.76, pr: 12.76, rank: 187 },
+  { name: "战争交响乐", rarity: "prismatic", wr: 12.73, pr: 12.73, rank: 132 },
+  { name: "扇巴掌", rarity: "silver", wr: 12.72, pr: 12.72, rank: 99 },
+  { name: "弹跳蜜蜂", rarity: "prismatic", wr: 12.6, pr: 12.6, rank: 23 },
+  { name: "注魔", rarity: "silver", wr: 12.46, pr: 12.46, rank: 170 },
+  { name: "精怪魔法", rarity: "prismatic", wr: 12.16, pr: 12.16, rank: 207 },
+  { name: "高压锅", rarity: "gold", wr: 12.07, pr: 12.07, rank: 148 },
+  { name: "小小的额外帮助", rarity: "gold", wr: 12.02, pr: 12.02, rank: 152 },
+  { name: "升级：耀光", rarity: "gold", wr: 11.91, pr: 11.91, rank: 158 },
+  { name: "生机迸发", rarity: "gold", wr: 11.68, pr: 11.68, rank: 109 },
+  { name: "物法皆修", rarity: "prismatic", wr: 11.66, pr: 11.66, rank: 143 },
+  { name: "利刃华尔兹", rarity: "prismatic", wr: 11.35, pr: 11.35, rank: 163 },
+  { name: "踢踏舞", rarity: "prismatic", wr: 11.34, pr: 11.34, rank: 140 },
+  { name: "蓝色屏障", rarity: "silver", wr: 11.3, pr: 11.3, rank: 36 },
+  { name: "黎明使者的坚决", rarity: "gold", wr: 11.14, pr: 11.14, rank: 98 },
+  { name: "快中求稳", rarity: "silver", wr: 11.05, pr: 11.05, rank: 66 },
+  { name: "登峰造极境", rarity: "prismatic", wr: 10.93, pr: 10.93, rank: 224 },
+  { name: "尖端发明家", rarity: "gold", wr: 10.01, pr: 10.01, rank: 185 },
+  { name: "死亡之环", rarity: "prismatic", wr: 9.87, pr: 9.87, rank: 71 },
+  { name: "溺水之赠礼", rarity: "silver", wr: 9.85, pr: 9.85, rank: 200 },
+  { name: "史莱姆时间", rarity: "silver", wr: 9.78, pr: 9.78, rank: 50 },
+  { name: "火上浇油", rarity: "gold", wr: 9.74, pr: 9.74, rank: 183 },
+  { name: "溢流", rarity: "gold", wr: 9.59, pr: 9.59, rank: 122 },
+  { name: "巨像的勇气", rarity: "prismatic", wr: 9.54, pr: 9.54, rank: 135 },
+  { name: "反冲", rarity: "gold", wr: 9.45, pr: 9.45, rank: 130 },
+  { name: "咒语裂变", rarity: "prismatic", wr: 9.4, pr: 9.4, rank: 151 },
+  { name: "残忍", rarity: "prismatic", wr: 9.3, pr: 9.3, rank: 150 },
+  { name: "艾卡西亚的陷落", rarity: "prismatic", wr: 9.2, pr: 9.2, rank: 25 },
+  { name: "全能龙魂", rarity: "prismatic", wr: 8.98, pr: 8.98, rank: 92 },
+  { name: "下雪天", rarity: "silver", wr: 8.96, pr: 8.96, rank: 204 },
+  { name: "不祥契约", rarity: "prismatic", wr: 8.87, pr: 8.87, rank: 169 },
+  { name: "弹球", rarity: "gold", wr: 8.63, pr: 8.63, rank: 209 },
+  { name: "缩小射线", rarity: "gold", wr: 8.55, pr: 8.55, rank: 218 },
+  { name: "超强大脑", rarity: "gold", wr: 8.49, pr: 8.49, rank: 117 },
+  { name: "翻倍时间", rarity: "gold", wr: 8.43, pr: 8.43, rank: 161 },
+  { name: "火狐", rarity: "silver", wr: 8.42, pr: 8.42, rank: 159 },
+  { name: "回响施放", rarity: "prismatic", wr: 8.37, pr: 8.37, rank: 106 },
+  { name: "嗡嗡怪兽", rarity: "gold", wr: 8.28, pr: 8.28, rank: 213 },
+  { name: "杀意翻涌", rarity: "silver", wr: 8.23, pr: 8.23, rank: 166 },
+  { name: "伤不过三", rarity: "prismatic", wr: 8.0, pr: 8.0, rank: 175 },
+  { name: "邦！", rarity: "gold", wr: 7.89, pr: 7.89, rank: 119 },
+  { name: "远射天资", rarity: "silver", wr: 7.88, pr: 7.88, rank: 220 },
+  { name: "吞噬灵魂", rarity: "gold", wr: 7.75, pr: 7.75, rank: 70 },
+  { name: "保持坚定", rarity: "silver", wr: 7.6, pr: 7.6, rank: 87 },
+  { name: "属性！", rarity: "silver", wr: 7.52, pr: 7.52, rank: 174 },
+  { name: "属性叠属性叠属性！", rarity: "prismatic", wr: 7.48, pr: 7.48, rank: 147 },
+  { name: "神圣干预", rarity: "gold", wr: 7.47, pr: 7.47, rank: 199 },
+  { name: "神圣雪球", rarity: "prismatic", wr: 7.4, pr: 7.4, rank: 215 },
+  { name: "迷人蝴蝶", rarity: "gold", wr: 7.24, pr: 7.24, rank: 29 },
+  { name: "狂徒豪气", rarity: "gold", wr: 7.24, pr: 7.24, rank: 78 },
+  { name: "水果化", rarity: "silver", wr: 7.16, pr: 7.16, rank: 97 },
+  { name: "夺金", rarity: "prismatic", wr: 7.16, pr: 7.16, rank: 126 },
+  { name: "可靠武器", rarity: "silver", wr: 6.95, pr: 6.95, rank: 198 },
+  { name: "多重射击", rarity: "prismatic", wr: 6.89, pr: 6.89, rank: 223 },
+  { name: "吃过路兵", rarity: "prismatic", wr: 6.83, pr: 6.83, rank: 153 },
+  { name: "前进时间到", rarity: "silver", wr: 6.72, pr: 6.72, rank: 179 },
+  { name: "点亮他们！", rarity: "silver", wr: 6.68, pr: 6.68, rank: 177 },
+  { name: "黄铜爆音", rarity: "gold", wr: 6.62, pr: 6.62, rank: 222 },
+  { name: "唯快不破", rarity: "silver", wr: 6.59, pr: 6.59, rank: 108 },
+  { name: "快步", rarity: "gold", wr: 6.48, pr: 6.48, rank: 214 },
+  { name: "双重防御", rarity: "silver", wr: 6.45, pr: 6.45, rank: 173 },
+  { name: "叠角龙", rarity: "silver", wr: 6.25, pr: 6.25, rank: 42 },
+  { name: "连锁反应", rarity: "gold", wr: 5.97, pr: 5.97, rank: 219 },
+  { name: "别停止引导", rarity: "silver", wr: 5.76, pr: 5.76, rank: 121 },
+  { name: "豪猪", rarity: "gold", wr: 5.75, pr: 5.75, rank: 196 },
+  { name: "仆从大师", rarity: "gold", wr: 5.66, pr: 5.66, rank: 157 },
+  { name: "和我一起困在这里", rarity: "prismatic", wr: 5.6, pr: 5.6, rank: 203 },
+  { name: "濒死悟道", rarity: "prismatic", wr: 5.42, pr: 5.42, rank: 171 },
+  { name: "死之舞", rarity: "prismatic", wr: 5.16, pr: 5.16, rank: 201 },
+  { name: "急救用具", rarity: "silver", wr: 5.15, pr: 5.15, rank: 85 },
+  { name: "自然即是治愈", rarity: "gold", wr: 5.14, pr: 5.14, rank: 205 },
+  { name: "三重射击", rarity: "prismatic", wr: 5.13, pr: 5.13, rank: 178 },
+  { name: "针插垫", rarity: "prismatic", wr: 4.95, pr: 4.95, rank: 221 },
+  { name: "男爵之手", rarity: "prismatic", wr: 4.78, pr: 4.78, rank: 65 },
+  { name: "玻璃大炮", rarity: "prismatic", wr: 4.7, pr: 4.7, rank: 226 },
+  { name: "灵魄炸弹", rarity: "prismatic", wr: 4.46, pr: 4.46, rank: 60 },
+  { name: "软弹啪叽抓", rarity: "prismatic", wr: 4.4, pr: 4.4, rank: 192 },
+  { name: "天音爆", rarity: "silver", wr: 4.25, pr: 4.25, rank: 113 },
+  { name: "鲨鱼诱饵", rarity: "gold", wr: 4.25, pr: 4.25, rank: 210 },
+  { name: "不动如山", rarity: "gold", wr: 4.05, pr: 4.05, rank: 197 },
+  { name: "地形专家", rarity: "gold", wr: 4.03, pr: 4.03, rank: 123 },
+  { name: "自适应防护", rarity: "silver", wr: 4.02, pr: 4.02, rank: 206 },
   { name: "尊我为王", rarity: "prismatic", wr: 3.88, pr: 3.88, rank: 227 },
-  { name: "咏叹奏鸣", rarity: "gold", wr: 3.59, pr: 3.59, rank: 52 },
-  { name: "蛋白粉奶昔", rarity: "prismatic", wr: 3.39, pr: 3.39, rank: 103 },
-  { name: "信念者的强化", rarity: "prismatic", wr: 3.27, pr: 3.27, rank: 167 },
-  { name: "全心为你", rarity: "gold", wr: 3.15, pr: 3.15, rank: 129 },
-  { name: "山脉龙魂", rarity: "silver", wr: 3.13, pr: 3.13, rank: 200 },
-  { name: "炽烈黎明", rarity: "gold", wr: 3.08, pr: 3.08, rank: 188 },
-  { name: "会心治疗", rarity: "gold", wr: 2.96, pr: 2.96, rank: 157 },
-  { name: "强力护盾", rarity: "silver", wr: 2.82, pr: 2.82, rank: 165 },
-  { name: "吵闹鬼", rarity: "silver", wr: 2.58, pr: 2.58, rank: 211 },
-  { name: "舞会女王", rarity: "prismatic", wr: 2.54, pr: 2.54, rank: 207 },
-  { name: "喂呜喂呜", rarity: "gold", wr: 2.53, pr: 2.53, rank: 51 },
-  { name: "活力焕发", rarity: "gold", wr: 2.5, pr: 2.5, rank: 181 },
-  { name: "热舞怪兽", rarity: "prismatic", wr: 2.46, pr: 2.46, rank: 191 },
-  { name: "过量延伸者", rarity: "gold", wr: 2.45, pr: 2.45, rank: 138 },
-  { name: "回力ok镖", rarity: "gold", wr: 2.41, pr: 2.41, rank: 174 },
-  { name: "风语者的祝福", rarity: "prismatic", wr: 2.18, pr: 2.18, rank: 12 },
-  { name: "转得我眩晕了", rarity: "silver", wr: 2.18, pr: 2.18, rank: 224 },
-  { name: "音之屏障", rarity: "silver", wr: 2.15, pr: 2.15, rank: 92 },
-  { name: "仁慈打击", rarity: "gold", wr: 2.11, pr: 2.11, rank: 135 },
-  { name: "一起抱抱", rarity: "prismatic", wr: 1.73, pr: 1.73, rank: 104 },
-  { name: "惊惧", rarity: "gold", wr: 1.71, pr: 1.71, rank: 217 },
-  { name: "至高天诺言", rarity: "prismatic", wr: 1.5, pr: 1.5, rank: 116 },
-  { name: "闪光弹", rarity: "silver", wr: 0.41, pr: 0.41, rank: 213 },
-  { name: "闪闪现现", rarity: "silver", wr: 0.38, pr: 0.38, rank: 220 },
+  { name: "咏叹奏鸣", rarity: "gold", wr: 3.62, pr: 3.62, rank: 56 },
+  { name: "蛋白粉奶昔", rarity: "prismatic", wr: 3.47, pr: 3.47, rank: 111 },
+  { name: "信念者的强化", rarity: "prismatic", wr: 3.3, pr: 3.3, rank: 168 },
+  { name: "全心为你", rarity: "gold", wr: 3.19, pr: 3.19, rank: 136 },
+  { name: "山脉龙魂", rarity: "silver", wr: 3.09, pr: 3.09, rank: 195 },
+  { name: "炽烈黎明", rarity: "gold", wr: 3.07, pr: 3.07, rank: 190 },
+  { name: "会心治疗", rarity: "gold", wr: 3.0, pr: 3.0, rank: 144 },
+  { name: "强力护盾", rarity: "silver", wr: 2.81, pr: 2.81, rank: 164 },
+  { name: "喂呜喂呜", rarity: "gold", wr: 2.56, pr: 2.56, rank: 47 },
+  { name: "吵闹鬼", rarity: "silver", wr: 2.56, pr: 2.56, rank: 212 },
+  { name: "舞会女王", rarity: "prismatic", wr: 2.53, pr: 2.53, rank: 208 },
+  { name: "活力焕发", rarity: "gold", wr: 2.51, pr: 2.51, rank: 180 },
+  { name: "过量延伸者", rarity: "gold", wr: 2.46, pr: 2.46, rank: 142 },
+  { name: "热舞怪兽", rarity: "prismatic", wr: 2.46, pr: 2.46, rank: 189 },
+  { name: "回力ok镖", rarity: "gold", wr: 2.39, pr: 2.39, rank: 172 },
+  { name: "转得我眩晕了", rarity: "silver", wr: 2.21, pr: 2.21, rank: 225 },
+  { name: "风语者的祝福", rarity: "prismatic", wr: 2.2, pr: 2.2, rank: 16 },
+  { name: "仁慈打击", rarity: "gold", wr: 2.18, pr: 2.18, rank: 131 },
+  { name: "音之屏障", rarity: "silver", wr: 2.16, pr: 2.16, rank: 107 },
+  { name: "一起抱抱", rarity: "prismatic", wr: 1.74, pr: 1.74, rank: 90 },
+  { name: "惊惧", rarity: "gold", wr: 1.7, pr: 1.7, rank: 216 },
+  { name: "至高天诺言", rarity: "prismatic", wr: 1.52, pr: 1.52, rank: 120 },
+  { name: "闪光弹", rarity: "silver", wr: 0.41, pr: 0.41, rank: 202 },
+  { name: "闪闪现现", rarity: "silver", wr: 0.39, pr: 0.39, rank: 217 },
 ];
 
 const HEROES = [
-  { id: "tahmkench", name: "河流之王", alias: "塔姆", roles: ["坦克","辅助"], tier: "S+", wr: 54.41, pr: 14.51, hasBuild: true, rank: 1 },
-  { id: "twistedfate", name: "卡牌大师", alias: "逆命", roles: ["法师","射手"], tier: "S+", wr: 56.78, pr: 12.78, hasBuild: true, rank: 2 },
-  { id: "yasuo", name: "疾风剑豪", alias: "犽宿", roles: ["战士","刺客"], tier: "S+", wr: 58.28, pr: 12.21, hasBuild: true, rank: 3 },
-  { id: "teemo", name: "迅捷斥候", alias: "提摩", roles: ["射手","法师"], tier: "S+", wr: 53.64, pr: 14.8, hasBuild: true, rank: 4 },
-  { id: "masteryi", name: "无极剑圣", alias: "易大師", roles: ["战士","刺客"], tier: "S+", wr: 54.25, pr: 11.24, hasBuild: true, rank: 5 },
-  { id: "morgana", name: "堕落天使", alias: "魔甘娜", roles: ["辅助","法师"], tier: "S+", wr: 53.85, pr: 10.56, hasBuild: true, rank: 6 },
-  { id: "xinzhao", name: "德邦总管", alias: "趙信", roles: ["战士","坦克"], tier: "S+", wr: 55.26, pr: 9.59, hasBuild: true, rank: 7 },
-  { id: "lucian", name: "圣枪游侠", alias: "路西恩", roles: ["射手","刺客"], tier: "S", wr: 52.3, pr: 14.5, hasBuild: true, rank: 8 },
-  { id: "yone", name: "封魔剑魂", alias: "犽凝", roles: ["战士","刺客"], tier: "S", wr: 53.0, pr: 9.84, hasBuild: true, rank: 9 },
-  { id: "ryze", name: "符文法师", alias: "雷茲", roles: ["法师"], tier: "S", wr: 52.26, pr: 10.55, hasBuild: true, rank: 10 },
-  { id: "fiora", name: "无双剑姬", alias: "菲歐拉", roles: ["战士","刺客"], tier: "S", wr: 56.02, pr: 7.66, hasBuild: true, rank: 11 },
-  { id: "graves", name: "法外狂徒", alias: "葛雷夫", roles: ["射手"], tier: "S", wr: 51.61, pr: 11.85, hasBuild: true, rank: 12 },
-  { id: "ekko", name: "时间刺客", alias: "艾克", roles: ["刺客","法师"], tier: "S", wr: 52.61, pr: 9.26, hasBuild: true, rank: 13 },
-  { id: "lillia", name: "含羞蓓蕾", alias: "莉莉亞", roles: ["战士","法师"], tier: "S", wr: 53.2, pr: 7.93, hasBuild: true, rank: 14 },
-  { id: "caitlyn", name: "皮城女警", alias: "凱特琳", roles: ["射手"], tier: "S", wr: 50.25, pr: 14.64, hasBuild: true, rank: 15 },
-  { id: "missfortune", name: "赏金猎人", alias: "好運姐", roles: ["射手","法师"], tier: "S", wr: 50.4, pr: 14.27, hasBuild: true, rank: 16 },
-  { id: "sett", name: "腕豪", alias: "腕豪", roles: ["战士","坦克"], tier: "S", wr: 51.05, pr: 10.61, hasBuild: true, rank: 17 },
-  { id: "corki", name: "英勇投弹手", alias: "庫奇", roles: ["射手","法师"], tier: "S", wr: 52.21, pr: 8.65, hasBuild: true, rank: 18 },
-  { id: "kayle", name: "正义天使", alias: "凱爾", roles: ["法师","射手"], tier: "S", wr: 54.5, pr: 6.6, hasBuild: true, rank: 19 },
-  { id: "aurelionsol", name: "铸星龙王", alias: "铸星龙王", roles: ["法师"], tier: "S", wr: 50.45, pr: 11.38, hasBuild: true, rank: 20 },
-  { id: "drmundo", name: "祖安狂人", alias: "祖安狂人", roles: ["坦克","战士"], tier: "S", wr: 51.78, pr: 8.66, hasBuild: true, rank: 21 },
-  { id: "draven", name: "荣耀行刑官", alias: "達瑞文", roles: ["射手"], tier: "S", wr: 51.57, pr: 9.16, hasBuild: true, rank: 22 },
-  { id: "kayn", name: "影流之镰", alias: "慨影", roles: ["战士","刺客"], tier: "S", wr: 52.23, pr: 7.72, hasBuild: true, rank: 23 },
-  { id: "vayne", name: "暗夜猎手", alias: "薇恩", roles: ["射手","刺客"], tier: "S", wr: 50.74, pr: 9.6, hasBuild: true, rank: 24 },
-  { id: "trundle", name: "巨魔之王", alias: "特朗德", roles: ["战士","坦克"], tier: "S", wr: 50.66, pr: 9.5, hasBuild: true, rank: 25 },
-  { id: "smolder", name: "炽炎雏龙", alias: "史矛德", roles: ["射手","法师"], tier: "S", wr: 49.9, pr: 12.29, hasBuild: true, rank: 26 },
-  { id: "thresh", name: "魂锁典狱长", alias: "锤石", roles: ["辅助","坦克"], tier: "A", wr: 51.18, pr: 7.37, hasBuild: true, rank: 27 },
-  { id: "seraphine", name: "星籁歌姬", alias: "瑟菈紛", roles: ["辅助","法师"], tier: "A", wr: 51.35, pr: 7.28, hasBuild: true, rank: 28 },
-  { id: "volibear", name: "不灭狂雷", alias: "不灭狂雷", roles: ["战士","坦克"], tier: "A", wr: 51.63, pr: 6.77, hasBuild: true, rank: 29 },
-  { id: "brand", name: "复仇焰魂", alias: "布蘭德", roles: ["法师","辅助"], tier: "A", wr: 49.68, pr: 11.78, hasBuild: true, rank: 30 },
-  { id: "tryndamere", name: "蛮族之王", alias: "蛮族之王", roles: ["战士","刺客"], tier: "A", wr: 50.81, pr: 7.48, hasBuild: true, rank: 31 },
-  { id: "belveth", name: "虚空女皇", alias: "虚空女皇", roles: ["战士"], tier: "A", wr: 55.23, pr: 4.68, hasBuild: true, rank: 32 },
-  { id: "galio", name: "正义巨像", alias: "加里歐", roles: ["坦克","法师"], tier: "A", wr: 52.76, pr: 5.43, hasBuild: true, rank: 33 },
-  { id: "gwen", name: "灵罗娃娃", alias: "格温", roles: ["战士"], tier: "A", wr: 53.75, pr: 4.78, hasBuild: true, rank: 34 },
-  { id: "ahri", name: "九尾妖狐", alias: "阿璃", roles: ["法师","刺客"], tier: "A", wr: 51.79, pr: 6.05, hasBuild: true, rank: 35 },
-  { id: "jhin", name: "戏命师", alias: "戏命师", roles: ["射手","法师"], tier: "A", wr: 49.06, pr: 12.88, hasBuild: true, rank: 36 },
-  { id: "sona", name: "琴瑟仙女", alias: "索娜", roles: ["辅助","法师"], tier: "A", wr: 53.59, pr: 4.73, hasBuild: true, rank: 37 },
-  { id: "kaisa", name: "虚空之女", alias: "凱莎", roles: ["射手","法师"], tier: "A", wr: 48.85, pr: 14.15, hasBuild: true, rank: 38 },
-  { id: "viego", name: "破败之王", alias: "維爾戈", roles: ["战士","刺客"], tier: "A", wr: 52.57, pr: 5.06, hasBuild: true, rank: 39 },
-  { id: "ambessa", name: "铁血狼母", alias: "安比薩", roles: ["战士","刺客"], tier: "A", wr: 53.0, pr: 4.67, hasBuild: true, rank: 40 },
-  { id: "alistar", name: "牛头酋长", alias: "牛头酋长", roles: ["坦克","辅助"], tier: "A", wr: 51.64, pr: 5.84, hasBuild: true, rank: 41 },
-  { id: "gangplank", name: "海洋之灾", alias: "普朗克", roles: ["战士"], tier: "A", wr: 49.2, pr: 10.96, hasBuild: true, rank: 42 },
-  { id: "swain", name: "诺克萨斯统领", alias: "斯溫", roles: ["法师","辅助"], tier: "A", wr: 49.38, pr: 9.44, hasBuild: true, rank: 43 },
-  { id: "viktor", name: "奥术先驱", alias: "維克特", roles: ["法师"], tier: "A", wr: 51.77, pr: 5.74, hasBuild: true, rank: 44 },
-  { id: "pantheon", name: "不屈之枪", alias: "潘森", roles: ["战士","刺客"], tier: "A", wr: 51.04, pr: 6.24, hasBuild: true, rank: 45 },
-  { id: "fizz", name: "潮汐海灵", alias: "飛斯", roles: ["刺客","战士"], tier: "A", wr: 49.75, pr: 8.21, hasBuild: true, rank: 46 },
-  { id: "katarina", name: "不祥之刃", alias: "不祥之刃", roles: ["刺客","法师"], tier: "A", wr: 49.87, pr: 7.76, hasBuild: true, rank: 47 },
-  { id: "zilean", name: "时光守护者", alias: "極靈", roles: ["辅助","法师"], tier: "A", wr: 52.36, pr: 4.63, hasBuild: true, rank: 48 },
-  { id: "malzahar", name: "虚空先知", alias: "虚空先知", roles: ["法师"], tier: "A", wr: 51.13, pr: 5.55, hasBuild: true, rank: 49 },
-  { id: "zed", name: "影流之主", alias: "影流之主", roles: ["刺客"], tier: "A", wr: 49.36, pr: 8.58, hasBuild: true, rank: 50 },
-  { id: "maokai", name: "扭曲树精", alias: "茂凱", roles: ["坦克","辅助"], tier: "A", wr: 49.75, pr: 7.51, hasBuild: true, rank: 51 },
-  { id: "aurora", name: "双界灵兔", alias: "歐羅拉", roles: ["法师","刺客"], tier: "A", wr: 50.29, pr: 6.08, hasBuild: true, rank: 52 },
-  { id: "syndra", name: "暗黑元首", alias: "星朵拉", roles: ["法师"], tier: "B", wr: 50.42, pr: 5.87, hasBuild: true, rank: 53 },
-  { id: "rengar", name: "傲之追猎者", alias: "雷葛爾", roles: ["刺客","战士"], tier: "B", wr: 50.45, pr: 5.86, hasBuild: true, rank: 54 },
-  { id: "hwei", name: "异画师", alias: "赫威", roles: ["法师","辅助"], tier: "B", wr: 52.2, pr: 4.45, hasBuild: true, rank: 55 },
-  { id: "ezreal", name: "探险家", alias: "探险家", roles: ["射手","法师"], tier: "B", wr: 47.73, pr: 14.3, hasBuild: true, rank: 56 },
-  { id: "shaco", name: "恶魔小丑", alias: "薩科", roles: ["刺客"], tier: "B", wr: 48.56, pr: 10.19, hasBuild: true, rank: 57 },
-  { id: "singed", name: "炼金术士", alias: "辛吉德", roles: ["坦克","法师"], tier: "B", wr: 49.87, pr: 6.7, hasBuild: true, rank: 58 },
-  { id: "hecarim", name: "战争之影", alias: "赫克林", roles: ["战士","坦克"], tier: "B", wr: 48.84, pr: 9.24, hasBuild: true, rank: 59 },
-  { id: "darius", name: "诺克萨斯之手", alias: "達瑞斯", roles: ["战士","坦克"], tier: "B", wr: 49.74, pr: 7.09, hasBuild: true, rank: 60 },
-  { id: "veigar", name: "邪恶小法师", alias: "維迦", roles: ["法师"], tier: "B", wr: 49.84, pr: 6.75, hasBuild: true, rank: 61 },
-  { id: "sylas", name: "解脱者", alias: "解脱者", roles: ["法师","刺客"], tier: "B", wr: 48.98, pr: 8.66, hasBuild: true, rank: 62 },
-  { id: "shyvana", name: "龙血武姬", alias: "希瓦娜", roles: ["战士","法师"], tier: "B", wr: 52.31, pr: 3.77, hasBuild: true, rank: 63 },
-  { id: "rell", name: "镕铁少女", alias: "銳兒", roles: ["坦克","辅助"], tier: "B", wr: 53.88, pr: 3.13, hasBuild: true, rank: 64 },
-  { id: "poppy", name: "圣锤之毅", alias: "波比", roles: ["坦克","战士"], tier: "B", wr: 53.58, pr: 3.19, hasBuild: true, rank: 65 },
-  { id: "jayce", name: "未来守护者", alias: "杰西", roles: ["战士","射手"], tier: "B", wr: 48.16, pr: 10.05, hasBuild: true, rank: 66 },
-  { id: "malphite", name: "熔岩巨兽", alias: "墨菲特", roles: ["坦克","法师"], tier: "B", wr: 48.03, pr: 10.38, hasBuild: true, rank: 67 },
-  { id: "jax", name: "武器大师", alias: "賈克斯", roles: ["战士"], tier: "B", wr: 49.99, pr: 5.8, hasBuild: true, rank: 68 },
-  { id: "xerath", name: "远古巫灵", alias: "齊勒斯", roles: ["法师","辅助"], tier: "B", wr: 49.3, pr: 6.77, hasBuild: true, rank: 69 },
-  { id: "velkoz", name: "虚空之眼", alias: "威寇茲", roles: ["法师","辅助"], tier: "C", wr: 50.35, pr: 4.88, hasBuild: true, rank: 70 },
-  { id: "yuumi", name: "魔法猫咪", alias: "悠咪", roles: ["辅助","法师"], tier: "C", wr: 52.79, pr: 3.08, hasBuild: true, rank: 71 },
-  { id: "shen", name: "暮光之眼", alias: "暮光之眼", roles: ["坦克"], tier: "C", wr: 51.16, pr: 4.0, hasBuild: true, rank: 72 },
-  { id: "zaahen", name: "不落魔锋", alias: "薩亨", roles: ["战士","刺客"], tier: "C", wr: 52.03, pr: 3.48, hasBuild: true, rank: 73 },
-  { id: "nautilus", name: "深海泰坦", alias: "深海泰坦", roles: ["坦克","辅助"], tier: "C", wr: 50.03, pr: 5.28, hasBuild: true, rank: 74 },
-  { id: "mel", name: "流光镜影", alias: "梅爾", roles: ["法师","辅助"], tier: "C", wr: 49.36, pr: 6.31, hasBuild: true, rank: 75 },
-  { id: "leona", name: "曙光女神", alias: "雷歐娜", roles: ["坦克","辅助"], tier: "C", wr: 50.59, pr: 4.36, hasBuild: true, rank: 76 },
-  { id: "ziggs", name: "爆破鬼才", alias: "希格斯", roles: ["法师"], tier: "C", wr: 49.4, pr: 6.05, hasBuild: true, rank: 77 },
-  { id: "monkeyking", name: "齐天大圣", alias: "悟空", roles: ["战士","坦克"], tier: "C", wr: 49.85, pr: 5.48, hasBuild: true, rank: 78 },
-  { id: "varus", name: "惩戒之箭", alias: "法洛士", roles: ["射手","法师"], tier: "C", wr: 47.86, pr: 9.06, hasBuild: true, rank: 79 },
-  { id: "sion", name: "亡灵战神", alias: "賽恩", roles: ["坦克","战士"], tier: "C", wr: 50.11, pr: 4.64, hasBuild: true, rank: 80 },
-  { id: "vladimir", name: "猩红收割者", alias: "猩红收割者", roles: ["法师","战士"], tier: "C", wr: 48.7, pr: 6.91, hasBuild: true, rank: 81 },
-  { id: "karthus", name: "死亡颂唱者", alias: "卡爾瑟斯", roles: ["法师"], tier: "C", wr: 46.45, pr: 12.09, hasBuild: true, rank: 82 },
-  { id: "jinx", name: "暴走萝莉", alias: "金克丝", roles: ["射手"], tier: "C", wr: 47.43, pr: 9.4, hasBuild: true, rank: 83 },
-  { id: "soraka", name: "众星之子", alias: "索拉卡", roles: ["辅助","法师"], tier: "C", wr: 51.08, pr: 3.45, hasBuild: true, rank: 84 },
-  { id: "janna", name: "风暴之怒", alias: "珍娜", roles: ["辅助","法师"], tier: "C", wr: 52.67, pr: 2.21, hasBuild: true, rank: 85 },
-  { id: "lux", name: "光辉女郎", alias: "拉克絲", roles: ["法师","辅助"], tier: "C", wr: 48.78, pr: 6.39, hasBuild: true, rank: 86 },
-  { id: "rumble", name: "机械公敌", alias: "藍寶", roles: ["战士","法师"], tier: "C", wr: 49.24, pr: 5.59, hasBuild: true, rank: 87 },
-  { id: "nasus", name: "沙漠死神", alias: "納瑟斯", roles: ["战士","坦克"], tier: "C", wr: 49.57, pr: 4.93, hasBuild: true, rank: 88 },
-  { id: "ashe", name: "寒冰射手", alias: "艾希", roles: ["射手","辅助"], tier: "C", wr: 44.88, pr: 15.37, hasBuild: true, rank: 89 },
-  { id: "yunara", name: "不破之誓", alias: "尤娜拉", roles: ["射手"], tier: "C", wr: 49.22, pr: 5.78, hasBuild: true, rank: 90 },
-  { id: "twitch", name: "瘟疫之源", alias: "圖奇", roles: ["射手","刺客"], tier: "C", wr: 47.49, pr: 8.04, hasBuild: true, rank: 91 },
-  { id: "khazix", name: "虚空掠夺者", alias: "卡力斯", roles: ["刺客"], tier: "C", wr: 48.78, pr: 6.0, hasBuild: true, rank: 92 },
-  { id: "talon", name: "刀锋之影", alias: "塔隆", roles: ["刺客"], tier: "C", wr: 49.37, pr: 4.81, hasBuild: true, rank: 93 },
-  { id: "zyra", name: "荆棘之兴", alias: "枷蘿", roles: ["法师","辅助"], tier: "C", wr: 49.75, pr: 4.63, hasBuild: true, rank: 94 },
-  { id: "irelia", name: "刀锋舞者", alias: "刀锋舞者", roles: ["战士","刺客"], tier: "C", wr: 50.0, pr: 3.64, hasBuild: true, rank: 95 },
-  { id: "nidalee", name: "狂野女猎手", alias: "奈德麗", roles: ["刺客","法师"], tier: "C", wr: 47.59, pr: 7.26, hasBuild: true, rank: 96 },
-  { id: "kassadin", name: "虚空行者", alias: "卡薩丁", roles: ["刺客","法师"], tier: "C", wr: 50.54, pr: 3.08, hasBuild: true, rank: 97 },
-  { id: "senna", name: "涤魂圣枪", alias: "姍娜", roles: ["辅助","射手"], tier: "C", wr: 47.09, pr: 8.16, hasBuild: true, rank: 98 },
-  { id: "jarvaniv", name: "德玛西亚皇子", alias: "嘉文四世", roles: ["战士","坦克"], tier: "C", wr: 46.24, pr: 8.83, hasBuild: true, rank: 99 },
-  { id: "taric", name: "瓦洛兰之盾", alias: "塔里克", roles: ["辅助","坦克"], tier: "C", wr: 52.58, pr: 0.98, hasBuild: true, rank: 100 },
-  { id: "chogath", name: "虚空恐惧", alias: "科加斯", roles: ["坦克","法师"], tier: "C", wr: 47.26, pr: 7.15, hasBuild: true, rank: 101 },
-  { id: "gragas", name: "酒桶", alias: "酒桶", roles: ["战士","法师"], tier: "C", wr: 48.6, pr: 5.18, hasBuild: true, rank: 102 },
-  { id: "heimerdinger", name: "大发明家", alias: "大发明家", roles: ["法师","辅助"], tier: "C", wr: 50.08, pr: 3.09, hasBuild: true, rank: 103 },
-  { id: "ivern", name: "翠神", alias: "翠神", roles: ["辅助","法师"], tier: "C", wr: 52.62, pr: 0.72, hasBuild: true, rank: 104 },
-  { id: "blitzcrank", name: "蒸汽机器人", alias: "布里茨", roles: ["坦克","辅助"], tier: "C", wr: 47.21, pr: 7.0, hasBuild: true, rank: 105 },
-  { id: "tristana", name: "麦林炮手", alias: "麦林炮手", roles: ["射手","刺客"], tier: "C", wr: 47.25, pr: 6.64, hasBuild: true, rank: 106 },
-  { id: "sivir", name: "战争女神", alias: "希維爾", roles: ["射手"], tier: "C", wr: 48.17, pr: 4.87, hasBuild: true, rank: 107 },
-  { id: "aphelios", name: "残月之肃", alias: "残月之肃", roles: ["射手"], tier: "C", wr: 48.81, pr: 4.05, hasBuild: true, rank: 108 },
-  { id: "pyke", name: "血港鬼影", alias: "派克", roles: ["辅助","刺客"], tier: "C", wr: 47.83, pr: 5.4, hasBuild: true, rank: 109 },
-  { id: "renata", name: "炼金男爵", alias: "炼金男爵", roles: ["辅助","法师"], tier: "C", wr: 50.67, pr: 1.76, hasBuild: true, rank: 110 },
-  { id: "aatrox", name: "暗裔剑魔", alias: "厄薩斯", roles: ["战士"], tier: "C", wr: 47.2, pr: 6.29, hasBuild: true, rank: 111 },
-  { id: "samira", name: "沙漠玫瑰", alias: "煞蜜拉", roles: ["射手","刺客"], tier: "C", wr: 48.5, pr: 4.44, hasBuild: true, rank: 112 },
-  { id: "karma", name: "天启者", alias: "卡瑪", roles: ["法师","辅助"], tier: "C", wr: 49.23, pr: 3.36, hasBuild: true, rank: 113 },
-  { id: "taliyah", name: "岩雀", alias: "岩雀", roles: ["法师","辅助"], tier: "C", wr: 49.61, pr: 3.05, hasBuild: true, rank: 114 },
-  { id: "nilah", name: "不羁之悦", alias: "淣菈", roles: ["战士","刺客"], tier: "C", wr: 50.8, pr: 1.13, hasBuild: true, rank: 115 },
-  { id: "milio", name: "明烛", alias: "明烛", roles: ["辅助","法师"], tier: "C", wr: 50.17, pr: 2.07, hasBuild: true, rank: 116 },
-  { id: "leesin", name: "盲僧", alias: "盲僧", roles: ["战士","刺客"], tier: "C", wr: 45.68, pr: 7.2, hasBuild: true, rank: 117 },
-  { id: "nocturne", name: "永恒梦魇", alias: "夜曲", roles: ["战士","刺客"], tier: "C", wr: 48.95, pr: 3.48, hasBuild: true, rank: 118 },
-  { id: "orianna", name: "发条魔灵", alias: "发条魔灵", roles: ["法师","辅助"], tier: "C", wr: 48.71, pr: 3.62, hasBuild: true, rank: 119 },
-  { id: "briar", name: "狂厄蔷薇", alias: "布蕾爾", roles: ["战士","刺客"], tier: "C", wr: 49.77, pr: 2.35, hasBuild: true, rank: 120 },
-  { id: "annie", name: "黑暗之女", alias: "安妮", roles: ["法师","辅助"], tier: "C", wr: 49.87, pr: 2.21, hasBuild: true, rank: 121 },
-  { id: "xayah", name: "逆羽", alias: "逆羽", roles: ["射手"], tier: "C", wr: 48.24, pr: 4.14, hasBuild: true, rank: 122 },
-  { id: "nami", name: "唤潮鲛姬", alias: "娜米", roles: ["辅助","法师"], tier: "C", wr: 50.32, pr: 1.63, hasBuild: true, rank: 123 },
-  { id: "mordekaiser", name: "铁铠冥魂", alias: "铁铠冥魂", roles: ["战士","法师"], tier: "C", wr: 45.72, pr: 6.74, hasBuild: true, rank: 124 },
-  { id: "udyr", name: "兽灵行者", alias: "烏迪爾", roles: ["战士","坦克"], tier: "C", wr: 47.6, pr: 4.67, hasBuild: true, rank: 125 },
-  { id: "kogmaw", name: "深渊巨口", alias: "寇格魔", roles: ["射手","法师"], tier: "C", wr: 47.99, pr: 4.13, hasBuild: true, rank: 126 },
-  { id: "amumu", name: "殇之木乃伊", alias: "阿姆姆", roles: ["坦克","辅助"], tier: "C", wr: 48.1, pr: 3.96, hasBuild: true, rank: 127 },
-  { id: "garen", name: "德玛西亚之力", alias: "蓋倫", roles: ["战士","坦克"], tier: "C", wr: 45.53, pr: 6.25, hasBuild: true, rank: 128 },
-  { id: "kled", name: "暴怒骑士", alias: "克烈", roles: ["战士"], tier: "C", wr: 50.19, pr: 0.78, hasBuild: true, rank: 129 },
-  { id: "qiyana", name: "元素女皇", alias: "姬亞娜", roles: ["刺客"], tier: "C", wr: 48.27, pr: 3.23, hasBuild: true, rank: 130 },
-  { id: "riven", name: "放逐之刃", alias: "雷玟", roles: ["战士","刺客"], tier: "C", wr: 48.62, pr: 2.85, hasBuild: true, rank: 131 },
-  { id: "ornn", name: "山隐之焰", alias: "鄂爾", roles: ["坦克"], tier: "C", wr: 47.42, pr: 3.65, hasBuild: true, rank: 132 },
-  { id: "vex", name: "愁云使者", alias: "薇可絲", roles: ["法师"], tier: "C", wr: 49.2, pr: 2.15, hasBuild: true, rank: 133 },
-  { id: "warwick", name: "祖安怒兽", alias: "沃維克", roles: ["战士","坦克"], tier: "C", wr: 48.97, pr: 2.2, hasBuild: true, rank: 134 },
-  { id: "lissandra", name: "冰霜女巫", alias: "麗珊卓", roles: ["法师"], tier: "C", wr: 48.33, pr: 2.59, hasBuild: true, rank: 135 },
-  { id: "sejuani", name: "北地之怒", alias: "史瓦妮", roles: ["坦克"], tier: "C", wr: 48.24, pr: 2.73, hasBuild: true, rank: 136 },
-  { id: "lulu", name: "仙灵女巫", alias: "露璐", roles: ["辅助","法师"], tier: "C", wr: 49.27, pr: 1.56, hasBuild: true, rank: 137 },
-  { id: "fiddlesticks", name: "远古恐惧", alias: "远古恐惧", roles: ["法师","辅助"], tier: "C", wr: 47.31, pr: 3.5, hasBuild: true, rank: 138 },
-  { id: "camille", name: "青钢影", alias: "青钢影", roles: ["战士","刺客"], tier: "C", wr: 48.26, pr: 2.45, hasBuild: true, rank: 139 },
-  { id: "kalista", name: "复仇之矛", alias: "复仇之矛", roles: ["射手"], tier: "C", wr: 48.53, pr: 2.23, hasBuild: true, rank: 140 },
-  { id: "locke", name: "灰烬驱魔人", alias: "洛克", roles: ["刺客","法师"], tier: "C", wr: 45.95, pr: 4.14, hasBuild: true, rank: 141 },
-  { id: "vi", name: "皮城执法官", alias: "菲艾", roles: ["战士","刺客"], tier: "C", wr: 47.31, pr: 3.35, hasBuild: true, rank: 142 },
-  { id: "reksai", name: "虚空遁地兽", alias: "雷珂煞", roles: ["战士","坦克"], tier: "C", wr: 49.22, pr: 0.73, hasBuild: true, rank: 143 },
-  { id: "renekton", name: "荒漠屠夫", alias: "雷克顿", roles: ["战士","坦克"], tier: "C", wr: 45.97, pr: 3.83, hasBuild: true, rank: 144 },
-  { id: "illaoi", name: "海兽祭司", alias: "伊羅旖", roles: ["战士","坦克"], tier: "C", wr: 47.23, pr: 3.27, hasBuild: true, rank: 145 },
-  { id: "zoe", name: "暮光星灵", alias: "柔依", roles: ["法师"], tier: "C", wr: 47.57, pr: 2.69, hasBuild: true, rank: 146 },
-  { id: "gnar", name: "迷失之牙", alias: "吶兒", roles: ["战士","坦克"], tier: "C", wr: 46.12, pr: 3.59, hasBuild: true, rank: 147 },
-  { id: "kindred", name: "永猎双子", alias: "鏡爪", roles: ["射手"], tier: "C", wr: 46.51, pr: 3.39, hasBuild: true, rank: 148 },
-  { id: "diana", name: "皎月女神", alias: "黛安娜", roles: ["战士","刺客"], tier: "C", wr: 46.68, pr: 3.19, hasBuild: true, rank: 149 },
-  { id: "azir", name: "沙漠皇帝", alias: "阿祈爾", roles: ["法师","射手"], tier: "C", wr: 47.34, pr: 2.59, hasBuild: true, rank: 150 },
-  { id: "skarner", name: "上古领主", alias: "史加納", roles: ["坦克","战士"], tier: "C", wr: 47.33, pr: 2.25, hasBuild: true, rank: 151 },
-  { id: "olaf", name: "狂战士", alias: "狂战士", roles: ["战士","坦克"], tier: "C", wr: 48.01, pr: 1.76, hasBuild: true, rank: 152 },
-  { id: "naafiri", name: "百裂冥犬", alias: "娜菲芮", roles: ["刺客","战士"], tier: "C", wr: 45.24, pr: 3.47, hasBuild: true, rank: 153 },
-  { id: "akali", name: "离群之刺", alias: "阿卡莉", roles: ["刺客"], tier: "C", wr: 44.04, pr: 3.55, hasBuild: true, rank: 154 },
-  { id: "rakan", name: "幻翎", alias: "幻翎", roles: ["辅助"], tier: "C", wr: 48.11, pr: 0.99, hasBuild: true, rank: 155 },
-  { id: "urgot", name: "无畏战车", alias: "厄加特", roles: ["战士","坦克"], tier: "C", wr: 46.13, pr: 3.03, hasBuild: true, rank: 156 },
-  { id: "braum", name: "弗雷尔卓德之心", alias: "布隆", roles: ["坦克","辅助"], tier: "C", wr: 47.38, pr: 1.9, hasBuild: true, rank: 157 },
-  { id: "elise", name: "蜘蛛女皇", alias: "伊莉絲", roles: ["刺客","法师"], tier: "C", wr: 47.48, pr: 1.14, hasBuild: true, rank: 158 },
-  { id: "neeko", name: "万花通灵", alias: "妮可", roles: ["法师","辅助"], tier: "C", wr: 45.92, pr: 2.48, hasBuild: true, rank: 159 },
-  { id: "bard", name: "星界游神", alias: "巴德", roles: ["辅助","法师"], tier: "C", wr: 47.51, pr: 0.96, hasBuild: true, rank: 160 },
-  { id: "quinn", name: "德玛西亚之翼", alias: "葵恩", roles: ["射手","刺客"], tier: "C", wr: 46.77, pr: 1.84, hasBuild: true, rank: 161 },
-  { id: "akshan", name: "影哨", alias: "影哨", roles: ["射手","刺客"], tier: "C", wr: 45.04, pr: 2.78, hasBuild: true, rank: 162 },
-  { id: "leblanc", name: "诡术妖姬", alias: "勒布朗", roles: ["刺客","法师"], tier: "C", wr: 43.89, pr: 3.08, hasBuild: true, rank: 163 },
-  { id: "nunu", name: "雪原双子", alias: "雪原双子", roles: ["坦克","法师"], tier: "C", wr: 45.9, pr: 2.28, hasBuild: true, rank: 164 },
-  { id: "zeri", name: "祖安花火", alias: "婕莉", roles: ["射手"], tier: "C", wr: 46.32, pr: 1.81, hasBuild: true, rank: 165 },
+  { id: "tahmkench", name: "河流之王", alias: "塔姆", roles: ["坦克","辅助"], tier: "S+", wr: 54.46, pr: 14.36, hasBuild: true, rank: 1 },
+  { id: "twistedfate", name: "卡牌大师", alias: "逆命", roles: ["法师","射手"], tier: "S+", wr: 56.73, pr: 12.64, hasBuild: true, rank: 2 },
+  { id: "yasuo", name: "疾风剑豪", alias: "犽宿", roles: ["战士","刺客"], tier: "S+", wr: 58.33, pr: 12.14, hasBuild: true, rank: 3 },
+  { id: "teemo", name: "迅捷斥候", alias: "提摩", roles: ["射手","法师"], tier: "S+", wr: 53.65, pr: 14.69, hasBuild: true, rank: 4 },
+  { id: "masteryi", name: "无极剑圣", alias: "易大師", roles: ["战士","刺客"], tier: "S+", wr: 54.16, pr: 11.18, hasBuild: true, rank: 5 },
+  { id: "lucian", name: "圣枪游侠", alias: "路西恩", roles: ["射手","刺客"], tier: "S+", wr: 52.36, pr: 14.37, hasBuild: true, rank: 6 },
+  { id: "morgana", name: "堕落天使", alias: "魔甘娜", roles: ["辅助","法师"], tier: "S+", wr: 53.89, pr: 10.44, hasBuild: true, rank: 7 },
+  { id: "xinzhao", name: "德邦总管", alias: "趙信", roles: ["战士","坦克"], tier: "S", wr: 55.21, pr: 9.62, hasBuild: true, rank: 8 },
+  { id: "yone", name: "封魔剑魂", alias: "犽凝", roles: ["战士","刺客"], tier: "S", wr: 53.07, pr: 9.78, hasBuild: true, rank: 9 },
+  { id: "ryze", name: "符文法师", alias: "雷茲", roles: ["法师"], tier: "S", wr: 52.27, pr: 10.48, hasBuild: true, rank: 10 },
+  { id: "fiora", name: "无双剑姬", alias: "菲歐拉", roles: ["战士","刺客"], tier: "S", wr: 55.98, pr: 7.52, hasBuild: true, rank: 11 },
+  { id: "graves", name: "法外狂徒", alias: "葛雷夫", roles: ["射手"], tier: "S", wr: 51.58, pr: 11.79, hasBuild: true, rank: 12 },
+  { id: "ekko", name: "时间刺客", alias: "艾克", roles: ["刺客","法师"], tier: "S", wr: 52.64, pr: 9.3, hasBuild: true, rank: 13 },
+  { id: "lillia", name: "含羞蓓蕾", alias: "莉莉亞", roles: ["战士","法师"], tier: "S", wr: 53.23, pr: 7.91, hasBuild: true, rank: 14 },
+  { id: "missfortune", name: "赏金猎人", alias: "好運姐", roles: ["射手","法师"], tier: "S", wr: 50.46, pr: 14.2, hasBuild: true, rank: 15 },
+  { id: "caitlyn", name: "皮城女警", alias: "凱特琳", roles: ["射手"], tier: "S", wr: 50.22, pr: 14.54, hasBuild: true, rank: 16 },
+  { id: "sett", name: "腕豪", alias: "腕豪", roles: ["战士","坦克"], tier: "S", wr: 51.1, pr: 10.56, hasBuild: true, rank: 17 },
+  { id: "corki", name: "英勇投弹手", alias: "庫奇", roles: ["射手","法师"], tier: "S", wr: 52.2, pr: 8.72, hasBuild: true, rank: 18 },
+  { id: "kayle", name: "正义天使", alias: "凱爾", roles: ["法师","射手"], tier: "S", wr: 54.52, pr: 6.65, hasBuild: true, rank: 19 },
+  { id: "aurelionsol", name: "铸星龙王", alias: "铸星龙王", roles: ["法师"], tier: "S", wr: 50.58, pr: 11.18, hasBuild: true, rank: 20 },
+  { id: "draven", name: "荣耀行刑官", alias: "達瑞文", roles: ["射手"], tier: "S", wr: 51.57, pr: 9.21, hasBuild: true, rank: 21 },
+  { id: "drmundo", name: "祖安狂人", alias: "祖安狂人", roles: ["坦克","战士"], tier: "S", wr: 51.75, pr: 8.65, hasBuild: true, rank: 22 },
+  { id: "kayn", name: "影流之镰", alias: "慨影", roles: ["战士","刺客"], tier: "S", wr: 52.27, pr: 7.57, hasBuild: true, rank: 23 },
+  { id: "trundle", name: "巨魔之王", alias: "特朗德", roles: ["战士","坦克"], tier: "S", wr: 50.69, pr: 9.68, hasBuild: true, rank: 24 },
+  { id: "vayne", name: "暗夜猎手", alias: "薇恩", roles: ["射手","刺客"], tier: "S", wr: 50.8, pr: 9.56, hasBuild: true, rank: 25 },
+  { id: "smolder", name: "炽炎雏龙", alias: "史矛德", roles: ["射手","法师"], tier: "S", wr: 49.97, pr: 12.02, hasBuild: true, rank: 26 },
+  { id: "seraphine", name: "星籁歌姬", alias: "瑟菈紛", roles: ["辅助","法师"], tier: "A", wr: 51.37, pr: 7.32, hasBuild: true, rank: 27 },
+  { id: "thresh", name: "魂锁典狱长", alias: "锤石", roles: ["辅助","坦克"], tier: "A", wr: 51.26, pr: 7.32, hasBuild: true, rank: 28 },
+  { id: "brand", name: "复仇焰魂", alias: "布蘭德", roles: ["法师","辅助"], tier: "A", wr: 49.72, pr: 11.71, hasBuild: true, rank: 29 },
+  { id: "volibear", name: "不灭狂雷", alias: "不灭狂雷", roles: ["战士","坦克"], tier: "A", wr: 51.63, pr: 6.85, hasBuild: true, rank: 30 },
+  { id: "tryndamere", name: "蛮族之王", alias: "蛮族之王", roles: ["战士","刺客"], tier: "A", wr: 50.86, pr: 7.39, hasBuild: true, rank: 31 },
+  { id: "belveth", name: "虚空女皇", alias: "虚空女皇", roles: ["战士"], tier: "A", wr: 55.26, pr: 4.69, hasBuild: true, rank: 32 },
+  { id: "galio", name: "正义巨像", alias: "加里歐", roles: ["坦克","法师"], tier: "A", wr: 52.78, pr: 5.46, hasBuild: true, rank: 33 },
+  { id: "gwen", name: "灵罗娃娃", alias: "格温", roles: ["战士"], tier: "A", wr: 53.81, pr: 4.89, hasBuild: true, rank: 34 },
+  { id: "ahri", name: "九尾妖狐", alias: "阿璃", roles: ["法师","刺客"], tier: "A", wr: 51.76, pr: 6.17, hasBuild: true, rank: 35 },
+  { id: "sona", name: "琴瑟仙女", alias: "索娜", roles: ["辅助","法师"], tier: "A", wr: 53.67, pr: 4.75, hasBuild: true, rank: 36 },
+  { id: "jhin", name: "戏命师", alias: "戏命师", roles: ["射手","法师"], tier: "A", wr: 49.09, pr: 12.7, hasBuild: true, rank: 37 },
+  { id: "kaisa", name: "虚空之女", alias: "凱莎", roles: ["射手","法师"], tier: "A", wr: 48.87, pr: 14.02, hasBuild: true, rank: 38 },
+  { id: "viego", name: "破败之王", alias: "維爾戈", roles: ["战士","刺客"], tier: "A", wr: 52.6, pr: 5.08, hasBuild: true, rank: 39 },
+  { id: "alistar", name: "牛头酋长", alias: "牛头酋长", roles: ["坦克","辅助"], tier: "A", wr: 51.61, pr: 5.89, hasBuild: true, rank: 40 },
+  { id: "viktor", name: "奥术先驱", alias: "維克特", roles: ["法师"], tier: "A", wr: 51.8, pr: 5.71, hasBuild: true, rank: 41 },
+  { id: "ambessa", name: "铁血狼母", alias: "安比薩", roles: ["战士","刺客"], tier: "A", wr: 53.0, pr: 4.67, hasBuild: true, rank: 42 },
+  { id: "gangplank", name: "海洋之灾", alias: "普朗克", roles: ["战士"], tier: "A", wr: 49.13, pr: 10.95, hasBuild: true, rank: 43 },
+  { id: "swain", name: "诺克萨斯统领", alias: "斯溫", roles: ["法师","辅助"], tier: "A", wr: 49.4, pr: 9.45, hasBuild: true, rank: 44 },
+  { id: "katarina", name: "不祥之刃", alias: "不祥之刃", roles: ["刺客","法师"], tier: "A", wr: 49.85, pr: 7.77, hasBuild: true, rank: 45 },
+  { id: "pantheon", name: "不屈之枪", alias: "潘森", roles: ["战士","刺客"], tier: "A", wr: 51.02, pr: 6.26, hasBuild: true, rank: 46 },
+  { id: "fizz", name: "潮汐海灵", alias: "飛斯", roles: ["刺客","战士"], tier: "A", wr: 49.72, pr: 8.26, hasBuild: true, rank: 47 },
+  { id: "malzahar", name: "虚空先知", alias: "虚空先知", roles: ["法师"], tier: "A", wr: 51.14, pr: 5.55, hasBuild: true, rank: 48 },
+  { id: "maokai", name: "扭曲树精", alias: "茂凱", roles: ["坦克","辅助"], tier: "A", wr: 49.71, pr: 7.66, hasBuild: true, rank: 49 },
+  { id: "zilean", name: "时光守护者", alias: "極靈", roles: ["辅助","法师"], tier: "A", wr: 52.33, pr: 4.65, hasBuild: true, rank: 50 },
+  { id: "zed", name: "影流之主", alias: "影流之主", roles: ["刺客"], tier: "A", wr: 49.37, pr: 8.57, hasBuild: true, rank: 51 },
+  { id: "darius", name: "诺克萨斯之手", alias: "達瑞斯", roles: ["战士","坦克"], tier: "A", wr: 49.79, pr: 7.15, hasBuild: true, rank: 52 },
+  { id: "hwei", name: "异画师", alias: "赫威", roles: ["法师","辅助"], tier: "B", wr: 52.23, pr: 4.47, hasBuild: true, rank: 53 },
+  { id: "veigar", name: "邪恶小法师", alias: "維迦", roles: ["法师"], tier: "B", wr: 49.84, pr: 6.79, hasBuild: true, rank: 54 },
+  { id: "aurora", name: "双界灵兔", alias: "歐羅拉", roles: ["法师","刺客"], tier: "B", wr: 50.33, pr: 5.93, hasBuild: true, rank: 55 },
+  { id: "rengar", name: "傲之追猎者", alias: "雷葛爾", roles: ["刺客","战士"], tier: "B", wr: 50.39, pr: 5.88, hasBuild: true, rank: 56 },
+  { id: "syndra", name: "暗黑元首", alias: "星朵拉", roles: ["法师"], tier: "B", wr: 50.46, pr: 5.81, hasBuild: true, rank: 57 },
+  { id: "ezreal", name: "探险家", alias: "探险家", roles: ["射手","法师"], tier: "B", wr: 47.6, pr: 14.24, hasBuild: true, rank: 58 },
+  { id: "shaco", name: "恶魔小丑", alias: "薩科", roles: ["刺客"], tier: "B", wr: 48.5, pr: 10.16, hasBuild: true, rank: 59 },
+  { id: "sylas", name: "解脱者", alias: "解脱者", roles: ["法师","刺客"], tier: "B", wr: 49.02, pr: 8.66, hasBuild: true, rank: 60 },
+  { id: "singed", name: "炼金术士", alias: "辛吉德", roles: ["坦克","法师"], tier: "B", wr: 49.82, pr: 6.72, hasBuild: true, rank: 61 },
+  { id: "shyvana", name: "龙血武姬", alias: "希瓦娜", roles: ["战士","法师"], tier: "B", wr: 52.38, pr: 3.7, hasBuild: true, rank: 62 },
+  { id: "rell", name: "镕铁少女", alias: "銳兒", roles: ["坦克","辅助"], tier: "B", wr: 53.9, pr: 3.16, hasBuild: true, rank: 63 },
+  { id: "poppy", name: "圣锤之毅", alias: "波比", roles: ["坦克","战士"], tier: "B", wr: 53.64, pr: 3.26, hasBuild: true, rank: 64 },
+  { id: "jayce", name: "未来守护者", alias: "杰西", roles: ["战士","射手"], tier: "B", wr: 48.21, pr: 9.94, hasBuild: true, rank: 65 },
+  { id: "hecarim", name: "战争之影", alias: "赫克林", roles: ["战士","坦克"], tier: "B", wr: 48.73, pr: 9.14, hasBuild: true, rank: 66 },
+  { id: "malphite", name: "熔岩巨兽", alias: "墨菲特", roles: ["坦克","法师"], tier: "B", wr: 48.06, pr: 10.36, hasBuild: true, rank: 67 },
+  { id: "xerath", name: "远古巫灵", alias: "齊勒斯", roles: ["法师","辅助"], tier: "B", wr: 49.38, pr: 6.77, hasBuild: true, rank: 68 },
+  { id: "jax", name: "武器大师", alias: "賈克斯", roles: ["战士"], tier: "B", wr: 49.94, pr: 5.76, hasBuild: true, rank: 69 },
+  { id: "velkoz", name: "虚空之眼", alias: "威寇茲", roles: ["法师","辅助"], tier: "C", wr: 50.39, pr: 4.9, hasBuild: true, rank: 70 },
+  { id: "yuumi", name: "魔法猫咪", alias: "悠咪", roles: ["辅助","法师"], tier: "C", wr: 52.83, pr: 3.11, hasBuild: true, rank: 71 },
+  { id: "shen", name: "暮光之眼", alias: "暮光之眼", roles: ["坦克"], tier: "C", wr: 51.25, pr: 3.97, hasBuild: true, rank: 72 },
+  { id: "mel", name: "流光镜影", alias: "梅爾", roles: ["法师","辅助"], tier: "C", wr: 49.39, pr: 6.31, hasBuild: true, rank: 73 },
+  { id: "nautilus", name: "深海泰坦", alias: "深海泰坦", roles: ["坦克","辅助"], tier: "C", wr: 50.03, pr: 5.31, hasBuild: true, rank: 74 },
+  { id: "leona", name: "曙光女神", alias: "雷歐娜", roles: ["坦克","辅助"], tier: "C", wr: 50.58, pr: 4.48, hasBuild: true, rank: 75 },
+  { id: "zaahen", name: "不落魔锋", alias: "薩亨", roles: ["战士","刺客"], tier: "C", wr: 52.05, pr: 3.45, hasBuild: true, rank: 76 },
+  { id: "ziggs", name: "爆破鬼才", alias: "希格斯", roles: ["法师"], tier: "C", wr: 49.41, pr: 6.2, hasBuild: true, rank: 77 },
+  { id: "monkeyking", name: "齐天大圣", alias: "悟空", roles: ["战士","坦克"], tier: "C", wr: 49.84, pr: 5.5, hasBuild: true, rank: 78 },
+  { id: "varus", name: "惩戒之箭", alias: "法洛士", roles: ["射手","法师"], tier: "C", wr: 47.91, pr: 9.26, hasBuild: true, rank: 79 },
+  { id: "sion", name: "亡灵战神", alias: "賽恩", roles: ["坦克","战士"], tier: "C", wr: 50.08, pr: 4.66, hasBuild: true, rank: 80 },
+  { id: "soraka", name: "众星之子", alias: "索拉卡", roles: ["辅助","法师"], tier: "C", wr: 51.07, pr: 3.49, hasBuild: true, rank: 81 },
+  { id: "karthus", name: "死亡颂唱者", alias: "卡爾瑟斯", roles: ["法师"], tier: "C", wr: 46.38, pr: 12.19, hasBuild: true, rank: 82 },
+  { id: "vladimir", name: "猩红收割者", alias: "猩红收割者", roles: ["法师","战士"], tier: "C", wr: 48.64, pr: 6.92, hasBuild: true, rank: 83 },
+  { id: "lux", name: "光辉女郎", alias: "拉克絲", roles: ["法师","辅助"], tier: "C", wr: 48.84, pr: 6.34, hasBuild: true, rank: 84 },
+  { id: "jinx", name: "暴走萝莉", alias: "金克丝", roles: ["射手"], tier: "C", wr: 47.43, pr: 9.31, hasBuild: true, rank: 85 },
+  { id: "janna", name: "风暴之怒", alias: "珍娜", roles: ["辅助","法师"], tier: "C", wr: 52.65, pr: 2.24, hasBuild: true, rank: 86 },
+  { id: "yunara", name: "不破之誓", alias: "尤娜拉", roles: ["射手"], tier: "C", wr: 49.24, pr: 5.73, hasBuild: true, rank: 87 },
+  { id: "nasus", name: "沙漠死神", alias: "納瑟斯", roles: ["战士","坦克"], tier: "C", wr: 49.62, pr: 4.95, hasBuild: true, rank: 88 },
+  { id: "rumble", name: "机械公敌", alias: "藍寶", roles: ["战士","法师"], tier: "C", wr: 49.25, pr: 5.59, hasBuild: true, rank: 89 },
+  { id: "ashe", name: "寒冰射手", alias: "艾希", roles: ["射手","辅助"], tier: "C", wr: 44.8, pr: 15.22, hasBuild: true, rank: 90 },
+  { id: "twitch", name: "瘟疫之源", alias: "圖奇", roles: ["射手","刺客"], tier: "C", wr: 47.52, pr: 8.12, hasBuild: true, rank: 91 },
+  { id: "khazix", name: "虚空掠夺者", alias: "卡力斯", roles: ["刺客"], tier: "C", wr: 48.78, pr: 6.01, hasBuild: true, rank: 92 },
+  { id: "zyra", name: "荆棘之兴", alias: "枷蘿", roles: ["法师","辅助"], tier: "C", wr: 49.78, pr: 4.65, hasBuild: true, rank: 93 },
+  { id: "irelia", name: "刀锋舞者", alias: "刀锋舞者", roles: ["战士","刺客"], tier: "C", wr: 49.97, pr: 3.63, hasBuild: true, rank: 94 },
+  { id: "talon", name: "刀锋之影", alias: "塔隆", roles: ["刺客"], tier: "C", wr: 49.32, pr: 4.85, hasBuild: true, rank: 95 },
+  { id: "nidalee", name: "狂野女猎手", alias: "奈德麗", roles: ["刺客","法师"], tier: "C", wr: 47.56, pr: 7.27, hasBuild: true, rank: 96 },
+  { id: "kassadin", name: "虚空行者", alias: "卡薩丁", roles: ["刺客","法师"], tier: "C", wr: 50.51, pr: 3.11, hasBuild: true, rank: 97 },
+  { id: "senna", name: "涤魂圣枪", alias: "姍娜", roles: ["辅助","射手"], tier: "C", wr: 47.16, pr: 8.15, hasBuild: true, rank: 98 },
+  { id: "jarvaniv", name: "德玛西亚皇子", alias: "嘉文四世", roles: ["战士","坦克"], tier: "C", wr: 46.19, pr: 8.8, hasBuild: true, rank: 99 },
+  { id: "chogath", name: "虚空恐惧", alias: "科加斯", roles: ["坦克","法师"], tier: "C", wr: 47.3, pr: 7.27, hasBuild: true, rank: 100 },
+  { id: "heimerdinger", name: "大发明家", alias: "大发明家", roles: ["法师","辅助"], tier: "C", wr: 50.14, pr: 3.12, hasBuild: true, rank: 101 },
+  { id: "taric", name: "瓦洛兰之盾", alias: "塔里克", roles: ["辅助","坦克"], tier: "C", wr: 52.55, pr: 1.0, hasBuild: true, rank: 102 },
+  { id: "gragas", name: "酒桶", alias: "酒桶", roles: ["战士","法师"], tier: "C", wr: 48.65, pr: 5.13, hasBuild: true, rank: 103 },
+  { id: "ivern", name: "翠神", alias: "翠神", roles: ["辅助","法师"], tier: "C", wr: 52.63, pr: 0.73, hasBuild: true, rank: 104 },
+  { id: "blitzcrank", name: "蒸汽机器人", alias: "布里茨", roles: ["坦克","辅助"], tier: "C", wr: 47.17, pr: 7.02, hasBuild: true, rank: 105 },
+  { id: "tristana", name: "麦林炮手", alias: "麦林炮手", roles: ["射手","刺客"], tier: "C", wr: 47.28, pr: 6.66, hasBuild: true, rank: 106 },
+  { id: "sivir", name: "战争女神", alias: "希維爾", roles: ["射手"], tier: "C", wr: 48.17, pr: 5.01, hasBuild: true, rank: 107 },
+  { id: "aphelios", name: "残月之肃", alias: "残月之肃", roles: ["射手"], tier: "C", wr: 48.83, pr: 4.05, hasBuild: true, rank: 108 },
+  { id: "aatrox", name: "暗裔剑魔", alias: "厄薩斯", roles: ["战士"], tier: "C", wr: 47.26, pr: 6.3, hasBuild: true, rank: 109 },
+  { id: "pyke", name: "血港鬼影", alias: "派克", roles: ["辅助","刺客"], tier: "C", wr: 47.82, pr: 5.37, hasBuild: true, rank: 110 },
+  { id: "renata", name: "炼金男爵", alias: "炼金男爵", roles: ["辅助","法师"], tier: "C", wr: 50.64, pr: 1.8, hasBuild: true, rank: 111 },
+  { id: "nocturne", name: "永恒梦魇", alias: "夜曲", roles: ["战士","刺客"], tier: "C", wr: 48.89, pr: 3.61, hasBuild: true, rank: 112 },
+  { id: "samira", name: "沙漠玫瑰", alias: "煞蜜拉", roles: ["射手","刺客"], tier: "C", wr: 48.4, pr: 4.44, hasBuild: true, rank: 113 },
+  { id: "nilah", name: "不羁之悦", alias: "淣菈", roles: ["战士","刺客"], tier: "C", wr: 50.95, pr: 1.09, hasBuild: true, rank: 114 },
+  { id: "taliyah", name: "岩雀", alias: "岩雀", roles: ["法师","辅助"], tier: "C", wr: 49.56, pr: 3.07, hasBuild: true, rank: 115 },
+  { id: "milio", name: "明烛", alias: "明烛", roles: ["辅助","法师"], tier: "C", wr: 50.11, pr: 2.09, hasBuild: true, rank: 116 },
+  { id: "xayah", name: "逆羽", alias: "逆羽", roles: ["射手"], tier: "C", wr: 48.29, pr: 4.13, hasBuild: true, rank: 117 },
+  { id: "karma", name: "天启者", alias: "卡瑪", roles: ["法师","辅助"], tier: "C", wr: 49.21, pr: 3.38, hasBuild: true, rank: 118 },
+  { id: "leesin", name: "盲僧", alias: "盲僧", roles: ["战士","刺客"], tier: "C", wr: 45.68, pr: 7.23, hasBuild: true, rank: 119 },
+  { id: "orianna", name: "发条魔灵", alias: "发条魔灵", roles: ["法师","辅助"], tier: "C", wr: 48.73, pr: 3.6, hasBuild: true, rank: 120 },
+  { id: "annie", name: "黑暗之女", alias: "安妮", roles: ["法师","辅助"], tier: "C", wr: 49.84, pr: 2.23, hasBuild: true, rank: 121 },
+  { id: "nami", name: "唤潮鲛姬", alias: "娜米", roles: ["辅助","法师"], tier: "C", wr: 50.2, pr: 1.71, hasBuild: true, rank: 122 },
+  { id: "briar", name: "狂厄蔷薇", alias: "布蕾爾", roles: ["战士","刺客"], tier: "C", wr: 49.67, pr: 2.35, hasBuild: true, rank: 123 },
+  { id: "udyr", name: "兽灵行者", alias: "烏迪爾", roles: ["战士","坦克"], tier: "C", wr: 47.59, pr: 4.66, hasBuild: true, rank: 124 },
+  { id: "kogmaw", name: "深渊巨口", alias: "寇格魔", roles: ["射手","法师"], tier: "C", wr: 48.04, pr: 4.15, hasBuild: true, rank: 125 },
+  { id: "mordekaiser", name: "铁铠冥魂", alias: "铁铠冥魂", roles: ["战士","法师"], tier: "C", wr: 45.78, pr: 6.61, hasBuild: true, rank: 126 },
+  { id: "amumu", name: "殇之木乃伊", alias: "阿姆姆", roles: ["坦克","辅助"], tier: "C", wr: 48.12, pr: 3.91, hasBuild: true, rank: 127 },
+  { id: "garen", name: "德玛西亚之力", alias: "蓋倫", roles: ["战士","坦克"], tier: "C", wr: 45.54, pr: 6.27, hasBuild: true, rank: 128 },
+  { id: "kled", name: "暴怒骑士", alias: "克烈", roles: ["战士"], tier: "C", wr: 50.04, pr: 0.84, hasBuild: true, rank: 129 },
+  { id: "vex", name: "愁云使者", alias: "薇可絲", roles: ["法师"], tier: "C", wr: 49.28, pr: 2.11, hasBuild: true, rank: 130 },
+  { id: "qiyana", name: "元素女皇", alias: "姬亞娜", roles: ["刺客"], tier: "C", wr: 48.17, pr: 3.21, hasBuild: true, rank: 131 },
+  { id: "ornn", name: "山隐之焰", alias: "鄂爾", roles: ["坦克"], tier: "C", wr: 47.46, pr: 3.77, hasBuild: true, rank: 132 },
+  { id: "riven", name: "放逐之刃", alias: "雷玟", roles: ["战士","刺客"], tier: "C", wr: 48.53, pr: 2.97, hasBuild: true, rank: 133 },
+  { id: "warwick", name: "祖安怒兽", alias: "沃維克", roles: ["战士","坦克"], tier: "C", wr: 48.84, pr: 2.26, hasBuild: true, rank: 134 },
+  { id: "sejuani", name: "北地之怒", alias: "史瓦妮", roles: ["坦克"], tier: "C", wr: 48.27, pr: 2.75, hasBuild: true, rank: 135 },
+  { id: "lissandra", name: "冰霜女巫", alias: "麗珊卓", roles: ["法师"], tier: "C", wr: 48.19, pr: 2.72, hasBuild: true, rank: 136 },
+  { id: "lulu", name: "仙灵女巫", alias: "露璐", roles: ["辅助","法师"], tier: "C", wr: 49.28, pr: 1.56, hasBuild: true, rank: 137 },
+  { id: "fiddlesticks", name: "远古恐惧", alias: "远古恐惧", roles: ["法师","辅助"], tier: "C", wr: 47.27, pr: 3.51, hasBuild: true, rank: 138 },
+  { id: "camille", name: "青钢影", alias: "青钢影", roles: ["战士","刺客"], tier: "C", wr: 48.18, pr: 2.5, hasBuild: true, rank: 139 },
+  { id: "kalista", name: "复仇之矛", alias: "复仇之矛", roles: ["射手"], tier: "C", wr: 48.58, pr: 2.23, hasBuild: true, rank: 140 },
+  { id: "vi", name: "皮城执法官", alias: "菲艾", roles: ["战士","刺客"], tier: "C", wr: 47.3, pr: 3.39, hasBuild: true, rank: 141 },
+  { id: "locke", name: "灰烬驱魔人", alias: "洛克", roles: ["刺客","法师"], tier: "C", wr: 45.96, pr: 4.1, hasBuild: true, rank: 142 },
+  { id: "zoe", name: "暮光星灵", alias: "柔依", roles: ["法师"], tier: "C", wr: 47.63, pr: 2.63, hasBuild: true, rank: 143 },
+  { id: "reksai", name: "虚空遁地兽", alias: "雷珂煞", roles: ["战士","坦克"], tier: "C", wr: 49.15, pr: 0.77, hasBuild: true, rank: 144 },
+  { id: "renekton", name: "荒漠屠夫", alias: "雷克顿", roles: ["战士","坦克"], tier: "C", wr: 45.93, pr: 3.88, hasBuild: true, rank: 145 },
+  { id: "illaoi", name: "海兽祭司", alias: "伊羅旖", roles: ["战士","坦克"], tier: "C", wr: 47.25, pr: 3.24, hasBuild: true, rank: 146 },
+  { id: "gnar", name: "迷失之牙", alias: "吶兒", roles: ["战士","坦克"], tier: "C", wr: 46.16, pr: 3.6, hasBuild: true, rank: 147 },
+  { id: "kindred", name: "永猎双子", alias: "鏡爪", roles: ["射手"], tier: "C", wr: 46.54, pr: 3.41, hasBuild: true, rank: 148 },
+  { id: "azir", name: "沙漠皇帝", alias: "阿祈爾", roles: ["法师","射手"], tier: "C", wr: 47.42, pr: 2.65, hasBuild: true, rank: 149 },
+  { id: "diana", name: "皎月女神", alias: "黛安娜", roles: ["战士","刺客"], tier: "C", wr: 46.73, pr: 3.16, hasBuild: true, rank: 150 },
+  { id: "skarner", name: "上古领主", alias: "史加納", roles: ["坦克","战士"], tier: "C", wr: 47.34, pr: 2.31, hasBuild: true, rank: 151 },
+  { id: "olaf", name: "狂战士", alias: "狂战士", roles: ["战士","坦克"], tier: "C", wr: 47.95, pr: 1.76, hasBuild: true, rank: 152 },
+  { id: "naafiri", name: "百裂冥犬", alias: "娜菲芮", roles: ["刺客","战士"], tier: "C", wr: 45.23, pr: 3.49, hasBuild: true, rank: 153 },
+  { id: "urgot", name: "无畏战车", alias: "厄加特", roles: ["战士","坦克"], tier: "C", wr: 46.12, pr: 3.0, hasBuild: true, rank: 154 },
+  { id: "braum", name: "弗雷尔卓德之心", alias: "布隆", roles: ["坦克","辅助"], tier: "C", wr: 47.47, pr: 1.93, hasBuild: true, rank: 155 },
+  { id: "rakan", name: "幻翎", alias: "幻翎", roles: ["辅助"], tier: "C", wr: 48.11, pr: 0.99, hasBuild: true, rank: 156 },
+  { id: "akali", name: "离群之刺", alias: "阿卡莉", roles: ["刺客"], tier: "C", wr: 44.04, pr: 3.49, hasBuild: true, rank: 157 },
+  { id: "elise", name: "蜘蛛女皇", alias: "伊莉絲", roles: ["刺客","法师"], tier: "C", wr: 47.52, pr: 1.14, hasBuild: true, rank: 158 },
+  { id: "neeko", name: "万花通灵", alias: "妮可", roles: ["法师","辅助"], tier: "C", wr: 45.94, pr: 2.43, hasBuild: true, rank: 159 },
+  { id: "bard", name: "星界游神", alias: "巴德", roles: ["辅助","法师"], tier: "C", wr: 47.53, pr: 0.98, hasBuild: true, rank: 160 },
+  { id: "quinn", name: "德玛西亚之翼", alias: "葵恩", roles: ["射手","刺客"], tier: "C", wr: 46.78, pr: 1.86, hasBuild: true, rank: 161 },
+  { id: "akshan", name: "影哨", alias: "影哨", roles: ["射手","刺客"], tier: "C", wr: 44.96, pr: 2.95, hasBuild: true, rank: 162 },
+  { id: "leblanc", name: "诡术妖姬", alias: "勒布朗", roles: ["刺客","法师"], tier: "C", wr: 43.9, pr: 3.09, hasBuild: true, rank: 163 },
+  { id: "nunu", name: "雪原双子", alias: "雪原双子", roles: ["坦克","法师"], tier: "C", wr: 45.87, pr: 2.31, hasBuild: true, rank: 164 },
+  { id: "zeri", name: "祖安花火", alias: "婕莉", roles: ["射手"], tier: "C", wr: 46.4, pr: 1.81, hasBuild: true, rank: 165 },
   { id: "cassiopeia", name: "魔蛇之拥", alias: "魔蛇之拥", roles: ["法师"], tier: "C", wr: 45.91, pr: 1.99, hasBuild: true, rank: 166 },
-  { id: "rammus", name: "披甲龙龟", alias: "拉姆斯", roles: ["坦克"], tier: "C", wr: 46.16, pr: 1.6, hasBuild: true, rank: 167 },
-  { id: "evelynn", name: "痛苦之拥", alias: "伊芙琳", roles: ["刺客","法师"], tier: "C", wr: 46.67, pr: 1.02, hasBuild: true, rank: 168 },
-  { id: "zac", name: "生化魔人", alias: "札克", roles: ["坦克","战士"], tier: "C", wr: 46.02, pr: 1.57, hasBuild: true, rank: 169 },
-  { id: "kennen", name: "狂暴之心", alias: "凱能", roles: ["法师"], tier: "C", wr: 45.15, pr: 2.05, hasBuild: true, rank: 170 },
-  { id: "anivia", name: "冰晶凤凰", alias: "冰晶凤凰", roles: ["法师"], tier: "C", wr: 44.8, pr: 2.08, hasBuild: true, rank: 171 },
-  { id: "ksante", name: "纳祖芒荣耀", alias: "卡桑帝", roles: ["坦克","战士"], tier: "C", wr: 44.59, pr: 2.05, hasBuild: true, rank: 172 },
-  { id: "yorick", name: "牧魂人", alias: "牧魂人", roles: ["战士","坦克"], tier: "C", wr: 45.33, pr: 0.65, hasBuild: true, rank: 173 },
+  { id: "rammus", name: "披甲龙龟", alias: "拉姆斯", roles: ["坦克"], tier: "C", wr: 46.17, pr: 1.61, hasBuild: true, rank: 167 },
+  { id: "evelynn", name: "痛苦之拥", alias: "伊芙琳", roles: ["刺客","法师"], tier: "C", wr: 46.77, pr: 1.0, hasBuild: true, rank: 168 },
+  { id: "zac", name: "生化魔人", alias: "札克", roles: ["坦克","战士"], tier: "C", wr: 46.02, pr: 1.59, hasBuild: true, rank: 169 },
+  { id: "anivia", name: "冰晶凤凰", alias: "冰晶凤凰", roles: ["法师"], tier: "C", wr: 44.83, pr: 2.11, hasBuild: true, rank: 170 },
+  { id: "kennen", name: "狂暴之心", alias: "凱能", roles: ["法师"], tier: "C", wr: 45.1, pr: 2.06, hasBuild: true, rank: 171 },
+  { id: "ksante", name: "纳祖芒荣耀", alias: "卡桑帝", roles: ["坦克","战士"], tier: "C", wr: 44.62, pr: 2.04, hasBuild: true, rank: 172 },
+  { id: "yorick", name: "牧魂人", alias: "牧魂人", roles: ["战士","坦克"], tier: "C", wr: 45.34, pr: 0.66, hasBuild: true, rank: 173 },
 ];
 
 const BUILDS = {
@@ -654,12 +654,12 @@ const BUILDS = {
       { id: 64, name: "复用型药水", pr: null, wr: null },
       { id: 64, name: "遗失的章节", pr: null, wr: null },
       { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "守护者法球", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
       { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "巫妖之祸" },{ id: 64, name: "影焰" }], pr: null, wr: null },
@@ -784,6 +784,42 @@ const BUILDS = {
     },
   },
 
+  /* ---------- lucian ---------- */
+  "lucian": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 50.49, pr: 39.53, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 50.09, pr: 25.12 },
+        { order: ["E","Q","W"], wr: 50.02, pr: 12.65 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "守护者之刃", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "十字镐", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "纳沃利烁刃" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "纳沃利烁刃" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
   /* ---------- morgana ---------- */
   "morgana": {
     skill: {
@@ -834,7 +870,7 @@ const BUILDS = {
       { id: 64, name: "以太精魂", pr: null, wr: null },
       { id: 64, name: "十字镐", pr: null, wr: null },
       { id: 64, name: "短剑", pr: null, wr: null },
-      { id: 64, name: "红水晶", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "水银之靴", pr: null, wr: null },
@@ -845,42 +881,6 @@ const BUILDS = {
       { items: [{ id: 64, name: "斯塔缇克电刃" },{ id: 64, name: "黄昏与黎明" },{ id: 64, name: "死亡之舞" }], pr: null, wr: null },
       { items: [{ id: 64, name: "斯塔缇克电刃" },{ id: 64, name: "黄昏与黎明" },{ id: 64, name: "振奋盔甲" }], pr: null, wr: null },
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "斯塔缇克电刃" },{ id: 64, name: "黄昏与黎明" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- lucian ---------- */
-  "lucian": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 50.49, pr: 39.53, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 50.09, pr: 25.12 },
-        { order: ["E","Q","W"], wr: 50.02, pr: 12.65 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "守护者之刃", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "十字镐", pr: null, wr: null },
-      { id: 64, name: "锯齿短匕", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
-      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "纳沃利烁刃" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "纳沃利烁刃" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -906,7 +906,7 @@ const BUILDS = {
       { id: 64, name: "长剑", pr: null, wr: null },
       { id: 64, name: "守护者之刃", pr: null, wr: null },
       { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "斥候弹弓", pr: null, wr: null },
+      { id: 64, name: "暴风之剑", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "狂战士胫甲", pr: null, wr: null },
@@ -945,9 +945,11 @@ const BUILDS = {
       { id: 64, name: "女神之泪", pr: null, wr: null },
     ],
     boots: [
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "爆裂魔杖", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "蓝水晶", pr: null, wr: null },
+      { id: 64, name: "红水晶", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "时光之杖" },{ id: 64, name: "大天使之杖" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
@@ -1012,13 +1014,13 @@ const BUILDS = {
     starting: [
       { id: 64, name: "长剑", pr: null, wr: null },
       { id: 64, name: "考尔菲德的战锤", pr: null, wr: null },
-      { id: 64, name: "锯齿短匕", pr: null, wr: null },
       { id: 64, name: "长剑", pr: null, wr: null },
       { id: 64, name: "守护者之刃", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
     ],
     boots: [
-      { id: 64, name: "水银之靴", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
       { id: 64, name: "狂战士胫甲", pr: null, wr: null },
     ],
     core: [
@@ -1048,9 +1050,9 @@ const BUILDS = {
     starting: [
       { id: 64, name: "增幅典籍", pr: null, wr: null },
       { id: 64, name: "守护者法球", pr: null, wr: null },
-      { id: 64, name: "无用大棒", pr: null, wr: null },
       { id: 64, name: "爆裂魔杖", pr: null, wr: null },
-      { id: 64, name: "荧尘", pr: null, wr: null },
+      { id: 64, name: "红水晶", pr: null, wr: null },
+      { id: 64, name: "爆裂魔杖", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "法师之靴", pr: null, wr: null },
@@ -1108,6 +1110,42 @@ const BUILDS = {
     },
   },
 
+  /* ---------- missfortune ---------- */
+  "missfortune": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 48.82, pr: 35.54, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 48.87, pr: 24.85 },
+        { order: ["E","Q","W"], wr: 49.32, pr: 16.03 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "复用型药水", pr: null, wr: null },
+      { id: 64, name: "遗失的章节", pr: null, wr: null },
+      { id: 64, name: "遗失的章节", pr: null, wr: null },
+      { id: 64, name: "命定灰烬", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "法师之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "瑞莱的冰晶节杖" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
   /* ---------- caitlyn ---------- */
   "caitlyn": {
     skill: {
@@ -1133,42 +1171,6 @@ const BUILDS = {
       { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
       { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "疾射火炮" }], pr: null, wr: null },
       { items: [{ id: 64, name: "收集者" },{ id: 64, name: "疾射火炮" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- missfortune ---------- */
-  "missfortune": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 48.82, pr: 35.54, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 48.87, pr: 24.85 },
-        { order: ["E","Q","W"], wr: 49.32, pr: 16.03 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "复用型药水", pr: null, wr: null },
-      { id: 64, name: "遗失的章节", pr: null, wr: null },
-      { id: 64, name: "命定灰烬", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "遗失的章节", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "瑞莱的冰晶节杖" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -1324,6 +1326,42 @@ const BUILDS = {
     },
   },
 
+  /* ---------- draven ---------- */
+  "draven": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 48.21, pr: 36.57, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 48.79, pr: 29.61 },
+        { order: ["E","Q","W"], wr: 47.98, pr: 11.95 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "守护者之刃", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "考尔菲德的战锤", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
   /* ---------- drmundo ---------- */
   "drmundo": {
     skill: {
@@ -1360,42 +1398,6 @@ const BUILDS = {
     },
   },
 
-  /* ---------- draven ---------- */
-  "draven": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 48.21, pr: 36.57, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 48.79, pr: 29.61 },
-        { order: ["E","Q","W"], wr: 47.98, pr: 11.95 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "守护者之刃", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "锯齿短匕", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
   /* ---------- kayn ---------- */
   "kayn": {
     skill: {
@@ -1421,6 +1423,42 @@ const BUILDS = {
       { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "公理圆弧" },{ id: 64, name: "死亡之舞" }], pr: null, wr: null },
       { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "公理圆弧" }], pr: null, wr: null },
       { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "星蚀" },{ id: 64, name: "死亡之舞" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- trundle ---------- */
+  "trundle": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 48.01, pr: 35.5, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 48.36, pr: 26.11 },
+        { order: ["E","Q","W"], wr: 48.27, pr: 14.58 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "守护者之刃", pr: null, wr: null },
+      { id: 64, name: "提亚马特", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "耀光", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "铁板靴", pr: null, wr: null },
+      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "帝国指令" },{ id: 64, name: "班德尔音管" },{ id: 64, name: "凛冬之临" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "帝国指令" },{ id: 64, name: "凛冬之临" },{ id: 64, name: "班德尔音管" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "帝国指令" },{ id: 64, name: "残疫" },{ id: 64, name: "影焰" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -1470,42 +1508,6 @@ const BUILDS = {
     },
   },
 
-  /* ---------- trundle ---------- */
-  "trundle": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 48.01, pr: 35.5, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 48.36, pr: 26.11 },
-        { order: ["E","Q","W"], wr: 48.27, pr: 14.58 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "守护者之刃", pr: null, wr: null },
-      { id: 64, name: "提亚马特", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "考尔菲德的战锤", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "铁板靴", pr: null, wr: null },
-      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "帝国指令" },{ id: 64, name: "班德尔音管" },{ id: 64, name: "凛冬之临" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "帝国指令" },{ id: 64, name: "凛冬之临" },{ id: 64, name: "班德尔音管" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "帝国指令" },{ id: 64, name: "残疫" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
   /* ---------- smolder ---------- */
   "smolder": {
     skill: {
@@ -1542,6 +1544,42 @@ const BUILDS = {
     },
   },
 
+  /* ---------- seraphine ---------- */
+  "seraphine": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 55.52, pr: 38.85, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 55.24, pr: 25.35 },
+        { order: ["E","Q","W"], wr: 55.08, pr: 13.24 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "命定灰烬", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "爆裂魔杖", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "瑞莱的冰晶节杖" },{ id: 64, name: "兰德里的折磨" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "瑞莱的冰晶节杖" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "瑞莱的冰晶节杖" },{ id: 64, name: "兰德里的折磨" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
   /* ---------- thresh ---------- */
   "thresh": {
     skill: {
@@ -1559,9 +1597,9 @@ const BUILDS = {
       { id: 64, name: "布甲", pr: null, wr: null },
     ],
     boots: [
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
       { id: 64, name: "水银之靴", pr: null, wr: null },
       { id: 64, name: "铁板靴", pr: null, wr: null },
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
@@ -1578,30 +1616,30 @@ const BUILDS = {
     },
   },
 
-  /* ---------- seraphine ---------- */
-  "seraphine": {
+  /* ---------- brand ---------- */
+  "brand": {
     skill: {
-      main: { order: ["Q","E","W"], wr: 55.52, pr: 38.85, label: "最常见加点" },
+      main: { order: ["Q","E","W"], wr: 52.9, pr: 34.27, label: "最常见加点" },
       alternates: [
-        { order: ["Q","W","E"], wr: 55.24, pr: 25.35 },
-        { order: ["E","Q","W"], wr: 55.08, pr: 13.24 },
+        { order: ["Q","W","E"], wr: 52.83, pr: 23.78 },
+        { order: ["E","Q","W"], wr: 52.46, pr: 12.15 },
       ],
     },
     starting: [
+      { id: 64, name: "遗失的章节", pr: null, wr: null },
       { id: 64, name: "命定灰烬", pr: null, wr: null },
       { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "守护者法球", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "复用型药水", pr: null, wr: null },
+      { id: 64, name: "遗失的章节", pr: null, wr: null },
     ],
     boots: [
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
       { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
       { id: 64, name: "明朗之靴", pr: null, wr: null },
     ],
     core: [
-      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "瑞莱的冰晶节杖" },{ id: 64, name: "兰德里的折磨" }], pr: null, wr: null },
       { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "瑞莱的冰晶节杖" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
       { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "瑞莱的冰晶节杖" },{ id: 64, name: "兰德里的折磨" }], pr: null, wr: null },
     ],
     runes: {
@@ -1639,42 +1677,6 @@ const BUILDS = {
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "振奋盔甲" }], pr: null, wr: null },
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- brand ---------- */
-  "brand": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 52.9, pr: 34.27, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 52.83, pr: 23.78 },
-        { order: ["E","Q","W"], wr: 52.46, pr: 12.15 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "命定灰烬", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "遗失的章节", pr: null, wr: null },
-      { id: 64, name: "复用型药水", pr: null, wr: null },
-      { id: 64, name: "遗失的章节", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "瑞莱的冰晶节杖" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "瑞莱的冰晶节杖" },{ id: 64, name: "兰德里的折磨" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -1741,7 +1743,7 @@ const BUILDS = {
     boots: [
       { id: 64, name: "水银之靴", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
+      { id: 64, name: "铁板靴", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "海妖杀手" },{ id: 64, name: "破败王者之刃" },{ id: 64, name: "死亡之舞" }], pr: null, wr: null },
@@ -1804,15 +1806,15 @@ const BUILDS = {
       ],
     },
     starting: [
-      { id: 64, name: "无用大棒", pr: null, wr: null },
       { id: 64, name: "红水晶", pr: null, wr: null },
       { id: 64, name: "耀光", pr: null, wr: null },
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "守护者法球", pr: null, wr: null },
+      { id: 64, name: "无用大棒", pr: null, wr: null },
+      { id: 64, name: "爆裂魔杖", pr: null, wr: null },
+      { id: 64, name: "短剑", pr: null, wr: null },
     ],
     boots: [
-      { id: 64, name: "法师之靴", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "法师之靴", pr: null, wr: null },
       { id: 64, name: "狂战士胫甲", pr: null, wr: null },
     ],
     core: [
@@ -1840,59 +1842,21 @@ const BUILDS = {
       ],
     },
     starting: [
-      { id: 64, name: "无用大棒", pr: null, wr: null },
       { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
+      { id: 64, name: "无用大棒", pr: null, wr: null },
       { id: 64, name: "增幅典籍", pr: null, wr: null },
       { id: 64, name: "守护者法球", pr: null, wr: null },
       { id: 64, name: "遗失的章节", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
       { items: [{ id: 64, name: "残疫" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
       { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "风暴狂涌" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- jhin ---------- */
-  "jhin": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 47.92, pr: 36.6, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 48.35, pr: 29.25 },
-        { order: ["E","Q","W"], wr: 47.67, pr: 12.0 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "守护者之刃", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "十字镐", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "守护者之刃", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "十字镐", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "疾射火炮" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -1941,6 +1905,42 @@ const BUILDS = {
     },
   },
 
+  /* ---------- jhin ---------- */
+  "jhin": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 47.92, pr: 36.6, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 48.35, pr: 29.25 },
+        { order: ["E","Q","W"], wr: 47.67, pr: 12.0 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "守护者之刃", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "十字镐", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "疾射火炮" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
   /* ---------- kaisa ---------- */
   "kaisa": {
     skill: {
@@ -1951,11 +1951,11 @@ const BUILDS = {
       ],
     },
     starting: [
-      { id: 64, name: "红水晶", pr: null, wr: null },
-      { id: 64, name: "耀光", pr: null, wr: null },
       { id: 64, name: "短剑", pr: null, wr: null },
       { id: 64, name: "以太精魂", pr: null, wr: null },
-      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
+      { id: 64, name: "红水晶", pr: null, wr: null },
+      { id: 64, name: "耀光", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "法师之靴", pr: null, wr: null },
@@ -1994,14 +1994,86 @@ const BUILDS = {
       { id: 64, name: "守护者之刃", pr: null, wr: null },
     ],
     boots: [
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
       { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
       { id: 64, name: "狂战士胫甲", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
       { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
       { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- alistar ---------- */
+  "alistar": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 49.06, pr: 36.16, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 49.62, pr: 29.49 },
+        { order: ["E","Q","W"], wr: 49.18, pr: 11.85 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "巨人腰带", pr: null, wr: null },
+      { id: 64, name: "红水晶", pr: null, wr: null },
+      { id: 64, name: "红水晶", pr: null, wr: null },
+      { id: 64, name: "守护者号角", pr: null, wr: null },
+      { id: 64, name: "守护者号角", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "铁板靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "荆棘之甲" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- viktor ---------- */
+  "viktor": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 50.69, pr: 32.83, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 50.59, pr: 23.07 },
+        { order: ["E","Q","W"], wr: 50.17, pr: 12.17 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
+      { id: 64, name: "守护者法球", pr: null, wr: null },
+      { id: 64, name: "遗失的章节", pr: null, wr: null },
+      { id: 64, name: "复用型药水", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "风暴狂涌" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -2038,42 +2110,6 @@ const BUILDS = {
       { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "星蚀" },{ id: 64, name: "死亡之舞" }], pr: null, wr: null },
       { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "死亡之舞" },{ id: 64, name: "无穷饥渴" }], pr: null, wr: null },
       { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "星蚀" },{ id: 64, name: "朔极之矛" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- alistar ---------- */
-  "alistar": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 49.06, pr: 36.16, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 49.62, pr: 29.49 },
-        { order: ["E","Q","W"], wr: 49.18, pr: 11.85 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "巨人腰带", pr: null, wr: null },
-      { id: 64, name: "红水晶", pr: null, wr: null },
-      { id: 64, name: "红水晶", pr: null, wr: null },
-      { id: 64, name: "守护者号角", pr: null, wr: null },
-      { id: 64, name: "巨人腰带", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "铁板靴", pr: null, wr: null },
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "荆棘之甲" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -2132,15 +2168,15 @@ const BUILDS = {
     },
     starting: [
       { id: 64, name: "遗失的章节", pr: null, wr: null },
-      { id: 64, name: "复用型药水", pr: null, wr: null },
-      { id: 64, name: "遗失的章节", pr: null, wr: null },
       { id: 64, name: "增幅典籍", pr: null, wr: null },
       { id: 64, name: "守护者法球", pr: null, wr: null },
+      { id: 64, name: "巨人腰带", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
     ],
     boots: [
-      { id: 64, name: "水银之靴", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "法师之靴", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "振奋盔甲" }], pr: null, wr: null },
@@ -2157,31 +2193,31 @@ const BUILDS = {
     },
   },
 
-  /* ---------- viktor ---------- */
-  "viktor": {
+  /* ---------- katarina ---------- */
+  "katarina": {
     skill: {
-      main: { order: ["Q","E","W"], wr: 50.69, pr: 32.83, label: "最常见加点" },
+      main: { order: ["Q","E","W"], wr: 45.26, pr: 37.9, label: "最常见加点" },
       alternates: [
-        { order: ["Q","W","E"], wr: 50.59, pr: 23.07 },
-        { order: ["E","Q","W"], wr: 50.17, pr: 12.17 },
+        { order: ["Q","W","E"], wr: 45.11, pr: 24.83 },
+        { order: ["E","Q","W"], wr: 45.89, pr: 14.43 },
       ],
     },
     starting: [
-      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "守护者法球", pr: null, wr: null },
-      { id: 64, name: "遗失的章节", pr: null, wr: null },
-      { id: 64, name: "命定灰烬", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "守护者之刃", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "反曲之弓", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
     ],
     boots: [
-      { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
     ],
     core: [
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "风暴狂涌" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "海妖杀手" },{ id: 64, name: "破败王者之刃" },{ id: 64, name: "界弓" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "破败王者之刃" },{ id: 64, name: "海妖杀手" },{ id: 64, name: "界弓" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "海妖杀手" },{ id: 64, name: "破败王者之刃" },{ id: 64, name: "巨型九头蛇" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -2241,9 +2277,9 @@ const BUILDS = {
     starting: [
       { id: 64, name: "增幅典籍", pr: null, wr: null },
       { id: 64, name: "守护者法球", pr: null, wr: null },
-      { id: 64, name: "无用大棒", pr: null, wr: null },
-      { id: 64, name: "爆裂魔杖", pr: null, wr: null },
       { id: 64, name: "增幅典籍", pr: null, wr: null },
+      { id: 64, name: "守护者法球", pr: null, wr: null },
+      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "法师之靴", pr: null, wr: null },
@@ -2254,78 +2290,6 @@ const BUILDS = {
       { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "巫妖之祸" },{ id: 64, name: "影焰" }], pr: null, wr: null },
       { items: [{ id: 64, name: "巫妖之祸" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- katarina ---------- */
-  "katarina": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 45.26, pr: 37.9, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 45.11, pr: 24.83 },
-        { order: ["E","Q","W"], wr: 45.89, pr: 14.43 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "守护者之刃", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "反曲之弓", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "海妖杀手" },{ id: 64, name: "破败王者之刃" },{ id: 64, name: "界弓" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "破败王者之刃" },{ id: 64, name: "海妖杀手" },{ id: 64, name: "界弓" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "海妖杀手" },{ id: 64, name: "破败王者之刃" },{ id: 64, name: "巨型九头蛇" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- zilean ---------- */
-  "zilean": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 49.89, pr: 36.88, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 50.32, pr: 29.71 },
-        { order: ["E","Q","W"], wr: 49.57, pr: 11.88 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "爆裂魔杖", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "守护者法球", pr: null, wr: null },
-      { id: 64, name: "蓝水晶", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
-      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "风暴狂涌" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "灭世者的死亡之帽" },{ id: 64, name: "影焰" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -2373,6 +2337,78 @@ const BUILDS = {
     },
   },
 
+  /* ---------- maokai ---------- */
+  "maokai": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 51.1, pr: 36.18, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 51.27, pr: 25.93 },
+        { order: ["E","Q","W"], wr: 51.67, pr: 14.9 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "巨人腰带", pr: null, wr: null },
+      { id: 64, name: "红水晶", pr: null, wr: null },
+      { id: 64, name: "布甲", pr: null, wr: null },
+      { id: 64, name: "锁子甲", pr: null, wr: null },
+      { id: 64, name: "遗失的章节", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "铁板靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "振奋盔甲" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- zilean ---------- */
+  "zilean": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 49.89, pr: 36.88, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 50.32, pr: 29.71 },
+        { order: ["E","Q","W"], wr: 49.57, pr: 11.88 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "爆裂魔杖", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "守护者法球", pr: null, wr: null },
+      { id: 64, name: "蓝水晶", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "风暴狂涌" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "灭世者的死亡之帽" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
   /* ---------- zed ---------- */
   "zed": {
     skill: {
@@ -2409,31 +2445,103 @@ const BUILDS = {
     },
   },
 
-  /* ---------- maokai ---------- */
-  "maokai": {
+  /* ---------- darius ---------- */
+  "darius": {
     skill: {
-      main: { order: ["Q","E","W"], wr: 51.1, pr: 36.18, label: "最常见加点" },
+      main: { order: ["Q","E","W"], wr: 47.3, pr: 39.12, label: "最常见加点" },
       alternates: [
-        { order: ["Q","W","E"], wr: 51.27, pr: 25.93 },
-        { order: ["E","Q","W"], wr: 51.67, pr: 14.9 },
+        { order: ["Q","W","E"], wr: 47.05, pr: 26.67 },
+        { order: ["E","Q","W"], wr: 46.86, pr: 12.06 },
       ],
     },
     starting: [
-      { id: 64, name: "巨人腰带", pr: null, wr: null },
-      { id: 64, name: "红水晶", pr: null, wr: null },
       { id: 64, name: "布甲", pr: null, wr: null },
       { id: 64, name: "锁子甲", pr: null, wr: null },
-      { id: 64, name: "复用型药水", pr: null, wr: null },
+      { id: 64, name: "巨人腰带", pr: null, wr: null },
+      { id: 64, name: "红水晶", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "铁板靴", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "法师之靴", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "振奋盔甲" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "霸王血铠" }], pr: null, wr: null },
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- hwei ---------- */
+  "hwei": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 52.28, pr: 40.03, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 51.92, pr: 25.38 },
+        { order: ["E","Q","W"], wr: 51.48, pr: 12.33 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "命定灰烬", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "遗失的章节", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
+      { id: 64, name: "守护者法球", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- veigar ---------- */
+  "veigar": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 50.17, pr: 37.69, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 50.3, pr: 28.42 },
+        { order: ["E","Q","W"], wr: 49.73, pr: 12.26 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "遗失的章节", pr: null, wr: null },
+      { id: 64, name: "爆裂魔杖", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "万世催化石", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "时光之杖" },{ id: 64, name: "大天使之杖" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "灭世者的死亡之帽" },{ id: 64, name: "影焰" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -2455,52 +2563,16 @@ const BUILDS = {
       ],
     },
     starting: [
-      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
       { id: 64, name: "无用大棒", pr: null, wr: null },
+      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
       { id: 64, name: "增幅典籍", pr: null, wr: null },
       { id: 64, name: "守护者法球", pr: null, wr: null },
-      { id: 64, name: "遗失的章节", pr: null, wr: null },
+      { id: 64, name: "以太精魂", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "法师之靴", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
       { id: 64, name: "明朗之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "风暴狂涌" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "风暴狂涌" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- syndra ---------- */
-  "syndra": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 51.68, pr: 38.88, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 51.62, pr: 26.06 },
-        { order: ["E","Q","W"], wr: 51.35, pr: 12.62 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "遗失的章节", pr: null, wr: null },
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "守护者法球", pr: null, wr: null },
-      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
-      { id: 64, name: "无用大棒", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "水银之靴", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
@@ -2553,13 +2625,13 @@ const BUILDS = {
     },
   },
 
-  /* ---------- hwei ---------- */
-  "hwei": {
+  /* ---------- syndra ---------- */
+  "syndra": {
     skill: {
-      main: { order: ["Q","E","W"], wr: 52.28, pr: 40.03, label: "最常见加点" },
+      main: { order: ["Q","E","W"], wr: 51.68, pr: 38.88, label: "最常见加点" },
       alternates: [
-        { order: ["Q","W","E"], wr: 51.92, pr: 25.38 },
-        { order: ["E","Q","W"], wr: 51.48, pr: 12.33 },
+        { order: ["Q","W","E"], wr: 51.62, pr: 26.06 },
+        { order: ["E","Q","W"], wr: 51.35, pr: 12.62 },
       ],
     },
     starting: [
@@ -2567,17 +2639,17 @@ const BUILDS = {
       { id: 64, name: "增幅典籍", pr: null, wr: null },
       { id: 64, name: "守护者法球", pr: null, wr: null },
       { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
-      { id: 64, name: "命定灰烬", pr: null, wr: null },
+      { id: 64, name: "复用型药水", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "法师之靴", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
     ],
     core: [
-      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "风暴狂涌" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "风暴狂涌" },{ id: 64, name: "影焰" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -2661,6 +2733,42 @@ const BUILDS = {
     },
   },
 
+  /* ---------- sylas ---------- */
+  "sylas": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 48.45, pr: 34.32, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 48.6, pr: 24.41 },
+        { order: ["W","E","Q"], wr: 50.18, pr: 12.31 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "守护者之刃", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
+      { id: 64, name: "守护者法球", pr: null, wr: null },
+      { id: 64, name: "无用大棒", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "法师之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "时光之杖" },{ id: 64, name: "裂隙制造者" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "时光之杖" },{ id: 64, name: "裂隙制造者" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "时光之杖" },{ id: 64, name: "裂隙制造者" },{ id: 64, name: "星界驱驰" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
   /* ---------- singed ---------- */
   "singed": {
     skill: {
@@ -2680,156 +2788,12 @@ const BUILDS = {
     boots: [
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
       { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "法师之靴", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "时光之杖" },{ id: 64, name: "瑞莱的冰晶节杖" },{ id: 64, name: "兰德里的折磨" }], pr: null, wr: null },
       { items: [{ id: 64, name: "时光之杖" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "瑞莱的冰晶节杖" }], pr: null, wr: null },
       { items: [{ id: 64, name: "瑞莱的冰晶节杖" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "凛冬之临" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- hecarim ---------- */
-  "hecarim": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 50.81, pr: 36.97, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 51.53, pr: 29.26 },
-        { order: ["E","Q","W"], wr: 50.81, pr: 11.94 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "守护者之刃", pr: null, wr: null },
-      { id: 64, name: "十字镐", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "朔极之矛" },{ id: 64, name: "魔宗" },{ id: 64, name: "死亡之舞" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "朔极之矛" },{ id: 64, name: "魔宗" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "朔极之矛" },{ id: 64, name: "死亡之舞" },{ id: 64, name: "魔宗" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- darius ---------- */
-  "darius": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 47.3, pr: 39.12, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 47.05, pr: 26.67 },
-        { order: ["E","Q","W"], wr: 46.86, pr: 12.06 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "布甲", pr: null, wr: null },
-      { id: 64, name: "锁子甲", pr: null, wr: null },
-      { id: 64, name: "巨人腰带", pr: null, wr: null },
-      { id: 64, name: "红水晶", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "铁板靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "振奋盔甲" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "霸王血铠" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- veigar ---------- */
-  "veigar": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 50.17, pr: 37.69, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 50.3, pr: 28.42 },
-        { order: ["E","Q","W"], wr: 49.73, pr: 12.26 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "爆裂魔杖", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "遗失的章节", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "守护者法球", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "时光之杖" },{ id: 64, name: "大天使之杖" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "灭世者的死亡之帽" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- sylas ---------- */
-  "sylas": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 48.45, pr: 34.32, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 48.6, pr: 24.41 },
-        { order: ["W","E","Q"], wr: 50.18, pr: 12.31 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "守护者之刃", pr: null, wr: null },
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "守护者法球", pr: null, wr: null },
-      { id: 64, name: "无用大棒", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "时光之杖" },{ id: 64, name: "裂隙制造者" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "时光之杖" },{ id: 64, name: "裂隙制造者" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "时光之杖" },{ id: 64, name: "裂隙制造者" },{ id: 64, name: "星界驱驰" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -2855,7 +2819,7 @@ const BUILDS = {
       { id: 64, name: "锁子甲", pr: null, wr: null },
       { id: 64, name: "巨人腰带", pr: null, wr: null },
       { id: 64, name: "红水晶", pr: null, wr: null },
-      { id: 64, name: "红水晶", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "水银之靴", pr: null, wr: null },
@@ -2894,9 +2858,9 @@ const BUILDS = {
       { id: 64, name: "守护者号角", pr: null, wr: null },
     ],
     boots: [
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
       { id: 64, name: "铁板靴", pr: null, wr: null },
       { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
@@ -2925,9 +2889,9 @@ const BUILDS = {
     starting: [
       { id: 64, name: "巨人腰带", pr: null, wr: null },
       { id: 64, name: "红水晶", pr: null, wr: null },
-      { id: 64, name: "布甲", pr: null, wr: null },
-      { id: 64, name: "红水晶", pr: null, wr: null },
       { id: 64, name: "锁子甲", pr: null, wr: null },
+      { id: 64, name: "布甲", pr: null, wr: null },
+      { id: 64, name: "巨人腰带", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "铁板靴", pr: null, wr: null },
@@ -2985,6 +2949,42 @@ const BUILDS = {
     },
   },
 
+  /* ---------- hecarim ---------- */
+  "hecarim": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 50.81, pr: 36.97, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 51.53, pr: 29.26 },
+        { order: ["E","Q","W"], wr: 50.81, pr: 11.94 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "守护者之刃", pr: null, wr: null },
+      { id: 64, name: "十字镐", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "朔极之矛" },{ id: 64, name: "魔宗" },{ id: 64, name: "死亡之舞" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "朔极之矛" },{ id: 64, name: "魔宗" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "朔极之矛" },{ id: 64, name: "死亡之舞" },{ id: 64, name: "魔宗" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
   /* ---------- malphite ---------- */
   "malphite": {
     skill: {
@@ -3021,6 +3021,42 @@ const BUILDS = {
     },
   },
 
+  /* ---------- xerath ---------- */
+  "xerath": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 49.61, pr: 36.82, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 50.1, pr: 29.73 },
+        { order: ["E","Q","W"], wr: 49.42, pr: 11.89 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
+      { id: 64, name: "复用型药水", pr: null, wr: null },
+      { id: 64, name: "遗失的章节", pr: null, wr: null },
+      { id: 64, name: "遗失的章节", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "视界专注" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "视界专注" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
   /* ---------- jax ---------- */
   "jax": {
     skill: {
@@ -3040,48 +3076,12 @@ const BUILDS = {
     boots: [
       { id: 64, name: "水银之靴", pr: null, wr: null },
       { id: 64, name: "铁板靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "三相之力" },{ id: 64, name: "焚天" },{ id: 64, name: "死亡之舞" }], pr: null, wr: null },
       { items: [{ id: 64, name: "三相之力" },{ id: 64, name: "焚天" },{ id: 64, name: "朔极之矛" }], pr: null, wr: null },
       { items: [{ id: 64, name: "三相之力" },{ id: 64, name: "破败王者之刃" },{ id: 64, name: "死亡之舞" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- xerath ---------- */
-  "xerath": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 49.61, pr: 36.82, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 50.1, pr: 29.73 },
-        { order: ["E","Q","W"], wr: 49.42, pr: 11.89 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
-      { id: 64, name: "复用型药水", pr: null, wr: null },
-      { id: 64, name: "遗失的章节", pr: null, wr: null },
-      { id: 64, name: "遗失的章节", pr: null, wr: null },
-      { id: 64, name: "蓝水晶", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "视界专注" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "视界专注" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -3141,9 +3141,9 @@ const BUILDS = {
     starting: [
       { id: 64, name: "女神之泪", pr: null, wr: null },
       { id: 64, name: "班德尔玻璃镜", pr: null, wr: null },
-      { id: 64, name: "仙女护符", pr: null, wr: null },
       { id: 64, name: "女神之泪", pr: null, wr: null },
       { id: 64, name: "禁忌雕像", pr: null, wr: null },
+      { id: 64, name: "仙女护符", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "明朗之靴", pr: null, wr: null },
@@ -3178,7 +3178,7 @@ const BUILDS = {
       { id: 64, name: "锁子甲", pr: null, wr: null },
       { id: 64, name: "巨人腰带", pr: null, wr: null },
       { id: 64, name: "红水晶", pr: null, wr: null },
-      { id: 64, name: "治疗宝珠", pr: null, wr: null },
+      { id: 64, name: "巨人腰带", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "明朗之靴", pr: null, wr: null },
@@ -3189,6 +3189,114 @@ const BUILDS = {
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "荆棘之甲" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- mel ---------- */
+  "mel": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 47.12, pr: 39.8, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 46.84, pr: 25.33 },
+        { order: ["E","Q","W"], wr: 46.56, pr: 12.59 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
+      { id: 64, name: "命定灰烬", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "遗失的章节", pr: null, wr: null },
+      { id: 64, name: "复用型药水", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- nautilus ---------- */
+  "nautilus": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 50.08, pr: 36.18, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 50.32, pr: 26.77 },
+        { order: ["E","Q","W"], wr: 50.12, pr: 12.04 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "布甲", pr: null, wr: null },
+      { id: 64, name: "锁子甲", pr: null, wr: null },
+      { id: 64, name: "红水晶", pr: null, wr: null },
+      { id: 64, name: "守护者号角", pr: null, wr: null },
+      { id: 64, name: "布甲", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "铁板靴", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "荆棘之甲" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- leona ---------- */
+  "leona": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 49.92, pr: 35.25, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 49.9, pr: 24.84 },
+        { order: ["W","Q","E"], wr: 50.42, pr: 13.22 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "布甲", pr: null, wr: null },
+      { id: 64, name: "锁子甲", pr: null, wr: null },
+      { id: 64, name: "锁子甲", pr: null, wr: null },
+      { id: 64, name: "布甲", pr: null, wr: null },
+      { id: 64, name: "巨人腰带", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "铁板靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "荆棘之甲" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -3236,114 +3344,6 @@ const BUILDS = {
     },
   },
 
-  /* ---------- nautilus ---------- */
-  "nautilus": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 50.08, pr: 36.18, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 50.32, pr: 26.77 },
-        { order: ["E","Q","W"], wr: 50.12, pr: 12.04 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "布甲", pr: null, wr: null },
-      { id: 64, name: "锁子甲", pr: null, wr: null },
-      { id: 64, name: "红水晶", pr: null, wr: null },
-      { id: 64, name: "守护者号角", pr: null, wr: null },
-      { id: 64, name: "布甲", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "铁板靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "荆棘之甲" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- mel ---------- */
-  "mel": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 47.12, pr: 39.8, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 46.84, pr: 25.33 },
-        { order: ["E","Q","W"], wr: 46.56, pr: 12.59 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
-      { id: 64, name: "复用型药水", pr: null, wr: null },
-      { id: 64, name: "遗失的章节", pr: null, wr: null },
-      { id: 64, name: "命定灰烬", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- leona ---------- */
-  "leona": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 49.92, pr: 35.25, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 49.9, pr: 24.84 },
-        { order: ["W","Q","E"], wr: 50.42, pr: 13.22 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "布甲", pr: null, wr: null },
-      { id: 64, name: "锁子甲", pr: null, wr: null },
-      { id: 64, name: "锁子甲", pr: null, wr: null },
-      { id: 64, name: "布甲", pr: null, wr: null },
-      { id: 64, name: "巨人腰带", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "铁板靴", pr: null, wr: null },
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "荆棘之甲" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
   /* ---------- ziggs ---------- */
   "ziggs": {
     skill: {
@@ -3354,11 +3354,11 @@ const BUILDS = {
       ],
     },
     starting: [
+      { id: 64, name: "命定灰烬", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
       { id: 64, name: "复用型药水", pr: null, wr: null },
       { id: 64, name: "遗失的章节", pr: null, wr: null },
       { id: 64, name: "遗失的章节", pr: null, wr: null },
-      { id: 64, name: "命定灰烬", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "法师之靴", pr: null, wr: null },
@@ -3426,11 +3426,11 @@ const BUILDS = {
       ],
     },
     starting: [
-      { id: 64, name: "短剑", pr: null, wr: null },
-      { id: 64, name: "吸血鬼节杖", pr: null, wr: null },
       { id: 64, name: "女神之泪", pr: null, wr: null },
       { id: 64, name: "守护者之刃", pr: null, wr: null },
-      { id: 64, name: "十字镐", pr: null, wr: null },
+      { id: 64, name: "短剑", pr: null, wr: null },
+      { id: 64, name: "吸血鬼节杖", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "狂战士胫甲", pr: null, wr: null },
@@ -3488,31 +3488,32 @@ const BUILDS = {
     },
   },
 
-  /* ---------- vladimir ---------- */
-  "vladimir": {
+  /* ---------- soraka ---------- */
+  "soraka": {
     skill: {
-      main: { order: ["Q","E","W"], wr: 49.26, pr: 39.36, label: "最常见加点" },
+      main: { order: ["Q","E","W"], wr: 48.41, pr: 34.53, label: "最常见加点" },
       alternates: [
-        { order: ["Q","W","E"], wr: 49.02, pr: 25.69 },
-        { order: ["E","Q","W"], wr: 49.05, pr: 12.47 },
+        { order: ["Q","W","E"], wr: 48.56, pr: 24.9 },
+        { order: ["W","Q","E"], wr: 49.73, pr: 15.57 },
       ],
     },
     starting: [
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "守护者法球", pr: null, wr: null },
-      { id: 64, name: "无用大棒", pr: null, wr: null },
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "守护者法球", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "班德尔玻璃镜", pr: null, wr: null },
+      { id: 64, name: "仙女护符", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "禁忌雕像", pr: null, wr: null },
     ],
     boots: [
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
       { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "铁板靴", pr: null, wr: null },
     ],
     core: [
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "裂隙制造者" },{ id: 64, name: "振奋盔甲" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "裂隙制造者" },{ id: 64, name: "星界驱驰" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "裂隙制造者" },{ id: 64, name: "星界驱驰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "月石再生器" },{ id: 64, name: "耳语头环" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "耳语头环" },{ id: 64, name: "月石再生器" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "月石再生器" },{ id: 64, name: "耳语头环" },{ id: 64, name: "黎明核心" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -3536,9 +3537,9 @@ const BUILDS = {
     starting: [
       { id: 64, name: "命定灰烬", pr: null, wr: null },
       { id: 64, name: "遗失的章节", pr: null, wr: null },
-      { id: 64, name: "幽魂面具", pr: null, wr: null },
       { id: 64, name: "增幅典籍", pr: null, wr: null },
       { id: 64, name: "无用大棒", pr: null, wr: null },
+      { id: 64, name: "幽魂面具", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "法师之靴", pr: null, wr: null },
@@ -3560,105 +3561,31 @@ const BUILDS = {
     },
   },
 
-  /* ---------- jinx ---------- */
-  "jinx": {
+  /* ---------- vladimir ---------- */
+  "vladimir": {
     skill: {
-      main: { order: ["Q","E","W"], wr: 52.32, pr: 36.48, label: "最常见加点" },
+      main: { order: ["Q","E","W"], wr: 49.26, pr: 39.36, label: "最常见加点" },
       alternates: [
-        { order: ["Q","W","E"], wr: 52.8, pr: 29.38 },
-        { order: ["E","Q","W"], wr: 51.94, pr: 11.86 },
+        { order: ["Q","W","E"], wr: 49.02, pr: 25.69 },
+        { order: ["E","Q","W"], wr: 49.05, pr: 12.47 },
       ],
     },
     starting: [
-      { id: 64, name: "暴风之剑", pr: null, wr: null },
-      { id: 64, name: "短剑", pr: null, wr: null },
-      { id: 64, name: "吸血鬼节杖", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "十字镐", pr: null, wr: null },
+      { id: 64, name: "无用大棒", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
+      { id: 64, name: "守护者法球", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
+      { id: 64, name: "守护者法球", pr: null, wr: null },
     ],
     boots: [
-      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "卢安娜的飓风" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "育恩塔尔荒野箭" },{ id: 64, name: "卢安娜的飓风" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "卢安娜的飓风" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- soraka ---------- */
-  "soraka": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 48.41, pr: 34.53, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 48.56, pr: 24.9 },
-        { order: ["W","Q","E"], wr: 49.73, pr: 15.57 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "仙女护符", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "禁忌雕像", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "班德尔玻璃镜", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "法师之靴", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "铁板靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "月石再生器" },{ id: 64, name: "耳语头环" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "耳语头环" },{ id: 64, name: "月石再生器" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "月石再生器" },{ id: 64, name: "耳语头环" },{ id: 64, name: "黎明核心" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- janna ---------- */
-  "janna": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 52.41, pr: 37.86, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 52.18, pr: 25.47 },
-        { order: ["E","Q","W"], wr: 53.19, pr: 13.77 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "班德尔玻璃镜", pr: null, wr: null },
-      { id: 64, name: "仙女护符", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "禁忌雕像", pr: null, wr: null },
-    ],
-    boots: [
       { id: 64, name: "明朗之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "铁板靴", pr: null, wr: null },
     ],
     core: [
-      { items: [{ id: 64, name: "月石再生器" },{ id: 64, name: "耳语头环" },{ id: 64, name: "炽热香炉" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "视界专注" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "月石再生器" },{ id: 64, name: "耳语头环" },{ id: 64, name: "救赎" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "裂隙制造者" },{ id: 64, name: "振奋盔甲" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "裂隙制造者" },{ id: 64, name: "星界驱驰" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "裂隙制造者" },{ id: 64, name: "星界驱驰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -3706,31 +3633,104 @@ const BUILDS = {
     },
   },
 
-  /* ---------- rumble ---------- */
-  "rumble": {
+  /* ---------- jinx ---------- */
+  "jinx": {
     skill: {
-      main: { order: ["Q","E","W"], wr: 52.97, pr: 39.4, label: "最常见加点" },
+      main: { order: ["Q","E","W"], wr: 52.32, pr: 36.48, label: "最常见加点" },
       alternates: [
-        { order: ["Q","W","E"], wr: 52.78, pr: 26.2 },
-        { order: ["E","Q","W"], wr: 52.51, pr: 12.33 },
+        { order: ["Q","W","E"], wr: 52.8, pr: 29.38 },
+        { order: ["E","Q","W"], wr: 51.94, pr: 11.86 },
       ],
     },
     starting: [
-      { id: 64, name: "无用大棒", pr: null, wr: null },
-      { id: 64, name: "幽魂面具", pr: null, wr: null },
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "守护者法球", pr: null, wr: null },
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
+      { id: 64, name: "暴风之剑", pr: null, wr: null },
+      { id: 64, name: "短剑", pr: null, wr: null },
+      { id: 64, name: "吸血鬼节杖", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "十字镐", pr: null, wr: null },
     ],
     boots: [
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
     ],
     core: [
-      { items: [{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "残疫" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "卢安娜的飓风" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "育恩塔尔荒野箭" },{ id: 64, name: "卢安娜的飓风" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "卢安娜的飓风" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- janna ---------- */
+  "janna": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 52.41, pr: 37.86, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 52.18, pr: 25.47 },
+        { order: ["E","Q","W"], wr: 53.19, pr: 13.77 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "班德尔玻璃镜", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "禁忌雕像", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "铁板靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "月石再生器" },{ id: 64, name: "耳语头环" },{ id: 64, name: "炽热香炉" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "视界专注" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "月石再生器" },{ id: 64, name: "耳语头环" },{ id: 64, name: "救赎" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- yunara ---------- */
+  "yunara": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 52.05, pr: 38.98, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 51.85, pr: 26.52 },
+        { order: ["E","Q","W"], wr: 51.31, pr: 12.03 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "暴风之剑", pr: null, wr: null },
+      { id: 64, name: "狂热", pr: null, wr: null },
+      { id: 64, name: "短剑", pr: null, wr: null },
+      { id: 64, name: "吸血鬼节杖", pr: null, wr: null },
+      { id: 64, name: "缚炉之斧", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "育恩塔尔荒野箭" },{ id: 64, name: "卢安娜的飓风" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "卢安娜的飓风" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "海妖杀手" },{ id: 64, name: "卢安娜的飓风" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -3780,6 +3780,42 @@ const BUILDS = {
     },
   },
 
+  /* ---------- rumble ---------- */
+  "rumble": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 52.97, pr: 39.4, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 52.78, pr: 26.2 },
+        { order: ["E","Q","W"], wr: 52.51, pr: 12.33 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "幽魂面具", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
+      { id: 64, name: "守护者法球", pr: null, wr: null },
+      { id: 64, name: "无用大棒", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "残疫" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
   /* ---------- ashe ---------- */
   "ashe": {
     skill: {
@@ -3816,42 +3852,6 @@ const BUILDS = {
     },
   },
 
-  /* ---------- yunara ---------- */
-  "yunara": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 52.05, pr: 38.98, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 51.85, pr: 26.52 },
-        { order: ["E","Q","W"], wr: 51.31, pr: 12.03 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "暴风之剑", pr: null, wr: null },
-      { id: 64, name: "狂热", pr: null, wr: null },
-      { id: 64, name: "短剑", pr: null, wr: null },
-      { id: 64, name: "吸血鬼节杖", pr: null, wr: null },
-      { id: 64, name: "缚炉之斧", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "育恩塔尔荒野箭" },{ id: 64, name: "卢安娜的飓风" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "卢安娜的飓风" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "海妖杀手" },{ id: 64, name: "卢安娜的飓风" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
   /* ---------- twitch ---------- */
   "twitch": {
     skill: {
@@ -3869,9 +3869,9 @@ const BUILDS = {
       { id: 64, name: "暴风之剑", pr: null, wr: null },
     ],
     boots: [
-      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
       { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "收集者" },{ id: 64, name: "卢安娜的飓风" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
@@ -3924,42 +3924,6 @@ const BUILDS = {
     },
   },
 
-  /* ---------- talon ---------- */
-  "talon": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 49.85, pr: 33.75, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 50.03, pr: 25.56 },
-        { order: ["W","Q","E"], wr: 51.36, pr: 17.48 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "锯齿短匕", pr: null, wr: null },
-      { id: 64, name: "守护者之刃", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "守护者之刃", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "公理圆弧" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "公理圆弧" },{ id: 64, name: "收集者" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "公理圆弧" },{ id: 64, name: "赛瑞尔达的怨恨" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
   /* ---------- zyra ---------- */
   "zyra": {
     skill: {
@@ -3973,12 +3937,12 @@ const BUILDS = {
       { id: 64, name: "遗失的章节", pr: null, wr: null },
       { id: 64, name: "命定灰烬", pr: null, wr: null },
       { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "复用型药水", pr: null, wr: null },
-      { id: 64, name: "遗失的章节", pr: null, wr: null },
+      { id: 64, name: "蓝水晶", pr: null, wr: null },
+      { id: 64, name: "命定灰烬", pr: null, wr: null },
     ],
     boots: [
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
       { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
       { id: 64, name: "狂战士胫甲", pr: null, wr: null },
     ],
     core: [
@@ -4021,6 +3985,42 @@ const BUILDS = {
       { items: [{ id: 64, name: "破败王者之刃" },{ id: 64, name: "焚天" },{ id: 64, name: "死亡之舞" }], pr: null, wr: null },
       { items: [{ id: 64, name: "焚天" },{ id: 64, name: "破败王者之刃" },{ id: 64, name: "死亡之舞" }], pr: null, wr: null },
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "破败王者之刃" },{ id: 64, name: "焚天" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- talon ---------- */
+  "talon": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 49.85, pr: 33.75, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 50.03, pr: 25.56 },
+        { order: ["W","Q","E"], wr: 51.36, pr: 17.48 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "锯齿短匕", pr: null, wr: null },
+      { id: 64, name: "守护者之刃", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "守护者之刃", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "公理圆弧" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "公理圆弧" },{ id: 64, name: "收集者" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "公理圆弧" },{ id: 64, name: "赛瑞尔达的怨恨" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -4122,8 +4122,8 @@ const BUILDS = {
     ],
     boots: [
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "水银之靴", pr: null, wr: null },
       { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "收集者" },{ id: 64, name: "疾射火炮" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
@@ -4153,18 +4153,90 @@ const BUILDS = {
       { id: 64, name: "巨人腰带", pr: null, wr: null },
       { id: 64, name: "红水晶", pr: null, wr: null },
       { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "锯齿短匕", pr: null, wr: null },
-      { id: 64, name: "守护者之刃", pr: null, wr: null },
+      { id: 64, name: "十字镐", pr: null, wr: null },
+      { id: 64, name: "考尔菲德的战锤", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "公理圆弧" }], pr: null, wr: null },
       { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "公理圆弧" },{ id: 64, name: "收集者" }], pr: null, wr: null },
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- chogath ---------- */
+  "chogath": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 47.94, pr: 37.58, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 47.96, pr: 28.04 },
+        { order: ["E","Q","W"], wr: 47.84, pr: 12.44 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "巨人腰带", pr: null, wr: null },
+      { id: 64, name: "红水晶", pr: null, wr: null },
+      { id: 64, name: "布甲", pr: null, wr: null },
+      { id: 64, name: "锁子甲", pr: null, wr: null },
+      { id: 64, name: "红水晶", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "铁板靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "荆棘之甲" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- heimerdinger ---------- */
+  "heimerdinger": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 50.65, pr: 36.77, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 50.86, pr: 29.1 },
+        { order: ["E","Q","W"], wr: 50.11, pr: 11.82 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "无用大棒", pr: null, wr: null },
+      { id: 64, name: "遗失的章节", pr: null, wr: null },
+      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
+      { id: 64, name: "复用型药水", pr: null, wr: null },
+      { id: 64, name: "遗失的章节", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "瑞莱的冰晶节杖" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "瑞莱的冰晶节杖" },{ id: 64, name: "兰德里的折磨" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -4193,51 +4265,14 @@ const BUILDS = {
       { id: 64, name: "红水晶", pr: null, wr: null },
     ],
     boots: [
-      { id: 64, name: "铁板靴", pr: null, wr: null },
       { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "铁板靴", pr: null, wr: null },
       { id: 64, name: "水银之靴", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "凛冬之临" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "振奋盔甲" }], pr: null, wr: null },
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "凛冬之临" },{ id: 64, name: "振奋盔甲" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- chogath ---------- */
-  "chogath": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 47.94, pr: 37.58, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 47.96, pr: 28.04 },
-        { order: ["E","Q","W"], wr: 47.84, pr: 12.44 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "巨人腰带", pr: null, wr: null },
-      { id: 64, name: "红水晶", pr: null, wr: null },
-      { id: 64, name: "布甲", pr: null, wr: null },
-      { id: 64, name: "锁子甲", pr: null, wr: null },
-      { id: 64, name: "巨人腰带", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "铁板靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "荆棘之甲" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -4259,10 +4294,10 @@ const BUILDS = {
       ],
     },
     starting: [
-      { id: 64, name: "布甲", pr: null, wr: null },
-      { id: 64, name: "锁子甲", pr: null, wr: null },
       { id: 64, name: "增幅典籍", pr: null, wr: null },
       { id: 64, name: "守护者法球", pr: null, wr: null },
+      { id: 64, name: "布甲", pr: null, wr: null },
+      { id: 64, name: "锁子甲", pr: null, wr: null },
       { id: 64, name: "无用大棒", pr: null, wr: null },
     ],
     boots: [
@@ -4285,42 +4320,6 @@ const BUILDS = {
     },
   },
 
-  /* ---------- heimerdinger ---------- */
-  "heimerdinger": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 50.65, pr: 36.77, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 50.86, pr: 29.1 },
-        { order: ["E","Q","W"], wr: 50.11, pr: 11.82 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "无用大棒", pr: null, wr: null },
-      { id: 64, name: "遗失的章节", pr: null, wr: null },
-      { id: 64, name: "命定灰烬", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "瑞莱的冰晶节杖" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "瑞莱的冰晶节杖" },{ id: 64, name: "兰德里的折磨" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
   /* ---------- ivern ---------- */
   "ivern": {
     skill: {
@@ -4331,11 +4330,11 @@ const BUILDS = {
       ],
     },
     starting: [
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "班德尔玻璃镜", pr: null, wr: null },
       { id: 64, name: "仙女护符", pr: null, wr: null },
       { id: 64, name: "女神之泪", pr: null, wr: null },
       { id: 64, name: "禁忌雕像", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "班德尔玻璃镜", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "明朗之靴", pr: null, wr: null },
@@ -4441,9 +4440,9 @@ const BUILDS = {
       ],
     },
     starting: [
-      { id: 64, name: "暴风之剑", pr: null, wr: null },
       { id: 64, name: "长剑", pr: null, wr: null },
       { id: 64, name: "守护者之刃", pr: null, wr: null },
+      { id: 64, name: "暴风之剑", pr: null, wr: null },
       { id: 64, name: "长剑", pr: null, wr: null },
       { id: 64, name: "十字镐", pr: null, wr: null },
     ],
@@ -4503,80 +4502,6 @@ const BUILDS = {
     },
   },
 
-  /* ---------- pyke ---------- */
-  "pyke": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 48.58, pr: 39.75, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 48.33, pr: 25.56 },
-        { order: ["E","Q","W"], wr: 48.32, pr: 12.35 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "残暴之力", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "锯齿短匕", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "十字镐", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "残暴之力", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "锯齿短匕", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "十字镐", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "公理圆弧" },{ id: 64, name: "收集者" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "公理圆弧" },{ id: 64, name: "电震涡流剑" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "公理圆弧" },{ id: 64, name: "夜之锋刃" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- renata ---------- */
-  "renata": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 53.37, pr: 34.77, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 53.38, pr: 23.61 },
-        { order: ["E","Q","W"], wr: 53.68, pr: 14.15 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "班德尔玻璃镜", pr: null, wr: null },
-      { id: 64, name: "红水晶", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "禁忌雕像", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "帝国指令" },{ id: 64, name: "舒瑞娅的战歌" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "帝国指令" },{ id: 64, name: "救赎" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "帝国指令" },{ id: 64, name: "残疫" },{ id: 64, name: "舒瑞娅的战歌" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
   /* ---------- aatrox ---------- */
   "aatrox": {
     skill: {
@@ -4613,212 +4538,67 @@ const BUILDS = {
     },
   },
 
-  /* ---------- samira ---------- */
-  "samira": {
+  /* ---------- pyke ---------- */
+  "pyke": {
     skill: {
-      main: { order: ["Q","E","W"], wr: 47.12, pr: 39.83, label: "最常见加点" },
+      main: { order: ["Q","E","W"], wr: 48.58, pr: 39.75, label: "最常见加点" },
       alternates: [
-        { order: ["Q","W","E"], wr: 46.7, pr: 25.21 },
-        { order: ["E","Q","W"], wr: 46.61, pr: 12.35 },
+        { order: ["Q","W","E"], wr: 48.33, pr: 25.56 },
+        { order: ["E","Q","W"], wr: 48.32, pr: 12.35 },
       ],
     },
     starting: [
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "考尔菲德的战锤", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "十字镐", pr: null, wr: null },
-      { id: 64, name: "守护者之刃", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "铁板靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "凡性的提醒" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- karma ---------- */
-  "karma": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 48.14, pr: 39.44, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 47.87, pr: 25.25 },
-        { order: ["E","Q","W"], wr: 48.47, pr: 13.06 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "班德尔玻璃镜", pr: null, wr: null },
-      { id: 64, name: "红水晶", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "禁忌雕像", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "残疫" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- taliyah ---------- */
-  "taliyah": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 48.01, pr: 40.82, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 47.47, pr: 24.9 },
-        { order: ["E","Q","W"], wr: 47.21, pr: 12.32 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "守护者法球", pr: null, wr: null },
-      { id: 64, name: "遗失的章节", pr: null, wr: null },
-      { id: 64, name: "无用大棒", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "风暴狂涌" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- nilah ---------- */
-  "nilah": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 52.92, pr: 39.95, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 52.36, pr: 25.4 },
-        { order: ["E","Q","W"], wr: 52.45, pr: 12.26 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "守护者之刃", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "十字镐", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "纳沃利烁刃" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "纳沃利烁刃" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- milio ---------- */
-  "milio": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 49.87, pr: 35.62, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 49.99, pr: 26.85 },
-        { order: ["E","Q","W"], wr: 50.03, pr: 11.78 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "班德尔玻璃镜", pr: null, wr: null },
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "禁忌雕像", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "月石再生器" },{ id: 64, name: "耳语头环" },{ id: 64, name: "炽热香炉" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "风暴狂涌" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- leesin ---------- */
-  "leesin": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 44.17, pr: 38.77, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 44.27, pr: 26.92 },
-        { order: ["E","Q","W"], wr: 43.99, pr: 12.18 },
-      ],
-    },
-    starting: [
+      { id: 64, name: "残暴之力", pr: null, wr: null },
       { id: 64, name: "长剑", pr: null, wr: null },
       { id: 64, name: "锯齿短匕", pr: null, wr: null },
-      { id: 64, name: "守护者之刃", pr: null, wr: null },
       { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "守护者之刃", pr: null, wr: null },
+      { id: 64, name: "十字镐", pr: null, wr: null },
     ],
     boots: [
-      { id: 64, name: "水银之靴", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
     ],
     core: [
-      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "星蚀" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "死亡之舞" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "星蚀" },{ id: 64, name: "死亡之舞" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "公理圆弧" },{ id: 64, name: "收集者" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "公理圆弧" },{ id: 64, name: "电震涡流剑" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "公理圆弧" },{ id: 64, name: "夜之锋刃" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- renata ---------- */
+  "renata": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 53.37, pr: 34.77, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 53.38, pr: 23.61 },
+        { order: ["E","Q","W"], wr: 53.68, pr: 14.15 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "班德尔玻璃镜", pr: null, wr: null },
+      { id: 64, name: "仙女护符", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "禁忌雕像", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "帝国指令" },{ id: 64, name: "舒瑞娅的战歌" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "帝国指令" },{ id: 64, name: "救赎" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "帝国指令" },{ id: 64, name: "残疫" },{ id: 64, name: "舒瑞娅的战歌" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -4866,30 +4646,102 @@ const BUILDS = {
     },
   },
 
-  /* ---------- orianna ---------- */
-  "orianna": {
+  /* ---------- samira ---------- */
+  "samira": {
     skill: {
-      main: { order: ["Q","E","W"], wr: 49.33, pr: 35.64, label: "最常见加点" },
+      main: { order: ["Q","E","W"], wr: 47.12, pr: 39.83, label: "最常见加点" },
       alternates: [
-        { order: ["Q","W","E"], wr: 49.83, pr: 29.16 },
-        { order: ["E","Q","W"], wr: 49.03, pr: 11.79 },
+        { order: ["Q","W","E"], wr: 46.7, pr: 25.21 },
+        { order: ["E","Q","W"], wr: 46.61, pr: 12.35 },
       ],
     },
     starting: [
-      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
-      { id: 64, name: "无用大棒", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "考尔菲德的战锤", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "十字镐", pr: null, wr: null },
+      { id: 64, name: "守护者之刃", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "铁板靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "凡性的提醒" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- nilah ---------- */
+  "nilah": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 52.92, pr: 39.95, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 52.36, pr: 25.4 },
+        { order: ["E","Q","W"], wr: 52.45, pr: 12.26 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "守护者之刃", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "考尔菲德的战锤", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "纳沃利烁刃" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "收集者" },{ id: 64, name: "纳沃利烁刃" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- taliyah ---------- */
+  "taliyah": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 48.01, pr: 40.82, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 47.47, pr: 24.9 },
+        { order: ["E","Q","W"], wr: 47.21, pr: 12.32 },
+      ],
+    },
+    starting: [
       { id: 64, name: "增幅典籍", pr: null, wr: null },
       { id: 64, name: "守护者法球", pr: null, wr: null },
       { id: 64, name: "遗失的章节", pr: null, wr: null },
+      { id: 64, name: "无用大棒", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "法师之靴", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "黯炎火炬" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
       { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "风暴狂涌" }], pr: null, wr: null },
     ],
     runes: {
@@ -4902,67 +4754,32 @@ const BUILDS = {
     },
   },
 
-  /* ---------- briar ---------- */
-  "briar": {
+  /* ---------- milio ---------- */
+  "milio": {
     skill: {
-      main: { order: ["Q","E","W"], wr: 52.21, pr: 33.87, label: "最常见加点" },
+      main: { order: ["Q","E","W"], wr: 49.87, pr: 35.62, label: "最常见加点" },
       alternates: [
-        { order: ["Q","W","E"], wr: 52.13, pr: 23.92 },
-        { order: ["W","Q","E"], wr: 54.02, pr: 17.7 },
+        { order: ["Q","W","E"], wr: 49.99, pr: 26.85 },
+        { order: ["E","Q","W"], wr: 50.03, pr: 11.78 },
       ],
     },
     starting: [
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "十字镐", pr: null, wr: null },
-      { id: 64, name: "考尔菲德的战锤", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "十字镐", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "死亡之舞" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- annie ---------- */
-  "annie": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 50.59, pr: 36.29, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 51.02, pr: 28.33 },
-        { order: ["E","Q","W"], wr: 50.49, pr: 11.85 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "遗失的章节", pr: null, wr: null },
-      { id: 64, name: "无用大棒", pr: null, wr: null },
-      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
-      { id: 64, name: "爆裂魔杖", pr: null, wr: null },
       { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "班德尔玻璃镜", pr: null, wr: null },
+      { id: 64, name: "仙女护符", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "禁忌雕像", pr: null, wr: null },
     ],
     boots: [
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
       { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "法师之靴", pr: null, wr: null },
     ],
     core: [
-      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "瑞莱的冰晶节杖" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "风暴狂涌" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "月石再生器" },{ id: 64, name: "耳语头环" },{ id: 64, name: "炽热香炉" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "风暴狂涌" },{ id: 64, name: "影焰" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -4999,6 +4816,150 @@ const BUILDS = {
       { items: [{ id: 64, name: "收集者" },{ id: 64, name: "纳沃利烁刃" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
       { items: [{ id: 64, name: "育恩塔尔荒野箭" },{ id: 64, name: "纳沃利烁刃" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
       { items: [{ id: 64, name: "收集者" },{ id: 64, name: "纳沃利烁刃" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- karma ---------- */
+  "karma": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 48.14, pr: 39.44, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 47.87, pr: 25.25 },
+        { order: ["E","Q","W"], wr: 48.47, pr: 13.06 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "班德尔玻璃镜", pr: null, wr: null },
+      { id: 64, name: "红水晶", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "禁忌雕像", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "残疫" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- leesin ---------- */
+  "leesin": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 44.17, pr: 38.77, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 44.27, pr: 26.92 },
+        { order: ["E","Q","W"], wr: 43.99, pr: 12.18 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "锯齿短匕", pr: null, wr: null },
+      { id: 64, name: "守护者之刃", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "守护者之刃", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "星蚀" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "死亡之舞" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "星蚀" },{ id: 64, name: "死亡之舞" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- orianna ---------- */
+  "orianna": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 49.33, pr: 35.64, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 49.83, pr: 29.16 },
+        { order: ["E","Q","W"], wr: 49.03, pr: 11.79 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
+      { id: 64, name: "守护者法球", pr: null, wr: null },
+      { id: 64, name: "无用大棒", pr: null, wr: null },
+      { id: 64, name: "遗失的章节", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "风暴狂涌" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- annie ---------- */
+  "annie": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 50.59, pr: 36.29, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 51.02, pr: 28.33 },
+        { order: ["E","Q","W"], wr: 50.49, pr: 11.85 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "遗失的章节", pr: null, wr: null },
+      { id: 64, name: "无用大棒", pr: null, wr: null },
+      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
+      { id: 64, name: "爆裂魔杖", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "瑞莱的冰晶节杖" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "风暴狂涌" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -5047,31 +5008,31 @@ const BUILDS = {
     },
   },
 
-  /* ---------- mordekaiser ---------- */
-  "mordekaiser": {
+  /* ---------- briar ---------- */
+  "briar": {
     skill: {
-      main: { order: ["Q","E","W"], wr: 48.4, pr: 39.26, label: "最常见加点" },
+      main: { order: ["Q","E","W"], wr: 52.21, pr: 33.87, label: "最常见加点" },
       alternates: [
-        { order: ["Q","W","E"], wr: 48.24, pr: 26.63 },
-        { order: ["E","Q","W"], wr: 47.83, pr: 12.07 },
+        { order: ["Q","W","E"], wr: 52.13, pr: 23.92 },
+        { order: ["W","Q","E"], wr: 54.02, pr: 17.7 },
       ],
     },
     starting: [
-      { id: 64, name: "布甲", pr: null, wr: null },
-      { id: 64, name: "锁子甲", pr: null, wr: null },
-      { id: 64, name: "巨人腰带", pr: null, wr: null },
-      { id: 64, name: "红水晶", pr: null, wr: null },
-      { id: 64, name: "幽魂面具", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "十字镐", pr: null, wr: null },
+      { id: 64, name: "考尔菲德的战锤", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "十字镐", pr: null, wr: null },
     ],
     boots: [
-      { id: 64, name: "水银之靴", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
     ],
     core: [
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "振奋盔甲" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "裂隙制造者" },{ id: 64, name: "振奋盔甲" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "裂隙制造者" },{ id: 64, name: "瑞莱的冰晶节杖" },{ id: 64, name: "兰德里的折磨" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "死亡之舞" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -5129,11 +5090,11 @@ const BUILDS = {
       ],
     },
     starting: [
-      { id: 64, name: "爆裂魔杖", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
       { id: 64, name: "短剑", pr: null, wr: null },
       { id: 64, name: "吸血鬼节杖", pr: null, wr: null },
       { id: 64, name: "无用大棒", pr: null, wr: null },
+      { id: 64, name: "命定灰烬", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "法师之靴", pr: null, wr: null },
@@ -5144,6 +5105,42 @@ const BUILDS = {
       { items: [{ id: 64, name: "破败王者之刃" },{ id: 64, name: "鬼索的狂暴之刃" },{ id: 64, name: "卢安娜的飓风" }], pr: null, wr: null },
       { items: [{ id: 64, name: "破败王者之刃" },{ id: 64, name: "卢安娜的飓风" },{ id: 64, name: "鬼索的狂暴之刃" }], pr: null, wr: null },
       { items: [{ id: 64, name: "鬼索的狂暴之刃" },{ id: 64, name: "破败王者之刃" },{ id: 64, name: "卢安娜的飓风" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- mordekaiser ---------- */
+  "mordekaiser": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 48.4, pr: 39.26, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 48.24, pr: 26.63 },
+        { order: ["E","Q","W"], wr: 47.83, pr: 12.07 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "布甲", pr: null, wr: null },
+      { id: 64, name: "锁子甲", pr: null, wr: null },
+      { id: 64, name: "巨人腰带", pr: null, wr: null },
+      { id: 64, name: "红水晶", pr: null, wr: null },
+      { id: 64, name: "幽魂面具", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "法师之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "振奋盔甲" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "裂隙制造者" },{ id: 64, name: "振奋盔甲" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "裂隙制造者" },{ id: 64, name: "瑞莱的冰晶节杖" },{ id: 64, name: "兰德里的折磨" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -5169,7 +5166,7 @@ const BUILDS = {
       { id: 64, name: "锁子甲", pr: null, wr: null },
       { id: 64, name: "巨人腰带", pr: null, wr: null },
       { id: 64, name: "红水晶", pr: null, wr: null },
-      { id: 64, name: "生命药水", pr: null, wr: null },
+      { id: 64, name: "巨人腰带", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "铁板靴", pr: null, wr: null },
@@ -5203,14 +5200,14 @@ const BUILDS = {
     starting: [
       { id: 64, name: "长剑", pr: null, wr: null },
       { id: 64, name: "考尔菲德的战锤", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "守护者之刃", pr: null, wr: null },
       { id: 64, name: "布甲", pr: null, wr: null },
+      { id: 64, name: "锁子甲", pr: null, wr: null },
+      { id: 64, name: "提亚马特", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "狂战士胫甲", pr: null, wr: null },
-      { id: 64, name: "铁板靴", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "铁板靴", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "挺进破坏者" },{ id: 64, name: "幻影之舞" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
@@ -5244,14 +5241,50 @@ const BUILDS = {
       { id: 64, name: "晶体护腕", pr: null, wr: null },
     ],
     boots: [
-      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
       { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "巨型九头蛇" },{ id: 64, name: "霸王血铠" }], pr: null, wr: null },
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "巨型九头蛇" },{ id: 64, name: "焚天" }], pr: null, wr: null },
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "巨型九头蛇" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- vex ---------- */
+  "vex": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 50.74, pr: 38.04, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 50.96, pr: 28.61 },
+        { order: ["E","Q","W"], wr: 50.34, pr: 11.88 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
+      { id: 64, name: "无用大棒", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
+      { id: 64, name: "守护者法球", pr: null, wr: null },
+      { id: 64, name: "遗失的章节", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "风暴狂涌" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "风暴狂涌" },{ id: 64, name: "影焰" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -5274,9 +5307,9 @@ const BUILDS = {
     },
     starting: [
       { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "锯齿短匕", pr: null, wr: null },
       { id: 64, name: "守护者之刃", pr: null, wr: null },
       { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "锯齿短匕", pr: null, wr: null },
       { id: 64, name: "守护者之刃", pr: null, wr: null },
     ],
     boots: [
@@ -5288,6 +5321,42 @@ const BUILDS = {
       { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "收集者" },{ id: 64, name: "公理圆弧" }], pr: null, wr: null },
       { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "公理圆弧" },{ id: 64, name: "赛瑞尔达的怨恨" }], pr: null, wr: null },
       { items: [{ id: 64, name: "狂妄" },{ id: 64, name: "公理圆弧" },{ id: 64, name: "收集者" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- ornn ---------- */
+  "ornn": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 50.95, pr: 36.26, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 51.22, pr: 27.41 },
+        { order: ["W","Q","E"], wr: 51.4, pr: 12.48 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "布甲", pr: null, wr: null },
+      { id: 64, name: "锁子甲", pr: null, wr: null },
+      { id: 64, name: "布甲", pr: null, wr: null },
+      { id: 64, name: "锁子甲", pr: null, wr: null },
+      { id: 64, name: "棘刺背心", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "铁板靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "荆棘之甲" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -5335,78 +5404,6 @@ const BUILDS = {
     },
   },
 
-  /* ---------- ornn ---------- */
-  "ornn": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 50.95, pr: 36.26, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 51.22, pr: 27.41 },
-        { order: ["W","Q","E"], wr: 51.4, pr: 12.48 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "布甲", pr: null, wr: null },
-      { id: 64, name: "锁子甲", pr: null, wr: null },
-      { id: 64, name: "红水晶", pr: null, wr: null },
-      { id: 64, name: "锁子甲", pr: null, wr: null },
-      { id: 64, name: "布甲", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "铁板靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "荆棘之甲" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- vex ---------- */
-  "vex": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 50.74, pr: 38.04, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 50.96, pr: 28.61 },
-        { order: ["E","Q","W"], wr: 50.34, pr: 11.88 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "无用大棒", pr: null, wr: null },
-      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "守护者法球", pr: null, wr: null },
-      { id: 64, name: "遗失的章节", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "风暴狂涌" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "风暴狂涌" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
   /* ---------- warwick ---------- */
   "warwick": {
     skill: {
@@ -5424,50 +5421,14 @@ const BUILDS = {
       { id: 64, name: "提亚马特", pr: null, wr: null },
     ],
     boots: [
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
       { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
       { id: 64, name: "水银之靴", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "破败王者之刃" },{ id: 64, name: "振奋盔甲" }], pr: null, wr: null },
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "焚天" },{ id: 64, name: "破败王者之刃" }], pr: null, wr: null },
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "破败王者之刃" },{ id: 64, name: "焚天" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- lissandra ---------- */
-  "lissandra": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 48.41, pr: 36.24, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 48.8, pr: 29.69 },
-        { order: ["E","Q","W"], wr: 48.25, pr: 11.91 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "守护者法球", pr: null, wr: null },
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
-      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "中娅沙漏" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "影焰" },{ id: 64, name: "中娅沙漏" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -5504,6 +5465,42 @@ const BUILDS = {
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "荆棘之甲" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- lissandra ---------- */
+  "lissandra": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 48.41, pr: 36.24, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 48.8, pr: 29.69 },
+        { order: ["E","Q","W"], wr: 48.25, pr: 11.91 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
+      { id: 64, name: "守护者法球", pr: null, wr: null },
+      { id: 64, name: "无用大棒", pr: null, wr: null },
+      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "中娅沙漏" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "影焰" },{ id: 64, name: "中娅沙漏" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -5562,11 +5559,11 @@ const BUILDS = {
       ],
     },
     starting: [
-      { id: 64, name: "幽魂面具", pr: null, wr: null },
       { id: 64, name: "无用大棒", pr: null, wr: null },
+      { id: 64, name: "幽魂面具", pr: null, wr: null },
+      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
       { id: 64, name: "复用型药水", pr: null, wr: null },
       { id: 64, name: "遗失的章节", pr: null, wr: null },
-      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "法师之靴", pr: null, wr: null },
@@ -5638,7 +5635,7 @@ const BUILDS = {
       { id: 64, name: "短剑", pr: null, wr: null },
       { id: 64, name: "短剑", pr: null, wr: null },
       { id: 64, name: "吸血鬼节杖", pr: null, wr: null },
-      { id: 64, name: "短剑", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "狂战士胫甲", pr: null, wr: null },
@@ -5649,42 +5646,6 @@ const BUILDS = {
       { items: [{ id: 64, name: "破败王者之刃" },{ id: 64, name: "鬼索的狂暴之刃" },{ id: 64, name: "卢安娜的飓风" }], pr: null, wr: null },
       { items: [{ id: 64, name: "破败王者之刃" },{ id: 64, name: "卢安娜的飓风" },{ id: 64, name: "鬼索的狂暴之刃" }], pr: null, wr: null },
       { items: [{ id: 64, name: "破败王者之刃" },{ id: 64, name: "卢安娜的飓风" },{ id: 64, name: "界弓" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- locke ---------- */
-  "locke": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 46.29, pr: 40.28, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 46.3, pr: 24.98 },
-        { order: ["E","Q","W"], wr: 46.36, pr: 12.03 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "无用大棒", pr: null, wr: null },
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "守护者法球", pr: null, wr: null },
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "守护者法球", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "巫妖之祸" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "影焰" },{ id: 64, name: "巫妖之祸" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "风暴狂涌" },{ id: 64, name: "巫妖之祸" },{ id: 64, name: "影焰" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -5732,6 +5693,78 @@ const BUILDS = {
     },
   },
 
+  /* ---------- locke ---------- */
+  "locke": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 46.29, pr: 40.25, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 46.3, pr: 24.97 },
+        { order: ["E","Q","W"], wr: 46.37, pr: 12.05 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "无用大棒", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
+      { id: 64, name: "守护者法球", pr: null, wr: null },
+      { id: 64, name: "爆裂魔杖", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "巫妖之祸" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "影焰" },{ id: 64, name: "巫妖之祸" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "风暴狂涌" },{ id: 64, name: "巫妖之祸" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- zoe ---------- */
+  "zoe": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 46.99, pr: 39.72, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 46.66, pr: 25.34 },
+        { order: ["E","Q","W"], wr: 46.55, pr: 12.41 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
+      { id: 64, name: "守护者法球", pr: null, wr: null },
+      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
+      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
+      { id: 64, name: "遗失的章节", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "风暴狂涌" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "风暴狂涌" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
   /* ---------- reksai ---------- */
   "reksai": {
     skill: {
@@ -5744,9 +5777,9 @@ const BUILDS = {
     starting: [
       { id: 64, name: "巨人腰带", pr: null, wr: null },
       { id: 64, name: "红水晶", pr: null, wr: null },
-      { id: 64, name: "红水晶", pr: null, wr: null },
-      { id: 64, name: "守护者号角", pr: null, wr: null },
       { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "守护者之刃", pr: null, wr: null },
+      { id: 64, name: "红水晶", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "水银之靴", pr: null, wr: null },
@@ -5782,12 +5815,12 @@ const BUILDS = {
       { id: 64, name: "十字镐", pr: null, wr: null },
       { id: 64, name: "考尔菲德的战锤", pr: null, wr: null },
       { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "守护者之刃", pr: null, wr: null },
+      { id: 64, name: "提亚马特", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
       { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "焚天" },{ id: 64, name: "星蚀" },{ id: 64, name: "死亡之舞" }], pr: null, wr: null },
@@ -5840,42 +5873,6 @@ const BUILDS = {
     },
   },
 
-  /* ---------- zoe ---------- */
-  "zoe": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 46.99, pr: 39.72, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 46.66, pr: 25.34 },
-        { order: ["E","Q","W"], wr: 46.55, pr: 12.41 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "守护者法球", pr: null, wr: null },
-      { id: 64, name: "遗失的章节", pr: null, wr: null },
-      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
-      { id: 64, name: "复用型药水", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "风暴狂涌" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "风暴狂涌" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
   /* ---------- gnar ---------- */
   "gnar": {
     skill: {
@@ -5888,9 +5885,9 @@ const BUILDS = {
     starting: [
       { id: 64, name: "布甲", pr: null, wr: null },
       { id: 64, name: "锁子甲", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "考尔菲德的战锤", pr: null, wr: null },
       { id: 64, name: "巨人腰带", pr: null, wr: null },
+      { id: 64, name: "红水晶", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "铁板靴", pr: null, wr: null },
@@ -5929,14 +5926,50 @@ const BUILDS = {
       { id: 64, name: "长剑", pr: null, wr: null },
     ],
     boots: [
-      { id: 64, name: "水银之靴", pr: null, wr: null },
       { id: 64, name: "狂战士胫甲", pr: null, wr: null },
-      { id: 64, name: "铁板靴", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "收集者" },{ id: 64, name: "破败王者之刃" },{ id: 64, name: "无尽之刃" }], pr: null, wr: null },
       { items: [{ id: 64, name: "收集者" },{ id: 64, name: "无尽之刃" },{ id: 64, name: "多米尼克领主的致意" }], pr: null, wr: null },
       { items: [{ id: 64, name: "收集者" },{ id: 64, name: "破败王者之刃" },{ id: 64, name: "卢安娜的飓风" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- azir ---------- */
+  "azir": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 47.77, pr: 33.64, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 47.94, pr: 25.78 },
+        { order: ["W","Q","E"], wr: 49.28, pr: 17.61 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
+      { id: 64, name: "守护者法球", pr: null, wr: null },
+      { id: 64, name: "无用大棒", pr: null, wr: null },
+      { id: 64, name: "反曲之弓", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "纳什之牙" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "纳什之牙" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "纳什之牙" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "瑞莱的冰晶节杖" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -5962,7 +5995,7 @@ const BUILDS = {
       { id: 64, name: "红水晶", pr: null, wr: null },
       { id: 64, name: "巨人腰带", pr: null, wr: null },
       { id: 64, name: "红水晶", pr: null, wr: null },
-      { id: 64, name: "晶体护腕", pr: null, wr: null },
+      { id: 64, name: "生命药水", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "水银之靴", pr: null, wr: null },
@@ -5973,42 +6006,6 @@ const BUILDS = {
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "裂隙制造者" }], pr: null, wr: null },
       { items: [{ id: 64, name: "风暴狂涌" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "璀璨回响" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- azir ---------- */
-  "azir": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 47.77, pr: 33.64, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 47.94, pr: 25.78 },
-        { order: ["W","Q","E"], wr: 49.28, pr: 17.61 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "守护者法球", pr: null, wr: null },
-      { id: 64, name: "反曲之弓", pr: null, wr: null },
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "荧尘", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "纳什之牙" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "纳什之牙" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "纳什之牙" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "瑞莱的冰晶节杖" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -6068,9 +6065,9 @@ const BUILDS = {
     starting: [
       { id: 64, name: "提亚马特", pr: null, wr: null },
       { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "考尔菲德的战锤", pr: null, wr: null },
-      { id: 64, name: "长剑", pr: null, wr: null },
       { id: 64, name: "守护者之刃", pr: null, wr: null },
+      { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "考尔菲德的战锤", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
@@ -6103,9 +6100,9 @@ const BUILDS = {
     },
     starting: [
       { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "锯齿短匕", pr: null, wr: null },
       { id: 64, name: "守护者之刃", pr: null, wr: null },
       { id: 64, name: "长剑", pr: null, wr: null },
+      { id: 64, name: "锯齿短匕", pr: null, wr: null },
       { id: 64, name: "守护者之刃", pr: null, wr: null },
     ],
     boots: [
@@ -6128,78 +6125,6 @@ const BUILDS = {
     },
   },
 
-  /* ---------- akali ---------- */
-  "akali": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 44.64, pr: 39.83, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 44.5, pr: 25.54 },
-        { order: ["E","Q","W"], wr: 44.36, pr: 12.31 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "无用大棒", pr: null, wr: null },
-      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "守护者法球", pr: null, wr: null },
-      { id: 64, name: "吸血鬼节杖", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "海克斯科技枪刃" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "海克斯科技火箭腰带" },{ id: 64, name: "风暴狂涌" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "海克斯科技火箭腰带" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- rakan ---------- */
-  "rakan": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 48.7, pr: 34.25, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 48.66, pr: 24.6 },
-        { order: ["W","Q","E"], wr: 49.14, pr: 12.42 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "布甲", pr: null, wr: null },
-      { id: 64, name: "锁子甲", pr: null, wr: null },
-      { id: 64, name: "红水晶", pr: null, wr: null },
-      { id: 64, name: "守护者号角", pr: null, wr: null },
-      { id: 64, name: "红水晶", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "凛冬之临" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
   /* ---------- urgot ---------- */
   "urgot": {
     skill: {
@@ -6210,11 +6135,11 @@ const BUILDS = {
       ],
     },
     starting: [
-      { id: 64, name: "巨人腰带", pr: null, wr: null },
-      { id: 64, name: "红水晶", pr: null, wr: null },
       { id: 64, name: "长剑", pr: null, wr: null },
       { id: 64, name: "考尔菲德的战锤", pr: null, wr: null },
       { id: 64, name: "巨人腰带", pr: null, wr: null },
+      { id: 64, name: "红水晶", pr: null, wr: null },
+      { id: 64, name: "提亚马特", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "水银之靴", pr: null, wr: null },
@@ -6250,7 +6175,7 @@ const BUILDS = {
       { id: 64, name: "锁子甲", pr: null, wr: null },
       { id: 64, name: "红水晶", pr: null, wr: null },
       { id: 64, name: "守护者号角", pr: null, wr: null },
-      { id: 64, name: "锁子甲", pr: null, wr: null },
+      { id: 64, name: "布甲", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
@@ -6272,6 +6197,79 @@ const BUILDS = {
     },
   },
 
+  /* ---------- rakan ---------- */
+  "rakan": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 48.7, pr: 34.25, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 48.66, pr: 24.6 },
+        { order: ["W","Q","E"], wr: 49.14, pr: 12.42 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "布甲", pr: null, wr: null },
+      { id: 64, name: "锁子甲", pr: null, wr: null },
+      { id: 64, name: "红水晶", pr: null, wr: null },
+      { id: 64, name: "守护者号角", pr: null, wr: null },
+      { id: 64, name: "红水晶", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "铁板靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "凛冬之临" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "狂徒铠甲" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- akali ---------- */
+  "akali": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 44.64, pr: 39.83, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 44.5, pr: 25.54 },
+        { order: ["E","Q","W"], wr: 44.36, pr: 12.31 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "无用大棒", pr: null, wr: null },
+      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
+      { id: 64, name: "守护者法球", pr: null, wr: null },
+      { id: 64, name: "以太精魂", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "海克斯科技枪刃" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "海克斯科技火箭腰带" },{ id: 64, name: "风暴狂涌" },{ id: 64, name: "影焰" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "海克斯科技火箭腰带" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
   /* ---------- elise ---------- */
   "elise": {
     skill: {
@@ -6282,11 +6280,11 @@ const BUILDS = {
       ],
     },
     starting: [
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "守护者法球", pr: null, wr: null },
       { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
       { id: 64, name: "无用大棒", pr: null, wr: null },
-      { id: 64, name: "复用型药水", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
+      { id: 64, name: "守护者法球", pr: null, wr: null },
+      { id: 64, name: "以太精魂", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "法师之靴", pr: null, wr: null },
@@ -6318,16 +6316,16 @@ const BUILDS = {
       ],
     },
     starting: [
+      { id: 64, name: "遗失的章节", pr: null, wr: null },
+      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
       { id: 64, name: "增幅典籍", pr: null, wr: null },
       { id: 64, name: "守护者法球", pr: null, wr: null },
-      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
-      { id: 64, name: "遗失的章节", pr: null, wr: null },
       { id: 64, name: "无用大棒", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
@@ -6358,12 +6356,12 @@ const BUILDS = {
       { id: 64, name: "禁忌雕像", pr: null, wr: null },
       { id: 64, name: "增幅典籍", pr: null, wr: null },
       { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
-      { id: 64, name: "爆裂魔杖", pr: null, wr: null },
+      { id: 64, name: "无用大棒", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "卢登的回声" },{ id: 64, name: "巫妖之祸" },{ id: 64, name: "纳什之牙" }], pr: null, wr: null },
@@ -6392,9 +6390,9 @@ const BUILDS = {
     starting: [
       { id: 64, name: "短剑", pr: null, wr: null },
       { id: 64, name: "吸血鬼节杖", pr: null, wr: null },
+      { id: 64, name: "暴风之剑", pr: null, wr: null },
       { id: 64, name: "锯齿短匕", pr: null, wr: null },
       { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "考尔菲德的战锤", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "狂战士胫甲", pr: null, wr: null },
@@ -6430,7 +6428,7 @@ const BUILDS = {
       { id: 64, name: "吸血鬼节杖", pr: null, wr: null },
       { id: 64, name: "锯齿短匕", pr: null, wr: null },
       { id: 64, name: "长剑", pr: null, wr: null },
-      { id: 64, name: "考尔菲德的战锤", pr: null, wr: null },
+      { id: 64, name: "十字镐", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "狂战士胫甲", pr: null, wr: null },
@@ -6571,9 +6569,9 @@ const BUILDS = {
       ],
     },
     starting: [
-      { id: 64, name: "遗失的章节", pr: null, wr: null },
       { id: 64, name: "命定灰烬", pr: null, wr: null },
       { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "遗失的章节", pr: null, wr: null },
       { id: 64, name: "复用型药水", pr: null, wr: null },
       { id: 64, name: "遗失的章节", pr: null, wr: null },
     ],
@@ -6645,9 +6643,9 @@ const BUILDS = {
     starting: [
       { id: 64, name: "无用大棒", pr: null, wr: null },
       { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
-      { id: 64, name: "增幅典籍", pr: null, wr: null },
-      { id: 64, name: "守护者法球", pr: null, wr: null },
       { id: 64, name: "爆裂魔杖", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "法师之靴", pr: null, wr: null },
@@ -6681,20 +6679,55 @@ const BUILDS = {
     starting: [
       { id: 64, name: "巨人腰带", pr: null, wr: null },
       { id: 64, name: "红水晶", pr: null, wr: null },
-      { id: 64, name: "幽魂斗篷", pr: null, wr: null },
       { id: 64, name: "红水晶", pr: null, wr: null },
       { id: 64, name: "守护者号角", pr: null, wr: null },
+      { id: 64, name: "幽魂斗篷", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "铁板靴", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "狂战士胫甲", pr: null, wr: null },
+      { id: 64, name: "铁板靴", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "振奋盔甲" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "无终恨意" },{ id: 64, name: "振奋盔甲" }], pr: null, wr: null },
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "狂徒铠甲" },{ id: 64, name: "振奋盔甲" }], pr: null, wr: null },
+    ],
+    runes: {
+      prismatic: [
+      ],
+      gold: [
+      ],
+      silver: [
+      ],
+    },
+  },
+
+  /* ---------- anivia ---------- */
+  "anivia": {
+    skill: {
+      main: { order: ["Q","E","W"], wr: 46.69, pr: 35.91, label: "最常见加点" },
+      alternates: [
+        { order: ["Q","W","E"], wr: 46.57, pr: 23.81 },
+        { order: ["E","Q","W"], wr: 47.25, pr: 17.7 },
+      ],
+    },
+    starting: [
+      { id: 64, name: "命定灰烬", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+      { id: 64, name: "爆裂魔杖", pr: null, wr: null },
+      { id: 64, name: "复用型药水", pr: null, wr: null },
+      { id: 64, name: "女神之泪", pr: null, wr: null },
+    ],
+    boots: [
+      { id: 64, name: "法师之靴", pr: null, wr: null },
+      { id: 64, name: "轻灵之靴", pr: null, wr: null },
+      { id: 64, name: "水银之靴", pr: null, wr: null },
+    ],
+    core: [
+      { items: [{ id: 64, name: "时光之杖" },{ id: 64, name: "大天使之杖" },{ id: 64, name: "兰德里的折磨" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "时光之杖" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "大天使之杖" }], pr: null, wr: null },
+      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "瑞莱的冰晶节杖" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -6719,56 +6752,20 @@ const BUILDS = {
       { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
       { id: 64, name: "无用大棒", pr: null, wr: null },
       { id: 64, name: "遗失的章节", pr: null, wr: null },
-      { id: 64, name: "鞋子", pr: null, wr: null },
-      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
+      { id: 64, name: "爆裂魔杖", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
       { id: 64, name: "无用大棒", pr: null, wr: null },
       { id: 64, name: "遗失的章节", pr: null, wr: null },
-      { id: 64, name: "鞋子", pr: null, wr: null },
-      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
+      { id: 64, name: "爆裂魔杖", pr: null, wr: null },
+      { id: 64, name: "增幅典籍", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "海克斯科技火箭腰带" },{ id: 64, name: "影焰" },{ id: 64, name: "灭世者的死亡之帽" }], pr: null, wr: null },
       { items: [{ id: 64, name: "海克斯科技火箭腰带" },{ id: 64, name: "风暴狂涌" },{ id: 64, name: "影焰" }], pr: null, wr: null },
       { items: [{ id: 64, name: "海克斯科技火箭腰带" },{ id: 64, name: "中娅沙漏" },{ id: 64, name: "影焰" }], pr: null, wr: null },
-    ],
-    runes: {
-      prismatic: [
-      ],
-      gold: [
-      ],
-      silver: [
-      ],
-    },
-  },
-
-  /* ---------- anivia ---------- */
-  "anivia": {
-    skill: {
-      main: { order: ["Q","E","W"], wr: 46.69, pr: 35.91, label: "最常见加点" },
-      alternates: [
-        { order: ["Q","W","E"], wr: 46.57, pr: 23.81 },
-        { order: ["E","Q","W"], wr: 47.25, pr: 17.7 },
-      ],
-    },
-    starting: [
-      { id: 64, name: "命定灰烬", pr: null, wr: null },
-      { id: 64, name: "女神之泪", pr: null, wr: null },
-      { id: 64, name: "生命药水", pr: null, wr: null },
-      { id: 64, name: "万世催化石", pr: null, wr: null },
-      { id: 64, name: "海克斯科技发电机", pr: null, wr: null },
-    ],
-    boots: [
-      { id: 64, name: "法师之靴", pr: null, wr: null },
-      { id: 64, name: "水银之靴", pr: null, wr: null },
-      { id: 64, name: "轻灵之靴", pr: null, wr: null },
-    ],
-    core: [
-      { items: [{ id: 64, name: "时光之杖" },{ id: 64, name: "大天使之杖" },{ id: 64, name: "兰德里的折磨" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "时光之杖" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "大天使之杖" }], pr: null, wr: null },
-      { items: [{ id: 64, name: "残疫" },{ id: 64, name: "兰德里的折磨" },{ id: 64, name: "瑞莱的冰晶节杖" }], pr: null, wr: null },
     ],
     runes: {
       prismatic: [
@@ -6798,8 +6795,8 @@ const BUILDS = {
     ],
     boots: [
       { id: 64, name: "水银之靴", pr: null, wr: null },
+      { id: 64, name: "铁板靴", pr: null, wr: null },
       { id: 64, name: "轻灵之靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "冰脉护手" },{ id: 64, name: "无终恨意" }], pr: null, wr: null },
@@ -6826,16 +6823,16 @@ const BUILDS = {
       ],
     },
     starting: [
+      { id: 64, name: "红水晶", pr: null, wr: null },
+      { id: 64, name: "耀光", pr: null, wr: null },
       { id: 64, name: "巨人腰带", pr: null, wr: null },
       { id: 64, name: "红水晶", pr: null, wr: null },
-      { id: 64, name: "提亚马特", pr: null, wr: null },
-      { id: 64, name: "巨人腰带", pr: null, wr: null },
-      { id: 64, name: "晶体护腕", pr: null, wr: null },
+      { id: 64, name: "命定灰烬", pr: null, wr: null },
     ],
     boots: [
       { id: 64, name: "水银之靴", pr: null, wr: null },
       { id: 64, name: "铁板靴", pr: null, wr: null },
-      { id: 64, name: "明朗之靴", pr: null, wr: null },
+      { id: 64, name: "法师之靴", pr: null, wr: null },
     ],
     core: [
       { items: [{ id: 64, name: "心之钢" },{ id: 64, name: "焚天" },{ id: 64, name: "冰脉护手" }], pr: null, wr: null },
